@@ -1,6 +1,6 @@
 // Gewinnspiel-Assistent – alles läuft auf dem Gerät (localStorage "gs.v1"). Bei Änderungen APP_VERSION und VERSION in sw.js erhöhen.
 "use strict";
-const APP_VERSION = "1.1";
+const APP_VERSION = "1.2";
 const KEY = "gs.v1";
 const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];
@@ -305,12 +305,15 @@ function renderPost() {
       ${POSTERR ? `<p class="small warnt">${esc(POSTERR)}</p>` : POST ? `<p class="small muted">Stand: ${new Date(POST.stand).toLocaleString("de-DE", { dateStyle: "short", timeStyle: "short" })} · ${POST.mails.length} Mails ausgewertet (letzte 60 Tage)</p>` : ""}
       <details class="small"><summary>Einrichtung auf GitHub (einmalig)</summary>
         <ol class="steps">
-          <li>Neue Gmail-Adresse anlegen, <b>Bestätigung in zwei Schritten</b> einschalten und ein <b>App-Passwort</b> erstellen (Google-Konto → Sicherheit → App-Passwörter).</li>
-          <li>GitHub → Repository <b>gewinnspiele</b> → Settings → Secrets and variables → Actions → <b>New repository secret</b>, vier Einträge:
-            <br><code>MAIL_USER</code> = die Gmail-Adresse
+          <li><b>iCloud (empfohlen ohne Gmail):</b> Einstellungen → [dein Name] → iCloud → iCloud Mail → E-Mail-Aliasse → neue Adresse
+            (z. B. max.gewinnt@icloud.com). Dann auf account.apple.com → Anmelden und Sicherheit → <b>App-spezifische Passwörter</b> → neues Passwort „Gewinnspiele“.
+            <br><b>Gmail:</b> Bestätigung in zwei Schritten + App-Passwort (Google-Konto → Sicherheit → App-Passwörter).</li>
+          <li>GitHub → Repository <b>gewinnspiele</b> → Settings → Secrets and variables → Actions → <b>New repository secret</b>:
+            <br><code>MAIL_USER</code> = Anmelde-Adresse (iCloud: deine Haupt-Adresse @icloud.com, nicht der Alias)
             <br><code>MAIL_PASS</code> = das App-Passwort
             <br><code>POSTFACH_SCHLUESSEL</code> = der Schlüssel oben
-            <br><code>MAIL_HOST</code> = nur bei GMX (imap.gmx.net) oder web.de (imap.web.de), bei Gmail weglassen</li>
+            <br><code>MAIL_HOST</code> = iCloud: imap.mail.me.com · GMX: imap.gmx.net · web.de: imap.web.de · Gmail: weglassen
+            <br><code>MAIL_NUR_AN</code> = iCloud: die Alias-Adresse – dann werden <b>nur</b> Mails an diese Adresse ausgewertet, deine privaten Mails nicht</li>
           <li>Actions → „Postfach auswerten“ → <b>Run workflow</b>. Danach hier „Neu laden“.</li>
         </ol></details>
       <button class="btn small" id="pf-del">Schlüssel auf diesem Gerät löschen</button>`;

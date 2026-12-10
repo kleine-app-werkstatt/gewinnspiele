@@ -12,7 +12,8 @@ Antworten auf Deutsch, kurz, Schritt für Schritt. Gleicher Aufbau wie `kleine-a
 - Ausfüll-Lesezeichen: `tools/fill.src.js` → `tools/build.sh` (terser) → `fill.min.js`; die App baut `javascript:(function(){var P={Profil};…})()`.
   Regeln: nur leere Felder, keine Checkboxen, kein Absenden, keine Captchas. Nutzerwunsch: so wenig Daten wie nötig.
 - Postfach (optional): `tools/postfach.py` per `.github/workflows/postfach.yml` alle 2 h, IMAP nur lesend (INBOX + Spam, 60 Tage).
-  Secrets: MAIL_USER, MAIL_PASS (App-Passwort), MAIL_HOST (optional, Standard imap.gmail.com), POSTFACH_SCHLUESSEL.
+  Secrets: MAIL_USER, MAIL_PASS (App-Passwort), MAIL_HOST (optional, Standard imap.gmail.com; iCloud imap.mail.me.com), POSTFACH_SCHLUESSEL,
+  MAIL_NUR_AN (optional: nur Mails an diesen Alias auswerten – für iCloud-Alias im privaten Postfach; Nutzer bekam kein Gmail-Konto).
   Ausgabe `data/postfach.enc` = PBKDF2-SHA256 200k + AES-256-GCM (WebCrypto-kompatibel), Feld `h` = HMAC zum Erkennen „unverändert“.
   Repo ist öffentlich → nie Klartext-Mails, Namen oder Adressen committen oder ins Log schreiben. Schlüssel erzeugt die App (nur auf dem Gerät).
 - Tracker: `S.teil[id].status` offen | gewonnen | erhalten | nichts (+ gewDatum, preis). „Meine“ → Offen (Mail-Hinweise, Gewinn unterwegs,

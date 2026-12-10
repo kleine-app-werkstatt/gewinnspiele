@@ -4,7 +4,9 @@
 Läuft per GitHub Action. Zugangsdaten nur als GitHub-Secrets (nie im Code, nie im Log):
   MAIL_USER            E-Mail-Adresse
   MAIL_PASS            App-Passwort (bei Gmail: 16-stelliges App-Passwort, nicht das Konto-Passwort)
-  MAIL_HOST            optional, Standard imap.gmail.com (GMX: imap.gmx.net, web.de: imap.web.de)
+  MAIL_HOST            optional, Standard imap.gmail.com (iCloud: imap.mail.me.com, GMX: imap.gmx.net, web.de: imap.web.de)
+  MAIL_NUR_AN          optional: nur Mails an diese Adresse(n) auswerten (Komma-getrennt), z. B. ein iCloud-Alias im privaten
+                       Postfach. Andere Mails werden nicht einmal vollständig geladen.
   POSTFACH_SCHLUESSEL  Schlüssel aus der App (Profil → Postfach) – nur damit kann die App die Daten lesen
 
 Gespeichert wird nur das Nötigste: Datum, Absender, Betreff, Art (gewinn / bestaetigung / teilnahme), +Kürzel der Empfängeradresse,
@@ -95,7 +97,21 @@ def ordner(M):
     return namen
 
 
-def abrufen(host, user, pw):
+def an_passt(kopf, nur_an):
+    """True, wenn eine Empfängeradresse (auch mit +Kürzel) zu einer der Adressen in nur_an gehört."""
+    if not nur_an:
+        return True
+    adressen = [a.lower() for _, a in email.utils.getaddresses([kopf])]
+    for a in adressen:
+        if "@" not in a:
+            continue
+        lokal, dom = a.split("@", 1)
+        if f"{lokal.split('+', 1)[0]}@{dom}" in nur_an:
+            return True
+    return False
+
+
+def abrufen(host, user, pw, nur_an=()):
     M = imaplib.IMAP4_SSL(host, 993, timeout=60)
     M.login(user, pw)
     seit = (dt.date.today() - dt.timedelta(days=TAGE)).strftime("%d-%b-%Y")
@@ -107,6 +123,13 @@ def abrufen(host, user, pw):
                 continue
             typ, ids = M.search(None, "SINCE", seit)
             for i in (ids[0].split() if ids and ids[0] else [])[-400:]:
+                if nur_an:  # erst nur die Empfänger-Kopfzeilen laden
+                    typ, k = M.fetch(i, "(BODY.PEEK[HEADER.FIELDS (TO CC DELIVERED-TO X-ORIGINAL-TO)])")
+                    if typ != "OK" or not k or not isinstance(k[0], tuple):
+                        continue
+                    kopf = email.message_from_bytes(k[0][1])
+                    if not an_passt(", ".join(dec(v) for v in kopf.values()), nur_an):
+                        continue
                 typ, d = M.fetch(i, "(BODY.PEEK[])")
                 if typ != "OK" or not d or not isinstance(d[0], tuple):
                     continue
@@ -170,7 +193,8 @@ def main():
         print("Postfach nicht eingerichtet (Secrets MAIL_USER, MAIL_PASS, POSTFACH_SCHLUESSEL fehlen) – übersprungen.")
         return 0
     try:
-        mails = abrufen(host, user, pw)
+        nur_an = {a.strip().lower() for a in os.environ.get("MAIL_NUR_AN", "").split(",") if "@" in a}
+        mails = abrufen(host, user, pw, nur_an)
     except imaplib.IMAP4.error:
         print("Anmeldung am Postfach fehlgeschlagen – App-Passwort/MAIL_HOST prüfen.", file=sys.stderr)
         return 1
