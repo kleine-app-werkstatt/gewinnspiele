@@ -1,5 +1,5 @@
 // Offline-Cache. Bei Änderungen VERSION erhöhen.
-const VERSION = "gs-3";
+const VERSION = "gs-4";
 const SHELL = ["./", "index.html", "styles.css", "app.js", "fill.min.js", "manifest.webmanifest", "icons/icon-180.png", "icons/icon-192.png",
   "fonts/nunito-latin-wght-normal.woff2", "fonts/nunito-latin-ext-wght-normal.woff2"];
 self.addEventListener("install", (e) => { e.waitUntil(caches.open(VERSION).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting())); });

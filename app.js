@@ -1,6 +1,6 @@
 // Gewinnspiel-Assistent – alles läuft auf dem Gerät (localStorage "gs.v1"). Bei Änderungen APP_VERSION und VERSION in sw.js erhöhen.
 "use strict";
-const APP_VERSION = "1.2";
+const APP_VERSION = "1.3";
 const KEY = "gs.v1";
 const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];
@@ -484,8 +484,10 @@ $("#p-save").addEventListener("click", () => {
     const el = $("#p-" + k); if (!el) continue;
     S.profil[k] = el.type === "checkbox" ? el.checked : el.value.trim();
   }
+  const ohnePlus = /@(web\.de|gmx\.(de|net|at|ch)|t-online\.de|freenet\.de|yahoo\.)/i.test(S.profil.email);
+  if (S.profil.plus && ohnePlus) { S.profil.plus = false; }
   save(); renderProfil(); renderList();
-  toast("Gespeichert – Lesezeichen-Code neu kopieren");
+  toast(ohnePlus && !S.profil.plus && $("#p-plus").checked ? "Gespeichert – „+Seitenname“ ausgeschaltet (geht bei diesem Anbieter nicht)" : "Gespeichert – Lesezeichen-Code neu kopieren");
 });
 
 const profilHash = () => JSON.stringify(S.profil);
