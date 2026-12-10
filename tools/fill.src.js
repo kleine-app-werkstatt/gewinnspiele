@@ -2,7 +2,7 @@
 // Die App setzt davor: var P = {...Profil...};  Füllt nur leere Felder, setzt KEINE Häkchen und schickt NICHTS ab.
 (function (P) {
   if (!P) { alert("Kein Profil im Lesezeichen."); return; }
-  var host = location.hostname.replace(/^www\./, "").split(".")[0].replace(/[^a-z0-9]/gi, "");
+  var hp = location.hostname.split("."), host = (hp.length > 1 ? hp[hp.length - 2] : hp[0]).replace(/[^a-z0-9]/gi, "").toLowerCase();
   var mail = P.email || "";
   if (P.plus && host && mail.indexOf("@") > 0) mail = mail.replace("@", "+" + host + "@");
   var g = (P.geb || "").split("-"); // YYYY-MM-DD

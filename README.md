@@ -8,6 +8,8 @@ ohne Werbe-/Adress-Gewinnspiele) und in 10–30 Sekunden teilnehmen. Keine Anmel
 - **Quellen:** sparwelt.de/gewinnspiele, mystipendium.de (öffentliche Übersichten, robots.txt/Crawl-delay beachtet). Keine Gewähr.
 - **Ausfüllen:** Safari-Lesezeichen mit dem Code aus der App (Profil → „Code kopieren“). Füllt nur leere Felder,
   setzt keine Häkchen und schickt nichts ab. Quelltext `tools/fill.src.js`, verkleinert mit `tools/build.sh` → `fill.min.js`.
+- **Postfach (optional):** Action liest das Gewinnspiel-Postfach nur lesend per IMAP und legt eine verschlüsselte Übersicht ab
+  (`data/postfach.enc`); nur die App mit dem Schlüssel kann sie lesen. Einrichtung in der App unter „Meine“ → „Postfach“.
 - **Datenschutz:** Profil, Teilnahmen und Gewinne liegen nur im Speicher des iPhones (localStorage). Sicherung unter „Mehr“.
 
 Schrift: Nunito (SIL Open Font License, `fonts/OFL-LICENSE.txt`).

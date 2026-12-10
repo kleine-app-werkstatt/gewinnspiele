@@ -66,10 +66,19 @@
     <div id="daily"></div>
   </section>
 
-  <!-- Erledigt / Tracker -->
+  <!-- Meine: Offen / Postfach / Alle -->
   <section id="v-done" class="view">
-    <div id="stats" class="card stats"></div>
-    <div id="done"></div>
+    <div class="seg" id="seg">
+      <button data-seg="offen" class="active">Offen<i id="badge-offen" class="badge hidden"></i></button>
+      <button data-seg="post">Postfach<i id="badge-post" class="badge hidden"></i></button>
+      <button data-seg="alle">Alle</button>
+    </div>
+    <div id="seg-offen"></div>
+    <div id="seg-post" class="hidden"></div>
+    <div id="seg-alle" class="hidden">
+      <div id="stats" class="card stats"></div>
+      <div id="done"></div>
+    </div>
   </section>
 
   <!-- Profil -->
@@ -84,7 +93,7 @@
         <label>Vorname<input id="p-vorname" autocomplete="given-name"></label>
         <label>Nachname<input id="p-nachname" autocomplete="family-name"></label>
       </div>
-      <label>E-Mail (am besten eine eigene Gewinnspiel-Adresse)<input id="p-email" type="email" autocomplete="email" inputmode="email"></label>
+      <label>E-Mail – wird bei jedem Gewinnspiel verwendet (eigene Gewinnspiel-Adresse)<input id="p-email" type="email" autocomplete="email" inputmode="email"></label>
       <div class="grid2 g31">
         <label>Straße<input id="p-strasse" autocomplete="address-line1"></label>
         <label>Nr.<input id="p-hausnr"></label>
@@ -102,6 +111,8 @@
       <button id="p-save" class="btn primary wide">Speichern</button>
     </div>
 
+    <div id="bm-stale" class="card warn hidden"><b>Profil geändert:</b> Bitte den Lesezeichen-Code neu kopieren und im Lesezeichen
+      „Ausfüllen“ ersetzen – das Lesezeichen enthält sonst noch die alten Daten.</div>
     <div class="card">
       <h2>Lesezeichen „Ausfüllen“ einrichten</h2>
       <p class="small">Einmalig, dauert 1 Minute. Danach füllt ein Tipp auf das Lesezeichen jedes Gewinnspiel-Formular in Safari aus.
@@ -159,7 +170,7 @@
 <nav class="tabs">
   <button data-v="list" class="active"><span>🎁</span>Gewinnspiele</button>
   <button data-v="daily"><span>📅</span>Täglich<i id="badge-daily" class="badge hidden"></i></button>
-  <button data-v="done"><span>✓</span>Erledigt</button>
+  <button data-v="done"><span>📬</span>Meine<i id="badge-done" class="badge hidden"></i></button>
   <button data-v="prof"><span>👤</span>Profil</button>
   <button data-v="more"><span>⋯</span>Mehr</button>
 </nav>

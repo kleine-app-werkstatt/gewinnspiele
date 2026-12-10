@@ -124,3 +124,18 @@ details summary { cursor: pointer; font-weight: 800; color: var(--accent); margi
   padding: 10px 16px; border-radius: 12px; font-weight: 700; font-size: .9rem; opacity: 0; pointer-events: none; transition: all .2s; z-index: 30; max-width: 90vw; text-align: center; }
 #toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
 #fdet summary { margin-top: 10px; font-size: .85rem; }
+
+/* Meine: Segmente, Offen, Postfach */
+.seg { display: flex; background: var(--card); border-radius: 12px; padding: 4px; gap: 4px; margin-bottom: 10px; box-shadow: 0 1px 2px rgba(0,0,0,.06); }
+.seg button { flex: 1; border: 0; background: none; font: inherit; font-weight: 800; font-size: .88rem; color: var(--muted); padding: 8px 0; border-radius: 9px; position: relative; cursor: pointer; }
+.seg button.active { background: var(--accent); color: #fff; }
+.seg .badge { top: -4px; left: auto; right: 6px; }
+h3.sec { font-size: .85rem; color: var(--muted); margin: 14px 4px 8px; font-weight: 800; }
+.mail .mhead { font-size: .78rem; font-weight: 900; color: var(--accent); margin-bottom: 4px; }
+.mail.gewinn { border-left: 4px solid var(--gold); } .mail.gewinn .mhead { color: var(--gold); }
+.mail b { font-size: .92rem; } .mail .sub, .mailrow .sub { font-size: .75rem; color: var(--muted); margin-top: 2px; }
+.mail .auszug { font-size: .8rem; color: var(--muted); margin-top: 6px; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.mailrow { padding: 10px 14px; } .mailrow b { font-size: .85rem; } .mailrow.ok { opacity: .55; }
+.row-done .t span .warnt, .warnt { color: var(--bad); }
+.center { text-align: center; }
+code { font-size: .8rem; background: var(--bg); padding: 1px 5px; border-radius: 5px; word-break: break-all; }

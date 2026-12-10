@@ -11,5 +11,12 @@ Antworten auf Deutsch, kurz, Schritt für Schritt. Gleicher Aufbau wie `kleine-a
 - `werbung` = Adresshändler/Lead-Gewinnspiele (Gewinnarena, BurdaDirect, Panels …), standardmäßig ausgeblendet. Liste `LEAD` in update.py.
 - Ausfüll-Lesezeichen: `tools/fill.src.js` → `tools/build.sh` (terser) → `fill.min.js`; die App baut `javascript:(function(){var P={Profil};…})()`.
   Regeln: nur leere Felder, keine Checkboxen, kein Absenden, keine Captchas. Nutzerwunsch: so wenig Daten wie nötig.
+- Postfach (optional): `tools/postfach.py` per `.github/workflows/postfach.yml` alle 2 h, IMAP nur lesend (INBOX + Spam, 60 Tage).
+  Secrets: MAIL_USER, MAIL_PASS (App-Passwort), MAIL_HOST (optional, Standard imap.gmail.com), POSTFACH_SCHLUESSEL.
+  Ausgabe `data/postfach.enc` = PBKDF2-SHA256 200k + AES-256-GCM (WebCrypto-kompatibel), Feld `h` = HMAC zum Erkennen „unverändert“.
+  Repo ist öffentlich → nie Klartext-Mails, Namen oder Adressen committen oder ins Log schreiben. Schlüssel erzeugt die App (nur auf dem Gerät).
+- Tracker: `S.teil[id].status` offen | gewonnen | erhalten | nichts (+ gewDatum, preis). „Meine“ → Offen (Mail-Hinweise, Gewinn unterwegs,
+  Auslosung vorbei), Postfach, Alle. Zuordnung Mail↔Teilnahme über +Kürzel (= vorletzter Teil des Hostnamens) oder Absender-Domain.
+- Filter-Voreinstellung: ohne Werbung und ohne Kauf aktiv (`fv` = Version der Voreinstellungen, Migration in `load()`).
 - Bei Änderungen `VERSION` in `sw.js` und `APP_VERSION` in `app.js` erhöhen.
 - Ehrlich bleiben: Teilnahmebedingungen verbieten oft automatisierte Teilnahme → App bleibt halbautomatisch.

@@ -1,0 +1,43 @@
+name: Postfach auswerten
+
+on:
+  schedule:
+    - cron: "41 */2 * * *"   # alle 2 Stunden (UTC)
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths: ["tools/postfach.py", ".github/workflows/postfach.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-data
+  cancel-in-progress: false
+
+jobs:
+  postfach:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Postfach lesen (nur lesend)
+        env:
+          MAIL_USER: ${{ secrets.MAIL_USER }}
+          MAIL_PASS: ${{ secrets.MAIL_PASS }}
+          MAIL_HOST: ${{ secrets.MAIL_HOST }}
+          POSTFACH_SCHLUESSEL: ${{ secrets.POSTFACH_SCHLUESSEL }}
+        run: |
+          pip install --quiet cryptography
+          python3 tools/postfach.py
+      - name: Speichern
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/postfach.enc 2>/dev/null || true
+          if git diff --cached --quiet; then echo "Keine Änderungen."; exit 0; fi
+          git commit -m "Postfach aktualisiert (verschlüsselt)"
+          git pull --rebase
+          git push
