@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-10T15:19+01:00",
+ "stand": "2026-12-10T15:25+01:00",
  "quellen": {
   "https://www.sparwelt.de/gewinnspiele": 26,
   "https://www.mystipendium.de/geld/kostenlose-gewinnspiele": 246,
@@ -25,7 +25,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": true
+    "taeglich": true,
+    "werbung": false
    },
    "id": "bb28ae8b6dba",
    "neu_seit": "2026-12-10"
@@ -46,7 +47,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "ede269c381a6",
    "neu_seit": "2026-12-10"
@@ -67,7 +69,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "e39147e1b43f",
    "neu_seit": "2026-12-10"
@@ -88,7 +91,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": true
+    "taeglich": true,
+    "werbung": false
    },
    "id": "7c5075a22f8f",
    "neu_seit": "2026-12-10"
@@ -109,7 +113,8 @@
     "kauf": true,
     "frage": false,
     "social": false,
-    "taeglich": true
+    "taeglich": true,
+    "werbung": false
    },
    "id": "51302af45e14",
    "neu_seit": "2026-12-10"
@@ -130,7 +135,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": true
    },
    "id": "5c7919de8396",
    "neu_seit": "2026-12-10"
@@ -151,7 +157,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "9c46823e55e2",
    "neu_seit": "2026-12-10"
@@ -172,7 +179,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": true
+    "taeglich": true,
+    "werbung": false
    },
    "id": "7963625740c5",
    "neu_seit": "2026-12-10"
@@ -193,7 +201,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "80d81cf82316",
    "neu_seit": "2026-12-10"
@@ -214,7 +223,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "78939ce5b441",
    "neu_seit": "2026-12-10"
@@ -235,7 +245,8 @@
     "kauf": false,
     "frage": true,
     "social": false,
-    "taeglich": true
+    "taeglich": true,
+    "werbung": false
    },
    "id": "7a2b0a9cd22a",
    "neu_seit": "2026-12-10"
@@ -256,7 +267,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "05e007ca0258",
    "neu_seit": "2026-12-10"
@@ -277,7 +289,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "5af17960e860",
    "neu_seit": "2026-12-10"
@@ -298,7 +311,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "1c1c97e030e1",
    "neu_seit": "2026-12-10"
@@ -319,7 +333,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "f279841c4b7f",
    "neu_seit": "2026-12-10"
@@ -340,7 +355,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": true
+    "taeglich": true,
+    "werbung": false
    },
    "id": "4dd315c5a9dc",
    "neu_seit": "2026-12-10"
@@ -361,7 +377,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": true
+    "taeglich": true,
+    "werbung": false
    },
    "id": "3fc4871699e3",
    "neu_seit": "2026-12-10"
@@ -382,7 +399,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": true
    },
    "id": "29e553167fba",
    "neu_seit": "2026-12-10"
@@ -403,7 +421,8 @@
     "kauf": false,
     "frage": true,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "436da6688ac2",
    "neu_seit": "2026-12-10"
@@ -424,7 +443,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": true
    },
    "id": "a8647bdb32b9",
    "neu_seit": "2026-12-10"
@@ -445,7 +465,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "cbda576f242a",
    "neu_seit": "2026-12-10"
@@ -466,7 +487,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": true
+    "taeglich": true,
+    "werbung": false
    },
    "id": "ee1b449e6983",
    "neu_seit": "2026-12-10"
@@ -487,7 +509,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": true
    },
    "id": "fa9a20fd39cd",
    "neu_seit": "2026-12-10"
@@ -508,7 +531,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": true
+    "taeglich": true,
+    "werbung": false
    },
    "id": "72e67083aada",
    "neu_seit": "2026-12-10"
@@ -529,7 +553,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": true
+    "taeglich": true,
+    "werbung": false
    },
    "id": "c0b56f8d1b05",
    "neu_seit": "2026-12-10"
@@ -550,7 +575,8 @@
     "kauf": false,
     "frage": true,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "f7d45ad284e5",
    "neu_seit": "2026-12-10"
@@ -571,7 +597,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": true
+    "taeglich": true,
+    "werbung": false
    },
    "id": "aff9fd5f26ab",
    "neu_seit": "2026-12-10"
@@ -592,7 +619,8 @@
     "kauf": true,
     "frage": true,
     "social": false,
-    "taeglich": true
+    "taeglich": true,
+    "werbung": false
    },
    "id": "d556dcf1920f",
    "neu_seit": "2026-12-10"
@@ -613,7 +641,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "918d17814cbc",
    "neu_seit": "2026-12-10"
@@ -634,7 +663,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": true,
+    "werbung": true
    },
    "id": "3dbba87891cb",
    "neu_seit": "2026-12-10"
@@ -655,7 +685,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": true
    },
    "id": "c71528764035",
    "neu_seit": "2026-12-10"
@@ -676,7 +707,8 @@
     "kauf": false,
     "frage": true,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "050569dd6701",
    "neu_seit": "2026-12-10"
@@ -697,7 +729,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "dada8f2eb9c9",
    "neu_seit": "2026-12-10"
@@ -718,7 +751,8 @@
     "kauf": false,
     "frage": true,
     "social": false,
-    "taeglich": true
+    "taeglich": true,
+    "werbung": false
    },
    "id": "b7ea93842890",
    "neu_seit": "2026-12-10"
@@ -739,7 +773,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "7544b498daa3",
    "neu_seit": "2026-12-10"
@@ -760,7 +795,8 @@
     "kauf": false,
     "frage": true,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "b21651ddd7b4",
    "neu_seit": "2026-12-10"
@@ -781,7 +817,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "778e663fad29",
    "neu_seit": "2026-12-10"
@@ -802,7 +839,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "1b3895a7e5b5",
    "neu_seit": "2026-12-10"
@@ -823,7 +861,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "ea1d58e409cc",
    "neu_seit": "2026-12-10"
@@ -844,7 +883,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": true
+    "taeglich": true,
+    "werbung": false
    },
    "id": "809e9c3cfee5",
    "neu_seit": "2026-12-10"
@@ -857,7 +897,7 @@
    "link": "https://netzwerk.adsplash.de/modules/affili/frontend/campaign/gewinnarena,20,000,eur,gewinnspiel_464.html?idPartner=578&idCampaignAd=0&subId=&subIdentifier=&",
    "quelle": "Sparwelt",
    "anbieter": "Seven.One Entertainment Group GmbH",
-   "teilnahme": "schluss: 20. Dezember 2026",
+   "teilnahme": "",
    "flags": {
     "newsletter": false,
     "registrierung": false,
@@ -865,7 +905,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": true
    },
    "id": "891580408fb6",
    "neu_seit": "2026-12-10"
@@ -878,7 +919,7 @@
    "link": "https://www.condor.com/de/flug-buchen-planen/angebote/adventskalender.jsp",
    "quelle": "Sparwelt",
    "anbieter": "Condor Flugdienst GmbH",
-   "teilnahme": "schluss: 24. Dezember 2026",
+   "teilnahme": "Öffne vom 1. bis 24. Dezember täglich ein neues Türchen (Holiday Gate) im Condor Adventskalender und nimm am jeweiligen Tagesgewinnspiel teil.",
    "flags": {
     "newsletter": false,
     "registrierung": false,
@@ -886,7 +927,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": true
+    "taeglich": true,
+    "werbung": false
    },
    "id": "975ad7e5a42d",
    "neu_seit": "2026-12-10"
@@ -907,7 +949,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": true
+    "taeglich": true,
+    "werbung": false
    },
    "id": "8dc9bc41b906",
    "neu_seit": "2026-12-10"
@@ -928,7 +971,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": true
    },
    "id": "255f5f7920c9",
    "neu_seit": "2026-12-10"
@@ -949,7 +993,8 @@
     "kauf": false,
     "frage": false,
     "social": true,
-    "taeglich": true
+    "taeglich": true,
+    "werbung": false
    },
    "id": "acfb44b73737",
    "neu_seit": "2026-12-10"
@@ -970,7 +1015,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": true
    },
    "id": "58d2316e35f9",
    "neu_seit": "2026-12-10"
@@ -991,7 +1037,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": true
+    "taeglich": true,
+    "werbung": false
    },
    "id": "427ec28eec19",
    "neu_seit": "2026-12-10"
@@ -1012,7 +1059,8 @@
     "kauf": false,
     "frage": true,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "b7f4d7fe68a5",
    "neu_seit": "2026-12-10"
@@ -1033,7 +1081,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": true
+    "taeglich": true,
+    "werbung": false
    },
    "id": "3b065c5adeee",
    "neu_seit": "2026-12-10"
@@ -1054,7 +1103,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "f444c8e182bd",
    "neu_seit": "2026-12-10"
@@ -1075,7 +1125,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": true
+    "taeglich": true,
+    "werbung": false
    },
    "id": "04dbd564e42f",
    "neu_seit": "2026-12-10"
@@ -1096,7 +1147,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": true
+    "taeglich": true,
+    "werbung": false
    },
    "id": "8b2fc7f1ed01",
    "neu_seit": "2026-12-10"
@@ -1117,7 +1169,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": true
+    "taeglich": true,
+    "werbung": false
    },
    "id": "e3b98654e69d",
    "neu_seit": "2026-12-10"
@@ -1138,7 +1191,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": true
+    "taeglich": true,
+    "werbung": false
    },
    "id": "318c99063bb9",
    "neu_seit": "2026-12-10"
@@ -1159,7 +1213,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": true
+    "taeglich": true,
+    "werbung": false
    },
    "id": "4da6c55816f5",
    "neu_seit": "2026-12-10"
@@ -1180,7 +1235,8 @@
     "kauf": true,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "586126d3b121",
    "neu_seit": "2026-12-10"
@@ -1201,7 +1257,8 @@
     "kauf": false,
     "frage": true,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "a93d6aa3a73f",
    "neu_seit": "2026-12-10"
@@ -1222,7 +1279,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "655e7c7f9989",
    "neu_seit": "2026-12-10"
@@ -1243,7 +1301,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "9e8664424b20",
    "neu_seit": "2026-12-10"
@@ -1264,7 +1323,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": true
+    "taeglich": true,
+    "werbung": false
    },
    "id": "00cc221d9e12",
    "neu_seit": "2026-12-10"
@@ -1285,7 +1345,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "c37c64f27075",
    "neu_seit": "2026-12-10"
@@ -1306,7 +1367,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "8d5790be8f21",
    "neu_seit": "2026-12-10"
@@ -1327,7 +1389,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "aba6260fe12b",
    "neu_seit": "2026-12-10"
@@ -1348,7 +1411,8 @@
     "kauf": false,
     "frage": true,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "8d5341a799de",
    "neu_seit": "2026-12-10"
@@ -1369,7 +1433,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": true
+    "taeglich": true,
+    "werbung": false
    },
    "id": "35e3ecb79ca3",
    "neu_seit": "2026-12-10"
@@ -1382,7 +1447,7 @@
    "link": "https://www.t-online.de/spiele/online-adventskalender/id_101395860/adventskalender-gewinnspiel-2026-jetzt-mitmachen-kostenlos-online.html",
    "quelle": "Sparwelt",
    "anbieter": "Ströer Digital Publishing GmbH",
-   "teilnahme": "schluss: 26. Dezember 2026",
+   "teilnahme": ".",
    "flags": {
     "newsletter": false,
     "registrierung": false,
@@ -1390,7 +1455,8 @@
     "kauf": false,
     "frage": true,
     "social": false,
-    "taeglich": true
+    "taeglich": true,
+    "werbung": false
    },
    "id": "48473d092fe9",
    "neu_seit": "2026-12-10"
@@ -1411,7 +1477,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": true
    },
    "id": "308894936318",
    "neu_seit": "2026-12-10"
@@ -1432,7 +1499,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": true
    },
    "id": "9e6d6b048bb2",
    "neu_seit": "2026-12-10"
@@ -1453,7 +1521,8 @@
     "kauf": false,
     "frage": true,
     "social": false,
-    "taeglich": true
+    "taeglich": true,
+    "werbung": false
    },
    "id": "23c964a755d3",
    "neu_seit": "2026-12-10"
@@ -1474,7 +1543,8 @@
     "kauf": false,
     "frage": true,
     "social": true,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "0bba5781b034",
    "neu_seit": "2026-12-10"
@@ -1495,7 +1565,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "1e2809a15bbf",
    "neu_seit": "2026-12-10"
@@ -1516,7 +1587,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "6f819e2f9e7a",
    "neu_seit": "2026-12-10"
@@ -1537,7 +1609,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "1de716912750",
    "neu_seit": "2026-12-10"
@@ -1558,7 +1631,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "efe79c0d3286",
    "neu_seit": "2026-12-10"
@@ -1579,7 +1653,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": true,
+    "werbung": false
    },
    "id": "bc154ca122a9",
    "neu_seit": "2026-12-10"
@@ -1600,7 +1675,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "88691aa1cd1a",
    "neu_seit": "2026-12-10"
@@ -1621,7 +1697,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "37b3d47e1416",
    "neu_seit": "2026-12-10"
@@ -1642,7 +1719,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "55a373639498",
    "neu_seit": "2026-12-10"
@@ -1663,7 +1741,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": true
+    "taeglich": true,
+    "werbung": false
    },
    "id": "33ad7be3220c",
    "neu_seit": "2026-12-10"
@@ -1684,7 +1763,8 @@
     "kauf": false,
     "frage": true,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "3507ea7f8bc8",
    "neu_seit": "2026-12-10"
@@ -1705,7 +1785,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": true
+    "taeglich": true,
+    "werbung": false
    },
    "id": "ee69ca2bcdec",
    "neu_seit": "2026-12-10"
@@ -1726,7 +1807,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": true
+    "taeglich": true,
+    "werbung": false
    },
    "id": "c53edaae9b7a",
    "neu_seit": "2026-12-10"
@@ -1747,7 +1829,8 @@
     "kauf": true,
     "frage": false,
     "social": false,
-    "taeglich": true
+    "taeglich": true,
+    "werbung": false
    },
    "id": "6afe565083c7",
    "neu_seit": "2026-12-10"
@@ -1768,7 +1851,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "9cc971959280",
    "neu_seit": "2026-12-10"
@@ -1789,7 +1873,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": true
+    "taeglich": true,
+    "werbung": false
    },
    "id": "9a7fe4bfeab3",
    "neu_seit": "2026-12-10"
@@ -1810,7 +1895,8 @@
     "kauf": false,
     "frage": true,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "2635df2c4e1a",
    "neu_seit": "2026-12-10"
@@ -1831,7 +1917,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "745790a1b623",
    "neu_seit": "2026-12-10"
@@ -1852,7 +1939,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "3f1eec7c0851",
    "neu_seit": "2026-12-10"
@@ -1873,7 +1961,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "1e22c0246d2c",
    "neu_seit": "2026-12-10"
@@ -1894,7 +1983,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "2c5f0a35c28c",
    "neu_seit": "2026-12-10"
@@ -1915,7 +2005,8 @@
     "kauf": false,
     "frage": true,
     "social": false,
-    "taeglich": true
+    "taeglich": true,
+    "werbung": false
    },
    "id": "9b3ba363a6c7",
    "neu_seit": "2026-12-10"
@@ -1936,7 +2027,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": true
+    "taeglich": true,
+    "werbung": false
    },
    "id": "144b25295a5d",
    "neu_seit": "2026-12-10"
@@ -1957,7 +2049,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "a12950f820c9",
    "neu_seit": "2026-12-10"
@@ -1978,7 +2071,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "1ea880b481b0",
    "neu_seit": "2026-12-10"
@@ -1999,7 +2093,8 @@
     "kauf": false,
     "frage": true,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "d9c7ada53b2c",
    "neu_seit": "2026-12-10"
@@ -2020,7 +2115,8 @@
     "kauf": false,
     "frage": true,
     "social": false,
-    "taeglich": true
+    "taeglich": true,
+    "werbung": false
    },
    "id": "950f4bb5022c",
    "neu_seit": "2026-12-10"
@@ -2041,7 +2137,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "c3b618370ee3",
    "neu_seit": "2026-12-10"
@@ -2062,7 +2159,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "dab043765034",
    "neu_seit": "2026-12-10"
@@ -2083,7 +2181,8 @@
     "kauf": false,
     "frage": true,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "2b6fe47b3db1",
    "neu_seit": "2026-12-10"
@@ -2104,7 +2203,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": true
+    "taeglich": true,
+    "werbung": false
    },
    "id": "1706ef941ef2",
    "neu_seit": "2026-12-10"
@@ -2125,7 +2225,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": true
+    "taeglich": true,
+    "werbung": false
    },
    "id": "3af1a0f8c634",
    "neu_seit": "2026-12-10"
@@ -2146,7 +2247,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": true
+    "taeglich": true,
+    "werbung": false
    },
    "id": "424c6effe713",
    "neu_seit": "2026-12-10"
@@ -2167,7 +2269,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": true
+    "taeglich": true,
+    "werbung": false
    },
    "id": "01d59f0f2b8b",
    "neu_seit": "2026-12-10"
@@ -2188,7 +2291,8 @@
     "kauf": false,
     "frage": true,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "b3d8e4ce24e5",
    "neu_seit": "2026-12-10"
@@ -2209,7 +2313,8 @@
     "kauf": false,
     "frage": true,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "3cf988c6ddf8",
    "neu_seit": "2026-12-10"
@@ -2230,7 +2335,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "8ee4ef7d8483",
    "neu_seit": "2026-12-10"
@@ -2251,7 +2357,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "449867936b7d",
    "neu_seit": "2026-12-10"
@@ -2272,7 +2379,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "e6ca65574039",
    "neu_seit": "2026-12-10"
@@ -2293,7 +2401,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": true,
+    "werbung": false
    },
    "id": "c198859ae806",
    "neu_seit": "2026-12-10"
@@ -2314,7 +2423,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": true
+    "taeglich": true,
+    "werbung": false
    },
    "id": "a6ff0d756333",
    "neu_seit": "2026-12-10"
@@ -2335,7 +2445,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "ae54a896f014",
    "neu_seit": "2026-12-10"
@@ -2356,7 +2467,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "705e0054b9d4",
    "neu_seit": "2026-12-10"
@@ -2377,7 +2489,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "5d6d316d8e59",
    "neu_seit": "2026-12-10"
@@ -2398,7 +2511,8 @@
     "kauf": false,
     "frage": true,
     "social": false,
-    "taeglich": true
+    "taeglich": true,
+    "werbung": false
    },
    "id": "1985b7746240",
    "neu_seit": "2026-12-10"
@@ -2419,7 +2533,8 @@
     "kauf": false,
     "frage": true,
     "social": false,
-    "taeglich": true
+    "taeglich": true,
+    "werbung": false
    },
    "id": "2ffb12f90812",
    "neu_seit": "2026-12-10"
@@ -2440,7 +2555,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": true
+    "taeglich": true,
+    "werbung": false
    },
    "id": "2a2f0c11c8db",
    "neu_seit": "2026-12-10"
@@ -2461,7 +2577,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "ea9d0700ac64",
    "neu_seit": "2026-12-10"
@@ -2482,7 +2599,8 @@
     "kauf": false,
     "frage": true,
     "social": false,
-    "taeglich": true
+    "taeglich": true,
+    "werbung": false
    },
    "id": "43631aac098f",
    "neu_seit": "2026-12-10"
@@ -2503,7 +2621,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "59b87f794fd1",
    "neu_seit": "2026-12-10"
@@ -2524,7 +2643,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "ea1111541b8c",
    "neu_seit": "2026-12-10"
@@ -2545,7 +2665,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "9f14643bd3d6",
    "neu_seit": "2026-12-10"
@@ -2566,7 +2687,8 @@
     "kauf": false,
     "frage": true,
     "social": false,
-    "taeglich": true
+    "taeglich": true,
+    "werbung": false
    },
    "id": "2dc2887c828f",
    "neu_seit": "2026-12-10"
@@ -2587,7 +2709,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "4c6a7b3cbe55",
    "neu_seit": "2026-12-10"
@@ -2608,7 +2731,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "2399a2e6b0d7",
    "neu_seit": "2026-12-10"
@@ -2629,7 +2753,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "0e994ee31e90",
    "neu_seit": "2026-12-10"
@@ -2650,7 +2775,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "b4b922425801",
    "neu_seit": "2026-12-10"
@@ -2671,7 +2797,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": true
+    "taeglich": true,
+    "werbung": false
    },
    "id": "53ba670a3379",
    "neu_seit": "2026-12-10"
@@ -2692,7 +2819,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "633756139db4",
    "neu_seit": "2026-12-10"
@@ -2713,7 +2841,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "57f756816700",
    "neu_seit": "2026-12-10"
@@ -2734,7 +2863,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "fe7af392e4e4",
    "neu_seit": "2026-12-10"
@@ -2755,7 +2885,8 @@
     "kauf": false,
     "frage": true,
     "social": true,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": true
    },
    "id": "3a08360660e2",
    "neu_seit": "2026-12-10"
@@ -2776,7 +2907,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "2b30950b0b8a",
    "neu_seit": "2026-12-10"
@@ -2797,7 +2929,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "038021ac546f",
    "neu_seit": "2026-12-10"
@@ -2818,7 +2951,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "b3a9bc1677e6",
    "neu_seit": "2026-12-10"
@@ -2839,7 +2973,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": true
    },
    "id": "66a7889512ca",
    "neu_seit": "2026-12-10"
@@ -2860,7 +2995,8 @@
     "kauf": false,
     "frage": false,
     "social": true,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "34f52fc26fb1",
    "neu_seit": "2026-12-10"
@@ -2881,7 +3017,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "7e5b7e6805ee",
    "neu_seit": "2026-12-10"
@@ -2902,7 +3039,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "71a704eea76b",
    "neu_seit": "2026-12-10"
@@ -2923,7 +3061,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "111b4633c8bd",
    "neu_seit": "2026-12-10"
@@ -2944,7 +3083,8 @@
     "kauf": true,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "7a6071bf3f47",
    "neu_seit": "2026-12-10"
@@ -2965,7 +3105,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "a1efd73d02ca",
    "neu_seit": "2026-12-10"
@@ -2986,7 +3127,8 @@
     "kauf": false,
     "frage": true,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "ba6a2af67505",
    "neu_seit": "2026-12-10"
@@ -3007,7 +3149,8 @@
     "kauf": true,
     "frage": true,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "76c004240480",
    "neu_seit": "2026-12-10"
@@ -3028,7 +3171,8 @@
     "kauf": false,
     "frage": true,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "f602f165ded7",
    "neu_seit": "2026-12-10"
@@ -3049,7 +3193,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "9eba012d238d",
    "neu_seit": "2026-12-10"
@@ -3070,7 +3215,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "6f47ff077ebb",
    "neu_seit": "2026-12-10"
@@ -3091,7 +3237,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "a5488d1acaa4",
    "neu_seit": "2026-12-10"
@@ -3112,7 +3259,8 @@
     "kauf": false,
     "frage": true,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "76548654da06",
    "neu_seit": "2026-12-10"
@@ -3133,7 +3281,8 @@
     "kauf": false,
     "frage": true,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "216e0904e300",
    "neu_seit": "2026-12-10"
@@ -3154,7 +3303,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "d3dce28704d4",
    "neu_seit": "2026-12-10"
@@ -3175,7 +3325,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "b565a14bf33f",
    "neu_seit": "2026-12-10"
@@ -3196,7 +3347,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "7eb8fb32c420",
    "neu_seit": "2026-12-10"
@@ -3217,7 +3369,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "84330ac9a6de",
    "neu_seit": "2026-12-10"
@@ -3238,7 +3391,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "a3200395df59",
    "neu_seit": "2026-12-10"
@@ -3259,7 +3413,8 @@
     "kauf": false,
     "frage": true,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "22c8536683c3",
    "neu_seit": "2026-12-10"
@@ -3280,7 +3435,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "ac5da3ce8cba",
    "neu_seit": "2026-12-10"
@@ -3301,7 +3457,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "83b33c3107e5",
    "neu_seit": "2026-12-10"
@@ -3322,7 +3479,8 @@
     "kauf": false,
     "frage": true,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "32210bfc170d",
    "neu_seit": "2026-12-10"
@@ -3343,7 +3501,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "b2eda4d9ce37",
    "neu_seit": "2026-12-10"
@@ -3364,7 +3523,8 @@
     "kauf": false,
     "frage": true,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "aa3e9a6d9ee9",
    "neu_seit": "2026-12-10"
@@ -3385,7 +3545,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "fc39d8aba99b",
    "neu_seit": "2026-12-10"
@@ -3406,7 +3567,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": true
+    "taeglich": true,
+    "werbung": false
    },
    "id": "5ba3128e5a88",
    "neu_seit": "2026-12-10"
@@ -3427,7 +3589,8 @@
     "kauf": false,
     "frage": true,
     "social": false,
-    "taeglich": true
+    "taeglich": true,
+    "werbung": false
    },
    "id": "9632b36ebad0",
    "neu_seit": "2026-12-10"
@@ -3448,7 +3611,8 @@
     "kauf": false,
     "frage": true,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "7201f70b060a",
    "neu_seit": "2026-12-10"
@@ -3469,7 +3633,8 @@
     "kauf": false,
     "frage": false,
     "social": true,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "7aaec6aceaa5",
    "neu_seit": "2026-12-10"
@@ -3490,7 +3655,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "df560f30004d",
    "neu_seit": "2026-12-10"
@@ -3511,7 +3677,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "5d2305c291f3",
    "neu_seit": "2026-12-10"
@@ -3532,7 +3699,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "728e7d87c97e",
    "neu_seit": "2026-12-10"
@@ -3553,7 +3721,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "14400a78e8ca",
    "neu_seit": "2026-12-10"
@@ -3574,7 +3743,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "2ab726b58a4c",
    "neu_seit": "2026-12-10"
@@ -3595,7 +3765,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "44cf6d7b5523",
    "neu_seit": "2026-12-10"
@@ -3616,7 +3787,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "8ccaa7b25ee1",
    "neu_seit": "2026-12-10"
@@ -3637,7 +3809,8 @@
     "kauf": false,
     "frage": true,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "7b3c7c6bc5b5",
    "neu_seit": "2026-12-10"
@@ -3658,7 +3831,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "8d349676a78e",
    "neu_seit": "2026-12-10"
@@ -3679,7 +3853,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "15f16067cd7b",
    "neu_seit": "2026-12-10"
@@ -3700,7 +3875,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "1af58112c305",
    "neu_seit": "2026-12-10"
@@ -3721,7 +3897,8 @@
     "kauf": false,
     "frage": true,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "8b6ebe9d8043",
    "neu_seit": "2026-12-10"
@@ -3742,7 +3919,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "1cb4033165f5",
    "neu_seit": "2026-12-10"
@@ -3763,7 +3941,8 @@
     "kauf": false,
     "frage": true,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "a6cf04b66aa7",
    "neu_seit": "2026-12-10"
@@ -3784,7 +3963,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "8dac95dfc0bd",
    "neu_seit": "2026-12-10"
@@ -3805,7 +3985,8 @@
     "kauf": false,
     "frage": true,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "79a851f7a3f7",
    "neu_seit": "2026-12-10"
@@ -3826,7 +4007,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "9de3c7889a59",
    "neu_seit": "2026-12-10"
@@ -3847,7 +4029,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": true
    },
    "id": "c6a7500d52aa",
    "neu_seit": "2026-12-10"
@@ -3868,7 +4051,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "ef0c3a1b8903",
    "neu_seit": "2026-12-10"
@@ -3889,7 +4073,8 @@
     "kauf": false,
     "frage": true,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "0875d73c183d",
    "neu_seit": "2026-12-10"
@@ -3910,7 +4095,8 @@
     "kauf": false,
     "frage": true,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "82a344ef394a",
    "neu_seit": "2026-12-10"
@@ -3931,7 +4117,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "265229d76379",
    "neu_seit": "2026-12-10"
@@ -3944,7 +4131,7 @@
    "link": "https://www.mein-grundeinkommen.de/",
    "quelle": "Sparwelt",
    "anbieter": "Mein Grundeinkommen e.V. (gemeinnützig)",
-   "teilnahme": "schluss: Bis auf Widerruf",
+   "teilnahme": "",
    "flags": {
     "newsletter": false,
     "registrierung": true,
@@ -3952,7 +4139,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "f89e6d02b4f7",
    "neu_seit": "2026-12-10"
@@ -3973,7 +4161,8 @@
     "kauf": false,
     "frage": true,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": true
    },
    "id": "75e9af9ae7d6",
    "neu_seit": "2026-12-10"
@@ -3994,7 +4183,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "9a7f9da4ce50",
    "neu_seit": "2026-12-10"
@@ -4015,7 +4205,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "3c9b2ac05c6a",
    "neu_seit": "2026-12-10"
@@ -4036,7 +4227,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": true
+    "taeglich": true,
+    "werbung": false
    },
    "id": "8b86657aafb8",
    "neu_seit": "2026-12-10"
@@ -4057,7 +4249,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "f43b31fbde4a",
    "neu_seit": "2026-12-10"
@@ -4078,7 +4271,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "adeb1910d556",
    "neu_seit": "2026-12-10"
@@ -4091,7 +4285,7 @@
    "link": "https://www.awin1.com/awclick.php?gid=376816&mid=14349&awinaffid=320207&linkid=3255639&clickref=",
    "quelle": "Sparwelt",
    "anbieter": "Burda Direct GmbH",
-   "teilnahme": "schluss: Bis auf Widerruf",
+   "teilnahme": "",
    "flags": {
     "newsletter": false,
     "registrierung": false,
@@ -4099,7 +4293,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": true
    },
    "id": "ac71c165e321",
    "neu_seit": "2026-12-10"
@@ -4112,7 +4307,7 @@
    "link": "https://www.awin1.com/cread.php?awinmid=11355&awinaffid=320207&ued=https%3A%2F%2Fwww.computeruniverse.net%2Fde%2Fnewsletter",
    "quelle": "Sparwelt",
    "anbieter": "Computeruniverse, eine Marke der Cyberport SE.",
-   "teilnahme": "schluss: 14. Dezember 2026",
+   "teilnahme": ".",
    "flags": {
     "newsletter": true,
     "registrierung": false,
@@ -4120,7 +4315,8 @@
     "kauf": true,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "ed91b2629676",
    "neu_seit": "2026-12-10"
@@ -4141,7 +4337,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "26dbd418a466",
    "neu_seit": "2026-12-10"
@@ -4162,7 +4359,8 @@
     "kauf": false,
     "frage": true,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": true
    },
    "id": "2125f4006c2a",
    "neu_seit": "2026-12-10"
@@ -4183,7 +4381,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": true
+    "taeglich": true,
+    "werbung": true
    },
    "id": "ddf7b6b51799",
    "neu_seit": "2026-12-10"
@@ -4204,7 +4403,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "9054afb75635",
    "neu_seit": "2026-12-10"
@@ -4225,7 +4425,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "10cdc3ce98cc",
    "neu_seit": "2026-12-10"
@@ -4246,7 +4447,8 @@
     "kauf": false,
     "frage": true,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "f3b8f2fa9d3f",
    "neu_seit": "2026-12-10"
@@ -4267,7 +4469,8 @@
     "kauf": false,
     "frage": true,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "7e17c528a0a8",
    "neu_seit": "2026-12-10"
@@ -4288,7 +4491,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": true
+    "taeglich": true,
+    "werbung": false
    },
    "id": "a9dbc463cc94",
    "neu_seit": "2026-12-10"
@@ -4309,7 +4513,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "e0d5c87a498b",
    "neu_seit": "2026-12-10"
@@ -4330,7 +4535,8 @@
     "kauf": false,
     "frage": true,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "6f7e4b620715",
    "neu_seit": "2026-12-10"
@@ -4351,7 +4557,8 @@
     "kauf": false,
     "frage": true,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "2a12da1f3919",
    "neu_seit": "2026-12-10"
@@ -4372,7 +4579,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "0275a9d6465e",
    "neu_seit": "2026-12-10"
@@ -4393,7 +4601,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "7f897b827642",
    "neu_seit": "2026-12-10"
@@ -4414,7 +4623,8 @@
     "kauf": false,
     "frage": true,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "2b612eb996fd",
    "neu_seit": "2026-12-10"
@@ -4433,9 +4643,10 @@
     "registrierung": false,
     "app": false,
     "kauf": false,
-    "frage": false,
+    "frage": true,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "e1685ccf466a",
    "neu_seit": "2026-12-10"
@@ -4456,7 +4667,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "ac149551c921",
    "neu_seit": "2026-12-10"
@@ -4477,7 +4689,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "d158e338303a",
    "neu_seit": "2026-12-10"
@@ -4498,7 +4711,8 @@
     "kauf": false,
     "frage": true,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "7d7c3460985a",
    "neu_seit": "2026-12-10"
@@ -4519,7 +4733,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "62d1384f3dec",
    "neu_seit": "2026-12-10"
@@ -4540,7 +4755,8 @@
     "kauf": false,
     "frage": true,
     "social": true,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "b32123a3e3a6",
    "neu_seit": "2026-12-10"
@@ -4561,7 +4777,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "c12a16eb1fd8",
    "neu_seit": "2026-12-10"
@@ -4582,7 +4799,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": true
+    "taeglich": true,
+    "werbung": false
    },
    "id": "1fc3ab1c1ad2",
    "neu_seit": "2026-12-10"
@@ -4603,7 +4821,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "7c8a2349f634",
    "neu_seit": "2026-12-10"
@@ -4624,7 +4843,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "e2aa7a414946",
    "neu_seit": "2026-12-10"
@@ -4645,7 +4865,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "8b191ea986c3",
    "neu_seit": "2026-12-10"
@@ -4666,7 +4887,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "3da40af6d08b",
    "neu_seit": "2026-12-10"
@@ -4687,7 +4909,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "af018b8c57a7",
    "neu_seit": "2026-12-10"
@@ -4708,7 +4931,8 @@
     "kauf": false,
     "frage": true,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "21a7dcf322ba",
    "neu_seit": "2026-12-10"
@@ -4729,7 +4953,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "b0280a96202e",
    "neu_seit": "2026-12-10"
@@ -4750,7 +4975,8 @@
     "kauf": true,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "234376cdbf4f",
    "neu_seit": "2026-12-10"
@@ -4771,7 +4997,8 @@
     "kauf": false,
     "frage": false,
     "social": true,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "1d8600c4821f",
    "neu_seit": "2026-12-10"
@@ -4792,7 +5019,8 @@
     "kauf": false,
     "frage": true,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "864b9e8feefc",
    "neu_seit": "2026-12-10"
@@ -4813,7 +5041,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "e2b171f6441a",
    "neu_seit": "2026-12-10"
@@ -4832,9 +5061,10 @@
     "registrierung": false,
     "app": false,
     "kauf": false,
-    "frage": false,
+    "frage": true,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "f5a8dfcf9c54",
    "neu_seit": "2026-12-10"
@@ -4855,7 +5085,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "c4a9b2307b44",
    "neu_seit": "2026-12-10"
@@ -4876,7 +5107,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "cddcda0f7fc5",
    "neu_seit": "2026-12-10"
@@ -4897,7 +5129,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "f2e54718a58b",
    "neu_seit": "2026-12-10"
@@ -4918,7 +5151,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "4469984c1691",
    "neu_seit": "2026-12-10"
@@ -4939,7 +5173,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "ea3deb51abc4",
    "neu_seit": "2026-12-10"
@@ -4960,7 +5195,8 @@
     "kauf": false,
     "frage": true,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "d1b4ea204acb",
    "neu_seit": "2026-12-10"
@@ -4981,7 +5217,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": true
    },
    "id": "0f6e8e8ef11c",
    "neu_seit": "2026-12-10"
@@ -5002,7 +5239,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "750ae6965408",
    "neu_seit": "2026-12-10"
@@ -5023,7 +5261,8 @@
     "kauf": false,
     "frage": true,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "cee968283ca8",
    "neu_seit": "2026-12-10"
@@ -5044,7 +5283,8 @@
     "kauf": false,
     "frage": true,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "07a05c756728",
    "neu_seit": "2026-12-10"
@@ -5065,7 +5305,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": true
+    "taeglich": true,
+    "werbung": false
    },
    "id": "43bba6ddfe28",
    "neu_seit": "2026-12-10"
@@ -5086,7 +5327,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "c6335d100f74",
    "neu_seit": "2026-12-10"
@@ -5107,7 +5349,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "7c25ae0bd8e7",
    "neu_seit": "2026-12-10"
@@ -5128,7 +5371,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "f73a2e27e602",
    "neu_seit": "2026-12-10"
@@ -5149,7 +5393,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "fca272e7556e",
    "neu_seit": "2026-12-10"
@@ -5170,7 +5415,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "4c0f4683811f",
    "neu_seit": "2026-12-10"
@@ -5191,7 +5437,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "6d5b89191320",
    "neu_seit": "2026-12-10"
@@ -5204,7 +5451,7 @@
    "link": "https://netzwerk.adsplash.de/modules/affili/frontend/campaign/aktion,mensch,wunschgustchein,gewinnspiel,_478.html?idPartner=578&idCampaignAd=0&subId=&subIdentifier=&",
    "quelle": "Sparwelt",
    "anbieter": "Aktion Mensch e.V.",
-   "teilnahme": "schluss: 20. Dezember 2026",
+   "teilnahme": ".",
    "flags": {
     "newsletter": true,
     "registrierung": false,
@@ -5212,7 +5459,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "fa4a2a5af4d8",
    "neu_seit": "2026-12-10"
@@ -5233,7 +5481,8 @@
     "kauf": false,
     "frage": true,
     "social": false,
-    "taeglich": true
+    "taeglich": true,
+    "werbung": false
    },
    "id": "efaa2ba2c6bd",
    "neu_seit": "2026-12-10"
@@ -5254,7 +5503,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "f58ea6f37508",
    "neu_seit": "2026-12-10"
@@ -5275,7 +5525,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "3500fff513d0",
    "neu_seit": "2026-12-10"
@@ -5296,7 +5547,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "0979e91b67e2",
    "neu_seit": "2026-12-10"
@@ -5317,7 +5569,8 @@
     "kauf": false,
     "frage": true,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "c3854cfda0ac",
    "neu_seit": "2026-12-10"
@@ -5338,7 +5591,8 @@
     "kauf": false,
     "frage": true,
     "social": false,
-    "taeglich": true
+    "taeglich": true,
+    "werbung": false
    },
    "id": "48ece3b75d75",
    "neu_seit": "2026-12-10"
@@ -5351,7 +5605,7 @@
    "link": "https://www.ferrero-handzettel.de/netto-mon-cheri",
    "quelle": "Sparwelt",
    "anbieter": "Ferrero Deutschland GmbH",
-   "teilnahme": "schluss: 13. Dezember 2026",
+   "teilnahme": "",
    "flags": {
     "newsletter": false,
     "registrierung": false,
@@ -5359,7 +5613,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "e412236f689e",
    "neu_seit": "2026-12-10"
@@ -5372,7 +5627,7 @@
    "link": "https://netzwerk.adsplash.de/modules/affili/frontend/campaign/die,grosse,krombacher,geschenkejagd_481.html?idPartner=578&idCampaignAd=0&subId=&subIdentifier=&",
    "quelle": "Sparwelt",
    "anbieter": "Krombacher Brauerei Bernhard Schadeberg GmbH & Co. KG",
-   "teilnahme": "schluss: 23. Dezember 2026",
+   "teilnahme": "",
    "flags": {
     "newsletter": false,
     "registrierung": false,
@@ -5380,7 +5635,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "8f7b1a3e8927",
    "neu_seit": "2026-12-10"
@@ -5393,7 +5649,7 @@
    "link": "https://www.nescafe.com/de/unsere-aktionen/adventskalender",
    "quelle": "Sparwelt",
    "anbieter": "Nestlé Deutschland AG",
-   "teilnahme": "schluss: 24. Dezember 2026",
+   "teilnahme": ".",
    "flags": {
     "newsletter": false,
     "registrierung": false,
@@ -5401,7 +5657,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": true
+    "taeglich": true,
+    "werbung": false
    },
    "id": "87218cea8c64",
    "neu_seit": "2026-12-10"
@@ -5414,7 +5671,7 @@
    "link": "https://netzwerk.adsplash.de/modules/affili/frontend/campaign/gewinnarena,weihnachtsgewinnspiel_484.html?idPartner=578&idCampaignAd=0&subId=&subIdentifier=&",
    "quelle": "Sparwelt",
    "anbieter": "Seven.One Entertainment Group GmbH",
-   "teilnahme": "schluss: 24. Dezember 2026",
+   "teilnahme": "",
    "flags": {
     "newsletter": false,
     "registrierung": false,
@@ -5422,7 +5679,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": true
+    "taeglich": true,
+    "werbung": true
    },
    "id": "c5360d98a7c5",
    "neu_seit": "2026-12-10"
@@ -5435,7 +5693,7 @@
    "link": "https://pvn.mediamarkt.de/trck/eclick/558d070253b07071da7c50fb2dcb4090",
    "quelle": "Sparwelt",
    "anbieter": "MMS E-Commerce GmbH",
-   "teilnahme": "schluss: 27. Dezember 2026",
+   "teilnahme": "",
    "flags": {
     "newsletter": false,
     "registrierung": true,
@@ -5443,7 +5701,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "82b2563f6b67",
    "neu_seit": "2026-12-10"
@@ -5456,7 +5715,7 @@
    "link": "https://cdn.retailads.net/tc.php?t=100156C2180132364T",
    "quelle": "Sparwelt",
    "anbieter": "",
-   "teilnahme": "schluss: Bis auf Widerruf",
+   "teilnahme": "",
    "flags": {
     "newsletter": false,
     "registrierung": true,
@@ -5464,7 +5723,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "26b78cdf385a",
    "neu_seit": "2026-12-10"
@@ -5477,7 +5737,7 @@
    "link": "https://www.unsere-bauern.de/gewinnspiel/",
    "quelle": "Sparwelt",
    "anbieter": "",
-   "teilnahme": "schluss: Jeden Monat hast du erneut die Chance zu gewinnen.",
+   "teilnahme": "",
    "flags": {
     "newsletter": false,
     "registrierung": false,
@@ -5485,7 +5745,8 @@
     "kauf": false,
     "frage": true,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "6cec2d510215",
    "neu_seit": "2026-12-10"
@@ -5506,7 +5767,8 @@
     "kauf": false,
     "frage": false,
     "social": false,
-    "taeglich": false
+    "taeglich": false,
+    "werbung": false
    },
    "id": "b6224d4384c8",
    "neu_seit": "2026-12-10"
