@@ -107,6 +107,11 @@ def datum(s):
         return None
 
 
+LEAD = (r"gewinnarena|gewinn-arena|burda ?direct|gewinnspiel-gratis|gratis-gewinnspiel|auto-gewinnspiel\.com|mingle|"
+        r"respondi|freecash|horizoom|meinungsplatz|nielseniq|panel|umfrageportal|meinungsstudie|lead ?spot|toleadoo|"
+        r"inside ?lead|7sections|sweepstake")
+
+
 def flags(t):
     t = (t or "").lower()
     return {
@@ -117,6 +122,8 @@ def flags(t):
         "frage": bool(re.search(r"gewinnspielfrage|frage|quiz|rätsel|lösung", t)),
         "social": bool(re.search(r"instagram|facebook|tiktok|kommentier|folge |folgen", t)),
         "taeglich": bool(re.search(r"täglich|jeden tag|adventskalender|türchen", t)),
+        # Werbe-/Adress-Gewinnspiele (Daten werden für Werbung genutzt bzw. weitergegeben)
+        "werbung": bool(re.search(LEAD, t)),
     }
 
 
@@ -157,7 +164,7 @@ def parse_mystipendium(page, url):
         out.append({
             "titel": titel, "gewinn": gew, "wert": euro(wert_m.group(1)) if wert_m else None,
             "ende": ende.isoformat() if ende else None, "link": link, "quelle": "myStipendium",
-            "anbieter": name, "teilnahme": teil, "flags": flags(teil + " " + gew + " " + titel + " " + url),
+            "anbieter": name, "teilnahme": teil, "flags": flags(" ".join([teil, gew, titel, name, link, url])),
         })
     return out
 
@@ -237,13 +244,13 @@ def parse_sparwelt(page):
         if wert is None:
             wert = max_euro(titel + " " + gew)
         teil = ""
-        tm = re.search(r"(?:So nimmst du[^\n]*|Teilnahme)\s*:?\s*\n?([^\n]+)", plain)
+        tm = re.search(r"(?:So (?:nimmst|kannst) du[^\n]*teil[^\n]*|Teilnahme(?!schluss)\s*:)\s*\n?\s*(?:\d\.\s*)?([^\n]+)", plain)
         if tm:
-            teil = tm.group(1).strip()[:200]
+            teil = tm.group(1).strip(" -:")[:200]
         out.append({
             "titel": titel, "gewinn": gew[:300], "wert": wert, "ende": ende.isoformat() if ende else None,
             "link": link, "quelle": "Sparwelt", "anbieter": am.group(1).strip() if am else "",
-            "teilnahme": teil, "flags": flags(titel + " " + plain),
+            "teilnahme": teil, "flags": flags(" ".join([titel, plain, str(d.get("affiliateUrl") or "")])),
         })
     return out
 

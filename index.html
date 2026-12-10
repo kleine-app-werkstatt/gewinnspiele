@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#3b1f5c">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Gewinnspiele">
+<title>Gewinnspiel-Assistent</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <h1 id="title">Gewinnspiele</h1>
+  <button id="refresh" class="icon-btn" aria-label="Aktualisieren" title="Aktualisieren">⟳</button>
+</header>
+
+<main>
+  <!-- Liste -->
+  <section id="v-list" class="view active">
+    <div id="profile-hint" class="card warn hidden">
+      <b>Erst Profil anlegen:</b> Unter „Profil“ deine Daten eintragen und das Lesezeichen „Ausfüllen“ einrichten.
+    </div>
+    <div class="card filters">
+      <div class="frow">
+        <input id="q" type="search" placeholder="Suchen (z. B. Reise, E-Bike, Gutschein)" autocomplete="off">
+      </div>
+      <div class="frow">
+        <label class="sel">Mindestwert
+          <select id="f-min">
+            <option value="0">alle</option><option value="50">ab 50 €</option><option value="100">ab 100 €</option>
+            <option value="250">ab 250 €</option><option value="500">ab 500 €</option><option value="1000">ab 1.000 €</option>
+            <option value="5000">ab 5.000 €</option>
+          </select>
+        </label>
+        <label class="sel">Sortieren
+          <select id="f-sort">
+            <option value="wert">Höchster Wert</option><option value="ende">Endet bald</option><option value="neu">Neueste</option>
+          </select>
+        </label>
+      </div>
+      <details id="fdet"><summary id="fsum">Filter</summary>
+      <div class="toggles">
+        <label><input type="checkbox" id="f-werbung"> ohne Werbe-/Adress-Gewinnspiele</label>
+        <label><input type="checkbox" id="f-newsletter"> ohne Newsletter-Pflicht</label>
+        <label><input type="checkbox" id="f-registrierung"> ohne Registrierung</label>
+        <label><input type="checkbox" id="f-app"> ohne App</label>
+        <label><input type="checkbox" id="f-kauf"> ohne Kauf/Kassenbon</label>
+        <label><input type="checkbox" id="f-ohnewert"> auch ohne Wertangabe</label>
+        <label><input type="checkbox" id="f-neu"> nur neue seit letztem Besuch</label>
+      </div></details>
+    </div>
+    <div id="status" class="small muted status"></div>
+    <div id="list"></div>
+  </section>
+
+  <!-- Täglich -->
+  <section id="v-daily" class="view">
+    <div class="card small muted">Gewinnspiele, bei denen du schon mitgemacht hast und <b>täglich erneut</b> teilnehmen darfst
+      (z. B. Adventskalender). Oben stehen die, bei denen du heute noch nicht warst.</div>
+    <div id="daily"></div>
+  </section>
+
+  <!-- Erledigt / Tracker -->
+  <section id="v-done" class="view">
+    <div id="stats" class="card stats"></div>
+    <div id="done"></div>
+  </section>
+
+  <!-- Profil -->
+  <section id="v-prof" class="view">
+    <div class="card">
+      <h2>Meine Daten</h2>
+      <p class="small muted">Bleiben nur auf diesem iPhone (kein Server, kein Upload). Nur ausfüllen, was du wirklich angeben willst –
+        leere Felder bleiben auch im Formular leer.</p>
+      <div class="grid2">
+        <label>Anrede<select id="p-anrede"><option>Herr</option><option>Frau</option><option>Divers</option></select></label>
+        <label>Geburtsdatum<input id="p-geb" type="date"></label>
+        <label>Vorname<input id="p-vorname" autocomplete="given-name"></label>
+        <label>Nachname<input id="p-nachname" autocomplete="family-name"></label>
+      </div>
+      <label>E-Mail (am besten eine eigene Gewinnspiel-Adresse)<input id="p-email" type="email" autocomplete="email" inputmode="email"></label>
+      <div class="grid2 g31">
+        <label>Straße<input id="p-strasse" autocomplete="address-line1"></label>
+        <label>Nr.<input id="p-hausnr"></label>
+      </div>
+      <div class="grid2 g13">
+        <label>PLZ<input id="p-plz" inputmode="numeric" autocomplete="postal-code"></label>
+        <label>Ort<input id="p-ort" autocomplete="address-level2"></label>
+      </div>
+      <div class="grid2">
+        <label>Land<input id="p-land" placeholder="Deutschland"></label>
+        <label>Telefon (optional)<input id="p-telefon" type="tel" autocomplete="tel"></label>
+      </div>
+      <label class="check"><input type="checkbox" id="p-plus"> <span><b>E-Mail mit „+Seitenname“</b> (z. B. name+lidl@gmail.com) – so siehst du später,
+        wer deine Adresse weitergibt. <span class="muted">Nur aktivieren, wenn dein E-Mail-Anbieter das unterstützt (Gmail, iCloud, Outlook, GMX: ja).</span></span></label>
+      <button id="p-save" class="btn primary wide">Speichern</button>
+    </div>
+
+    <div class="card">
+      <h2>Lesezeichen „Ausfüllen“ einrichten</h2>
+      <p class="small">Einmalig, dauert 1 Minute. Danach füllt ein Tipp auf das Lesezeichen jedes Gewinnspiel-Formular in Safari aus.
+        Häkchen (Teilnahmebedingungen, Datenschutz) und „Absenden“ machst du selbst.</p>
+      <ol class="steps small">
+        <li>Unten auf <b>„Code kopieren“</b> tippen.</li>
+        <li>In <b>Safari</b> irgendeine Seite öffnen → Teilen-Symbol → <b>„Lesezeichen hinzufügen“</b> → Name <b>Ausfüllen</b>, Ort <b>Favoriten</b> → Sichern.</li>
+        <li>Lesezeichen-Symbol (Buch) → <b>Bearbeiten</b> → „Ausfüllen“ antippen → Adresse komplett löschen → <b>Code einfügen</b> → Fertig.</li>
+        <li>Benutzen: Auf der Gewinnspiel-Seite oben in die <b>Adressleiste</b> tippen → unter Favoriten <b>„Ausfüllen“</b> antippen.</li>
+      </ol>
+      <button id="bm-copy" class="btn primary wide">Code kopieren</button>
+      <p class="small muted">Nach Änderungen am Profil den Code neu kopieren und im Lesezeichen ersetzen.
+        Öffnet sich ein Gewinnspiel in einem Fenster ohne Adressleiste, unten rechts auf das <b>Safari-Symbol</b> tippen.</p>
+      <details class="small"><summary>Ohne Lesezeichen: Daten einzeln kopieren</summary>
+        <div id="copylist" class="copylist"></div>
+      </details>
+    </div>
+  </section>
+
+  <!-- Mehr -->
+  <section id="v-more" class="view">
+    <div class="card">
+      <h2>Eigenes Gewinnspiel hinzufügen</h2>
+      <label>Link<input id="m-link" type="url" placeholder="https://…" inputmode="url"></label>
+      <label>Titel / Gewinn<input id="m-titel" placeholder="z. B. E-Bike bei XY"></label>
+      <div class="grid2">
+        <label>Wert in €<input id="m-wert" inputmode="decimal"></label>
+        <label>Endet am<input id="m-ende" type="date"></label>
+      </div>
+      <label class="check"><input type="checkbox" id="m-taeglich"> täglich erneut teilnehmen möglich</label>
+      <button id="m-add" class="btn primary wide">Hinzufügen</button>
+    </div>
+    <div class="card">
+      <h2>Datensicherung</h2>
+      <p class="small muted">Profil, Teilnahmen und Gewinne als Datei sichern bzw. zurückholen (z. B. für ein neues iPhone).</p>
+      <div class="grid2">
+        <button id="b-export" class="btn">Sichern</button>
+        <label class="btn filebtn">Zurückholen<input id="b-import" type="file" accept="application/json,.json"></label>
+      </div>
+    </div>
+    <div class="card">
+      <h2>So funktioniert's</h2>
+      <p class="small">Mehrmals täglich sammelt ein Skript auf GitHub öffentliche Gewinnspiel-Übersichten (Sparwelt, myStipendium) ein.
+        Die App zeigt sie gefiltert an. Tippst du auf <b>Mitmachen</b>, öffnet sich das Gewinnspiel; mit dem Lesezeichen sind die Felder
+        in Sekunden ausgefüllt. Kommst du zurück, fragt die App, ob du teilgenommen hast, und merkt es sich.</p>
+      <p class="small"><b>Fair bleiben:</b> Teilnahmebedingungen kurz prüfen – viele erlauben nur eine Teilnahme pro Person und schließen
+        automatisierte Teilnahme aus. Deshalb schickt die App nie selbst etwas ab. <b>Werbe-/Adress-Gewinnspiele</b> (z. B. Gewinnarena,
+        BurdaDirect, Umfrage-Panels) nutzen deine Daten für Werbeanrufe und -post; sie sind standardmäßig ausgeblendet.</p>
+      <p class="small muted">Keine Gewähr für Angaben, Werte und Fristen. Alles bleibt auf diesem Gerät, kein Tracking.</p>
+      <p class="small muted" id="ver"></p>
+    </div>
+  </section>
+</main>
+
+<nav class="tabs">
+  <button data-v="list" class="active"><span>🎁</span>Gewinnspiele</button>
+  <button data-v="daily"><span>📅</span>Täglich<i id="badge-daily" class="badge hidden"></i></button>
+  <button data-v="done"><span>✓</span>Erledigt</button>
+  <button data-v="prof"><span>👤</span>Profil</button>
+  <button data-v="more"><span>⋯</span>Mehr</button>
+</nav>
+
+<div id="sheet" class="sheet hidden" role="dialog" aria-modal="true">
+  <div class="sheet-box">
+    <div id="sheet-body"></div>
+  </div>
+</div>
+<div id="toast"></div>
+<script src="app.js"></script>
+</body>
+</html>
