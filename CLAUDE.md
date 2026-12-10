@@ -19,5 +19,6 @@ Antworten auf Deutsch, kurz, Schritt für Schritt. Gleicher Aufbau wie `kleine-a
 - Tracker: `S.teil[id].status` offen | gewonnen | erhalten | nichts (+ gewDatum, preis). „Meine“ → Offen (Mail-Hinweise, Gewinn unterwegs,
   Auslosung vorbei), Postfach, Alle. Zuordnung Mail↔Teilnahme über +Kürzel (= vorletzter Teil des Hostnamens) oder Absender-Domain.
 - Filter-Voreinstellung: ohne Werbung und ohne Kauf aktiv (`fv` = Version der Voreinstellungen, Migration in `load()`).
+- „Mitmachen“ öffnet in der Home-Bildschirm-App per `x-safari-https://` direkt das echte Safari (Favorit „Ausfüllen“ erreichbar), Fallback window.open.
 - Bei Änderungen `VERSION` in `sw.js` und `APP_VERSION` in `app.js` erhöhen.
 - Ehrlich bleiben: Teilnahmebedingungen verbieten oft automatisierte Teilnahme → App bleibt halbautomatisch.

@@ -1,6 +1,6 @@
 // Gewinnspiel-Assistent – alles läuft auf dem Gerät (localStorage "gs.v1"). Bei Änderungen APP_VERSION und VERSION in sw.js erhöhen.
 "use strict";
-const APP_VERSION = "1.3";
+const APP_VERSION = "1.4";
 const KEY = "gs.v1";
 const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];
@@ -353,8 +353,19 @@ function renderAll() { renderList(); renderDaily(); renderDone(); renderOffen();
 // ---------- Aktionen ----------
 function finde(id) { return alle().find((g) => g.id === id) || (S.teil[id] && { id, ...S.teil[id] }); }
 
+const standalone = () => window.navigator.standalone === true || window.matchMedia("(display-mode: standalone)").matches;
 function oeffnen(g, daily) {
   S.pending = { id: g.id, t: Date.now(), daily: !!daily }; save();
+  // Vom Home-Bildschirm aus direkt im richtigen Safari öffnen (mit Adressleiste und Favoriten „Ausfüllen“).
+  // iOS kennt dafür das Schema x-safari-https://. Klappt das nicht, normal öffnen.
+  if (standalone() && S.safari !== false && /^https?:\/\//.test(g.link) && /iPhone|iPad|iPod/.test(navigator.userAgent)) {
+    let weg = false;
+    const merk = () => { weg = true; };
+    document.addEventListener("visibilitychange", merk, { once: true });
+    location.href = "x-safari-" + g.link;
+    setTimeout(() => { document.removeEventListener("visibilitychange", merk); if (!weg && document.visibilityState === "visible") window.open(g.link, "_blank", "noopener"); }, 1500);
+    return;
+  }
   window.open(g.link, "_blank", "noopener");
 }
 
