@@ -1,7 +1,7 @@
 {
- "stand": "2026-12-10T15:45+01:00",
+ "stand": "2026-12-10T19:46+01:00",
  "quellen": {
-  "https://www.sparwelt.de/gewinnspiele": 26,
+  "https://www.sparwelt.de/gewinnspiele": 28,
   "https://www.mystipendium.de/geld/kostenlose-gewinnspiele": 246,
   "https://www.mystipendium.de/geld/adventskalender-gewinnspiele": 48,
   "https://www.mystipendium.de/geld/gewinnspiele-heute": 1,
@@ -4300,13 +4300,13 @@
    "neu_seit": "2026-12-10"
   },
   {
-   "titel": "Dein Sofortgewinn: Ein großes Gaming-Paket",
-   "gewinn": "Ein Gaming-Paket bestehend aus einem ASUS ROG Zephyrus G16 Gaming-Laptop, einem Dell Alienware QD-OLED Gaming-Monitor, einer RAZER Huntsman V3 Pro 8K Gaming-Tastatur und einer RAZER Naga V3 Pro Gaming-Maus",
+   "titel": "Gewinne einen BMW X3 20 xDrive",
+   "gewinn": "Ein BMW X3 20 xDrive in Dune Grey metallic",
    "wert": 950.0,
-   "ende": "2026-12-14",
-   "link": "https://www.awin1.com/cread.php?awinmid=11355&awinaffid=320207&ued=https%3A%2F%2Fwww.computeruniverse.net%2Fde%2Fnewsletter",
+   "ende": "2026-12-26",
+   "link": "https://www.awin1.com/cread.php?awinmid=13936&awinaffid=320207&ued=https%3A%2F%2Fwww.lidl.de%2Fc%2Flidl-gewinnspiele%2Fs10019702",
    "quelle": "Sparwelt",
-   "anbieter": "Computeruniverse, eine Marke der Cyberport SE.",
+   "anbieter": "Lidl Digital Deutschland GmbH & Co. KG",
    "teilnahme": ".",
    "flags": {
     "newsletter": true,
@@ -5708,11 +5708,11 @@
    "neu_seit": "2026-12-10"
   },
   {
-   "titel": "Einmal kostenlos mitspielen und tolle Preise gewinnen",
+   "titel": "Kostenlose Gewinnspiele bei GewinnArena entdecken",
    "gewinn": "Autos, E-Roller, Technik, Bargeld und vieles mehr",
    "wert": null,
    "ende": null,
-   "link": "https://cdn.retailads.net/tc.php?t=100156C2180132364T",
+   "link": "https://cdn.retailads.net/tc.php?t=100156C2180150979B",
    "quelle": "Sparwelt",
    "anbieter": "",
    "teilnahme": "",
@@ -5722,9 +5722,9 @@
     "app": false,
     "kauf": false,
     "frage": false,
-    "social": false,
+    "social": true,
     "taeglich": false,
-    "werbung": false
+    "werbung": true
    },
    "id": "26b78cdf385a",
    "neu_seit": "2026-12-10"
