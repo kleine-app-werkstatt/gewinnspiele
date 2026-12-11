@@ -1,13 +1,13 @@
 {
- "stand": "2026-12-11T16:01+01:00",
+ "stand": "2026-12-11T19:40+01:00",
  "quellen": {
   "https://www.sparwelt.de/gewinnspiele": 30,
-  "https://www.mystipendium.de/geld/kostenlose-gewinnspiele": 245,
-  "https://www.mystipendium.de/geld/adventskalender-gewinnspiele": 48,
-  "https://www.mystipendium.de/geld/gewinnspiele-heute": 0,
-  "https://www.mystipendium.de/geld/reise-gewinnen": 152
+  "https://www.mystipendium.de/geld/kostenlose-gewinnspiele": 317,
+  "https://www.mystipendium.de/geld/adventskalender-gewinnspiele": 110,
+  "https://www.mystipendium.de/geld/gewinnspiele-heute": 1,
+  "https://www.mystipendium.de/geld/reise-gewinnen": 156
  },
- "anzahl": 262,
+ "anzahl": 332,
  "gewinnspiele": [
   {
    "titel": "*NEU* 10.000x 50 € REWE Bonus-Guthaben im Adventskalender der REWE App",
@@ -610,6 +610,30 @@
    "neu_seit": "2026-12-10"
   },
   {
+   "titel": "*NEU* 30 Jahre AIDA – 30 Türchen mit AIDA Reisegutscheinen im Gesamtwert von 37.000 €",
+   "gewinn": "1x AIDA Gutschein im Wert von 3.000 € (Zusatzverlosung unter allen, die bei allen 30 Türchen mitmachen); 34x AIDA Gutschein im Wert von je 1.000 €",
+   "wert": 37000.0,
+   "ende": "2026-12-30",
+   "link": "https://www.aida.de/adventskalender.40427.html",
+   "quelle": "myStipendium",
+   "anbieter": "",
+   "teilnahme": "Öffne die Türchen im AIDA Online-Adventskalender und nimm an den täglichen Verlosungen teil. Wer bei allen 30 Türchen mitmacht, hat zusätzlich die Chance auf den 3.000 € Gutschein.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": false,
+    "social": false,
+    "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
+    "werbung": false
+   },
+   "id": "caf8cb0cf465",
+   "neu_seit": "2026-12-11"
+  },
+  {
    "titel": "FOCUS online Adventskalender: 10.000 € Cash gewinnen",
    "gewinn": "Hauptgewinn: 10.000 € Cash von der Deutschen Fernsehlotterie; Reisen: Thailand-Urlaub für zwei mit Emirates Holidays, A-ROSA, nicko cruises; Technik und Haushalt: Segway, ECOVACS, Nintendo, Jacob Jensen, Russell Hobbs, TITAN, Teufel und vieles mehr",
    "wert": 33000.0,
@@ -848,6 +872,54 @@
    },
    "id": "b7ea93842890",
    "neu_seit": "2026-12-10"
+  },
+  {
+   "titel": "*NEU* 32 Türchen voller Weihnachtsfreude: Gewinne Städtetrips, Skiurlaub in Kärnten, iPhones, PlayStation 5, Thermomix und über 750 weitere Sachpreise",
+   "gewinn": "3x Städtetrip-Wochenende für 2 Personen in Wien; 1x Städtetrip-Wochenende für 2 Personen nach Amsterdam; 1x Reise nach Kärnten: 7 Nächte Skiurlaub für 2 Personen; 2x Apple iPhone Duo; 5x Apple iPhone 18 Pro; 3x Apple iPhone 15 128 GB; 6x Apple iPad Air 11; 1x SONY PlayStation 5 inkl. 2 DualSense Con",
+   "wert": 26541.0,
+   "ende": "2026-12-24",
+   "link": "https://www.netto-online.de/ueber-netto/adventskalender-2026.chtm",
+   "quelle": "myStipendium",
+   "anbieter": "",
+   "teilnahme": "Öffne täglich das Türchen des Netto APPventskalenders in der Netto plus App und sichere Dir Deine Gewinnchance (ab 18 Jahren, Wohnsitz in Deutschland).",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": true,
+    "kauf": false,
+    "frage": false,
+    "social": false,
+    "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
+    "werbung": false
+   },
+   "id": "72032830875d",
+   "neu_seit": "2026-12-11"
+  },
+  {
+   "titel": "*NEU* Täglich 1.000 € für Ihre Weihnachtseinkäufe bei EDEKA NORDWEST",
+   "gewinn": "24x EDEKA NORDWEST Einkaufsgutschein im Wert von 1.000 € (täglich vom 1. bis 24.12.); 1x Gutschein im Wert von 1.000 € (Extra-Verlosung unter allen Sprachnachrichten über die App ARD Sounds)",
+   "wert": 25000.0,
+   "ende": "2026-12-24",
+   "link": "https://www1.wdr.de/radio/wdr4/aktionen/weihnachtsbonus/wdr-vier-weihnachtsbonus-100.html",
+   "quelle": "myStipendium",
+   "anbieter": "",
+   "teilnahme": "Fülle das Anmeldeformular aus und melde dich am Telefon mit \"Guten Morgen WDR 4\", wenn WDR 4 morgens zwischen 6 und 11 Uhr anruft. Für die Extra-Chance schickst du eine Sprachnachricht an WDR 4 über die App ARD Sounds.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": true,
+    "kauf": true,
+    "frage": false,
+    "social": false,
+    "taeglich": true,
+    "umfrage": false,
+    "kalender": false,
+    "werbung": false
+   },
+   "id": "8cf717d6471a",
+   "neu_seit": "2026-12-11"
   },
   {
    "titel": "Gewinne ein E-Trekking Bike im Wert von 2.499 €",
@@ -1138,6 +1210,30 @@
    "neu_seit": "2026-12-10"
   },
   {
+   "titel": "Gewinne einen Fiat 500E",
+   "gewinn": "Ein Fiat 500E",
+   "wert": 19990.0,
+   "ende": "2026-12-13",
+   "link": "https://www.ferrero-handzettel.de/netto-mon-cheri",
+   "quelle": "Sparwelt",
+   "anbieter": "Ferrero Deutschland GmbH",
+   "teilnahme": "Fülle das Teilnahmeformular mit deinen Kontaktdaten (Name, E-Mail-Adresse, Geburtsdatum, Postleitzahl) aus und klicke auf \"Senden\".",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": false,
+    "social": false,
+    "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
+    "werbung": false
+   },
+   "id": "e412236f689e",
+   "neu_seit": "2026-12-10"
+  },
+  {
    "titel": "Gewinne über 1 Mio. Gratisartikel, Technik-Highlights und Traumreisen im Rossmann App-Adventskalender",
    "gewinn": "10x Apple Watch; 10x Philips Kaffeevollautomat; 10x Ninja Doppelkammer-Heißluftfritteuse; 10x Nintendo Switch 2; 1x Reisegutschein für die aja Hotels; 1x Reisegutschein für das SCHLOSS Hotel Fleesensee; 1x Reisegutschein für das MAREMÜRITZ Yachthafen Resort; 1x Reisegutschein für das Hotel Der Löwe ",
    "wert": 19500.0,
@@ -1184,6 +1280,54 @@
    },
    "id": "b7f4d7fe68a5",
    "neu_seit": "2026-12-10"
+  },
+  {
+   "titel": "*NEU* 24 Türchen voller Überraschungen: Gewinne ein CHIKE E-Dog E-Bike für Gassirunden auf drei Rädern, einen Traumurlaub mit Hund im Zillertal und viele weitere Preise!",
+   "gewinn": "1x CHIKE E-Dog E-Bike; 1x Traumurlaub mit Hund im Zillertal (4 Nächte für 2 Personen & Vierbeiner in der Panoramasuite im Naturidyll Hotel Magdalena inkl. Dreiviertelpension); 1x Bosch Luftreiniger; 1x Samsung Galaxy S26+ (256 GB); 5x 500 € Gutschein für ein Reisemobil; 3x NINJA CRISPi Dual Zone Gla",
+   "wert": 17696.0,
+   "ende": "2026-12-24",
+   "link": "https://www.fressnapf.de/aktionen-angebote/online-adventskalender/",
+   "quelle": "myStipendium",
+   "anbieter": "",
+   "teilnahme": "Öffne vom 01. bis 24.12. täglich ein Türchen im Online-Adventskalender.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": false,
+    "social": false,
+    "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
+    "werbung": false
+   },
+   "id": "8287aae3abc6",
+   "neu_seit": "2026-12-11"
+  },
+  {
+   "titel": "*NEU* Traumreisen hinter 24 Türchen – von Zell am See über Kroatien bis Hurghada",
+   "gewinn": "24x Tagesgewinn (Reise, je ein Gewinn pro Türchen); 1x 7 Nächte für 2 Personen im Palm Beach Resort in Hurghada (Ägypten) mit All Inclusive, Meerblick-Upgrade und einem Ausflug (Level 3); 1x 5 Nächte für 2 Erwachsene und 2 Kinder im Arba Resort, Valamar Collection auf Rab (Kroatien) mit All Inclusiv",
+   "wert": 16825.0,
+   "ende": "2026-12-26",
+   "link": "https://www.holidaycheck.de/adventskalender",
+   "quelle": "myStipendium",
+   "anbieter": "",
+   "teilnahme": "Öffne täglich ein Türchen, schau Dir das Video an, beantworte die Gewinnspielfrage und klicke nach Login bzw. Registrierung im MeinHolidayCheck-Konto auf „Jetzt mitmachen“. Verpasste Türchen können bis zum 26. Dezember nachgeholt werden.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": true,
+    "app": false,
+    "kauf": false,
+    "frage": true,
+    "social": false,
+    "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
+    "werbung": false
+   },
+   "id": "8c02dc606566",
+   "neu_seit": "2026-12-11"
   },
   {
    "titel": "*NEU* Gewinne Preise aus der Welt von Beauty, Fashion, Schmuck, Uhren, Technik und Interior sowie luxuriöse Hotel-Auszeiten",
@@ -1306,6 +1450,30 @@
    "neu_seit": "2026-12-10"
   },
   {
+   "titel": "*NEU* Gewinne ein Gravel Bike und tägliche Preise im Delius-Klasing-Adventskalender",
+   "gewinn": "1x Myvelo Gavia Gravel Bike im Wert von 1.699 €; 1x Tagespreis hinter jedem Adventskalendertürchen; 1x Dankeschön von Jacques’ Wein-Depot für Teilnehmer ohne Hauptpreis",
+   "wert": 15000.0,
+   "ende": "2026-12-24",
+   "link": "https://www.yacht.de/adventskalender/",
+   "quelle": "myStipendium",
+   "anbieter": "Yacht Adventskalender 2026 - Gewinnspiel",
+   "teilnahme": "Öffne vom 1. bis 24. Dezember täglich ein Türchen und sende das ausgefüllte Formular ab. Für jedes Türchen ist eine separate Teilnahme erforderlich. Verpasste Türchen sind bis zum 24. Dezember nachholbar.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": false,
+    "social": false,
+    "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
+    "werbung": false
+   },
+   "id": "a644a6be61cf",
+   "neu_seit": "2026-12-11"
+  },
+  {
    "titel": "*NEU* Gewinne ein Scott Sweep E-Bike und täglich hochwertige Preise im GALA-Adventskalender",
    "gewinn": "1x Scott Sweep E-Bike im Wert von 2.599 €; Tagespreise hinter 24 Türchen, u. a. Hotelgutscheine, Genuss- und Fashionprodukte, Technik, Konzertkarten und Gutscheine",
    "wert": 15000.0,
@@ -1402,6 +1570,30 @@
    "neu_seit": "2026-12-10"
   },
   {
+   "titel": "*NEU* Gewinne ein Amflow PX Carbon PRO E-Bike und weitere Preise für Bike-Fans",
+   "gewinn": "1x Hauptgewinn: Amflow PX Carbon PRO im Wert von 9.999 €; 24x weitere Preise für Bike-Fans (z.B. Vaude CityGo Bike 23 II Rucksack, Rennradsattel, Smart Helm)",
+   "wert": 12500.0,
+   "ende": "2026-12-24",
+   "link": "https://ekone.de/adventskalender/",
+   "quelle": "myStipendium",
+   "anbieter": "ekone Adventskalender 2026 - Gewinnspiel",
+   "teilnahme": "Öffne das jeweilige Türchen und fülle das Gewinnspiel-Formular aus.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": false,
+    "social": false,
+    "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
+    "werbung": false
+   },
+   "id": "38d6fac66826",
+   "neu_seit": "2026-12-11"
+  },
+  {
    "titel": "Gewinne eine Ducati Desmo450 MX im Wert von 12.490 €",
    "gewinn": "1x Ducati Desmo450 MX",
    "wert": 12490.0,
@@ -1450,6 +1642,30 @@
    "neu_seit": "2026-12-10"
   },
   {
+   "titel": "Gewinne einen BMW M3 für 6 Monate",
+   "gewinn": "1x BMW M3 Competition M xDrive Touringr für Nutzungszeitraum sechs Monate inkl. 12.000 Freikilometer",
+   "wert": 12000.0,
+   "ende": "2026-12-27",
+   "link": "https://www.bmw.de/de/mehr-bmw/landingpage/bmw-M-Special-2026.html",
+   "quelle": "myStipendium",
+   "anbieter": "BMW M Modell 2026 - Gewinnspiel",
+   "teilnahme": "Fülle das Gewinnspielformular aus.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": false,
+    "social": false,
+    "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
+    "werbung": false
+   },
+   "id": "9e8664424b20",
+   "neu_seit": "2026-12-11"
+  },
+  {
    "titel": "Gewinne 4 Bundesliga-Tickets inkl. Übernachtung und Anreise mit dem Hyundai Ioniq 9",
    "gewinn": "17x 4 Tickets für ein Bundesliga-Auswärtsspiel von Eintracht Frankfurt inkl. 4-Sterne-Übernachtung und Anreise mit dem Hyundai Ioniq 9",
    "wert": 12000.0,
@@ -1472,6 +1688,30 @@
    },
    "id": "c37c64f27075",
    "neu_seit": "2026-12-10"
+  },
+  {
+   "titel": "*NEU* 24 Türchen voller Tauch-Equipment und Reisen im Gesamtwert von über 11.000 Euro",
+   "gewinn": "24x Tagesgewinn (Tauch-Equipment und Reisen, ein Preis pro Adventskalender-Türchen)",
+   "wert": 11000.0,
+   "ende": "2026-12-24",
+   "link": "https://www.tauchen.de/adventskalender/",
+   "quelle": "myStipendium",
+   "anbieter": "",
+   "teilnahme": "Klicke vom 1. bis 24. Dezember täglich auf das Türchen des Tages und fülle das Gewinn-Formular aus. Die Teilnahme ist einmal pro Tag und E-Mail-Adresse möglich.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": false,
+    "social": false,
+    "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
+    "werbung": false
+   },
+   "id": "d5fd37a5f72e",
+   "neu_seit": "2026-12-11"
   },
   {
    "titel": "Gewinne eine Traumreise nach Italien oder eine Vespa Primavera",
@@ -1690,6 +1930,30 @@
    "neu_seit": "2026-12-10"
   },
   {
+   "titel": "*NEU* Täglich neue Smart-Home-Technikpreise im Adventskalender von COMPUTER BILD und tink",
+   "gewinn": "1x Philips Hue Festavia Lichterkette; 1x Paar Abus Eyseo 360° Innenkameras; 1x 6er-Set tink Basics Heizkörperthermostate; 1x 2er-Set eufy SoloCam S340 + HomeBase 3; 1x tado° X Starter Kit; 1x Aura Frames Aspen; 1x TP-Link Kasa KE100 Kit; 1x Bosch Smart Home Starter-Set Heizung II; 1x Abus Smartvest ",
+   "wert": 10000.0,
+   "ende": "2027-01-01",
+   "link": "https://www.computerbild.de/adventskalender/",
+   "quelle": "myStipendium",
+   "anbieter": "",
+   "teilnahme": "Öffne täglich das Türchen im Adventskalender, beantworte die Tagesfrage richtig und gib eine gültige E-Mail-Adresse im Gewinnspielformular an. Verpasste Türchen können bis einschließlich 01.01.2027 nachgeholt werden.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": true,
+    "social": false,
+    "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
+    "werbung": false
+   },
+   "id": "2b4c93ea555e",
+   "neu_seit": "2026-12-11"
+  },
+  {
    "titel": "Gewinne eine BMW i3 Limousine für 6 Monate",
    "gewinn": "1x BMW i3 Limousine für einen Nutzungszeitraum von sechs Monaten inkl. 12.000 Freikilometern oder einen exklusiven Roadtrip in der neuen BMW i3 Limousine nach Bologna. Am 11. Februar 2027 wartet dort das EuroLeague-Rückspiel des FC Bayern Basketball gegen Virtus Bologna auf Dich und Deine Begleitung",
    "wert": 10000.0,
@@ -1858,6 +2122,30 @@
    "neu_seit": "2026-12-10"
   },
   {
+   "titel": "*NEU* 24 Tage Freiberger Adventskalender: täglich neue Fanartikel, Brauhausführungen, Bollerwagen und eine Schlittenfahrt für 10 Personen",
+   "gewinn": "1x Gutschein Fahrt mit Schlitten/Pferdefuhrwerk für 10 Personen; 3x Freiberger Bollerwagen; 3x Freiberger Bierkastengrill; 3x Freiberger Brauhausführung für 4 Personen; 3x Freiberger Schwibbogen; 3x Freiberger Fußmatte; 3x Freiberger Haamit-Kistl; 9x Freiberger Bockbierbrandkelch 0,35l; 9x Freiberge",
+   "wert": 8729.0,
+   "ende": "2026-12-24",
+   "link": "https://www.freiberger-pils.de/gewinnspiel/adventskalender/",
+   "quelle": "myStipendium",
+   "anbieter": "",
+   "teilnahme": "Öffne täglich das Türchen, beantworte die Gewinnspielfrage im Antwortfeld und fülle das Teilnahmeformular aus – bei richtiger Antwort landest du im Lostopf der jeweiligen Tagesverlosung.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": true,
+    "social": false,
+    "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
+    "werbung": false
+   },
+   "id": "222ea9439492",
+   "neu_seit": "2026-12-11"
+  },
+  {
    "titel": "Gewinne eine Traumreise für 2 Personen",
    "gewinn": "1x ab 10. Oktober: eine Reise für zwei Personen auf die Azoren-Insel São Miguel; 1x ab 10. November: eine Reise für zwei Personen ins malerische Südengland; 1x ab 10. Dezember: eine Reise für zwei Personen nach Andalusien",
    "wert": 8334.0,
@@ -1880,6 +2168,30 @@
    },
    "id": "55a373639498",
    "neu_seit": "2026-12-10"
+  },
+  {
+   "titel": "*NEU* Traumreisen hinter den Türchen des Urlaubspiraten Adventskalenders",
+   "gewinn": "1x Japan Reise; 1x New York Reise; 22x weitere Tagespreise hinter den Adventskalender-Türchen",
+   "wert": 8300.0,
+   "ende": "2026-12-27",
+   "link": "https://highlights.urlaubspiraten.de/adventskalender-2026",
+   "quelle": "myStipendium",
+   "anbieter": "",
+   "teilnahme": "Öffne das heutige Türchen, trage deine E-Mail-Adresse ein und bestätige deine Teilnahme über die E-Mail, die dir zugeschickt wird.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": false,
+    "social": false,
+    "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
+    "werbung": false
+   },
+   "id": "a68a276ad798",
+   "neu_seit": "2026-12-11"
   },
   {
    "titel": "*NEU* Täglich neue Preise rund um Gaming, Hardware und Software im mindfactory Adventskalender",
@@ -2122,6 +2434,54 @@
    "neu_seit": "2026-12-10"
   },
   {
+   "titel": "*NEU* Täglich im Advent einen Urlaub in Oberösterreich gewinnen – vom Chalet-Winterurlaub bis zur Wellnessauszeit",
+   "gewinn": "1x Winterurlaub für 4 Personen im Chalet Jochwand in Bad Goisern; 1x Day SPAplus für 2 Personen im Spa Resort Geinberg; 1x Weihnachtsschmaus für 2 Personen samt Übernachtung im Gmundnerberghaus; 1x Zwei Nächte für 2 Personen im Hotel Ploberger inkl. Welser Weihnachtsfreude; 1x Wellnessauszeit für 2 ",
+   "wert": 6609.0,
+   "ende": "2026-12-24",
+   "link": "https://www.oberoesterreich.at/adventkalender.html",
+   "quelle": "myStipendium",
+   "anbieter": "",
+   "teilnahme": "Öffne täglich das aktuelle Türchen im Adventkalender, klicke auf „Zum Gewinnspiel“ und nimm über das Teilnahmeformular teil.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": false,
+    "social": false,
+    "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
+    "werbung": false
+   },
+   "id": "6957b305ec79",
+   "neu_seit": "2026-12-11"
+  },
+  {
+   "titel": "*NEU* Traumurlaub im Hotel Milla Montis in Südtirol und 23 hochwertige Outdoor-Tagespreise",
+   "gewinn": "1x Traumurlaub im Hotel Milla Montis in Südtirol (3 Nächte für 2 Personen); 1x Kompressionssocken von STOX (Wert 164,85 €); 1x Handy-Sicherungen von KOALA (Wert 149,95 €); 1x Daunenjacke von Mountain Hardwear (Wert 280 €); 1x Buchpaket aus dem Knesebeck Verlag (Wert 150 €); 1x Winterstiefel von Dolo",
+   "wert": 6500.0,
+   "ende": "2026-12-24",
+   "link": "https://www.alpin.de/home/adventskalender/startseite.html",
+   "quelle": "myStipendium",
+   "anbieter": "",
+   "teilnahme": "Öffne ab dem 01. Dezember täglich das Türchen des Adventskalenders und fülle das Teilnahmeformular aus.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": false,
+    "social": false,
+    "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
+    "werbung": false
+   },
+   "id": "63be18112fb9",
+   "neu_seit": "2026-12-11"
+  },
+  {
    "titel": "Gewinne eine exklusive Reise in die Toskana",
    "gewinn": "3x exklusive Reise in die Toskana für 4 Tage; 10x Gutschein der Deutschen Bahn im Wert von 100 € (monatlich)",
    "wert": 6500.0,
@@ -2168,6 +2528,30 @@
    },
    "id": "2c5f0a35c28c",
    "neu_seit": "2026-12-10"
+  },
+  {
+   "titel": "*NEU* 24 Türchen, 24 Gewinne: Golf-Equipment, Golfreisen, Greenfees und Outfits von Top-Partnern",
+   "gewinn": "Golf-Equipment, Golfreisen, Greenfees und Outfits von Top-Partnern; Gewinne :; 1x Tagespreis von Skechers; 1x Tagespreis von Motocaddy; 1x Tagespreis von Hamacher; 1x Tagespreis von der BMW International Open; 1x Tagespreis von Alphard; 1x Tagespreis von Decathlon; 1x Tagespreis von PING; 1x Tagespr",
+   "wert": 6388.0,
+   "ende": "2026-12-24",
+   "link": "https://www.golfpost.de/adventskalender/",
+   "quelle": "myStipendium",
+   "anbieter": "",
+   "teilnahme": "Öffne das Türchen des Tages, schau dir die kurze Fotostrecke an, beantworte die Gewinnfrage und trage deine E-Mail-Adresse ein und bestätige sie. Jedes Türchen ist nur einen Tag lang geöffnet.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": true,
+    "social": false,
+    "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
+    "werbung": false
+   },
+   "id": "24c342441f6d",
+   "neu_seit": "2026-12-11"
   },
   {
    "titel": "Gewinne 24 Outdoor-Preise: Daunenjacken, Rucksäcke, Smartwatch und ein Dachzelt",
@@ -2240,6 +2624,54 @@
    },
    "id": "a12950f820c9",
    "neu_seit": "2026-12-10"
+  },
+  {
+   "titel": "*NEU* Gewinne ein Propain Hugene CF 29 Trail-Bike im Wert von 6.000 € oder ein Giant Contend AR 1 Rennrad",
+   "gewinn": "1x Propain Hugene CF 29 (Wert: 6.000 €); 1x Giant Contend AR 1 (Wert: 1.700 €); 100x Digitalabo (Wert: je 69,90 €)",
+   "wert": 6000.0,
+   "ende": "2027-01-08",
+   "link": "https://www.tour-magazin.de/leserumfrage-2026/",
+   "quelle": "myStipendium",
+   "anbieter": "",
+   "teilnahme": "Nimm an der TOUR Leserumfrage 2026/2027 teil und fülle das Formular am Ende des Artikels aus.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": true,
+    "social": false,
+    "taeglich": false,
+    "umfrage": true,
+    "kalender": false,
+    "werbung": false
+   },
+   "id": "d82d20afeb11",
+   "neu_seit": "2026-12-11"
+  },
+  {
+   "titel": "*NEU* 24 Überraschungspreise aus dem Allgäu: Hotelaufenthalte, Gutscheine und regionale Genusspreise",
+   "gewinn": "2x DB-Reisegutschein von Bahnland Bayern im Wert von je 150 €; 4x Genuss-Gutschein von genießen macht glücklich à 50 €; 1x Jahresvorrat Meckatzer Bier (12 Kisten); 2x Tandemflug über Neuschwanstein von FLY ROYAL Paragliding; 1x Übernachtung für 2 Personen inkl. 3/4-Verwöhnpension im Hotel Prinz-Luit",
+   "wert": 5706.0,
+   "ende": "2026-12-24",
+   "link": "https://www.allgaeu.de/adventskalender",
+   "quelle": "myStipendium",
+   "anbieter": "",
+   "teilnahme": "Öffne täglich das Türchen im Online-Adventskalender und nimm am jeweiligen Gewinnspiel teil. Dafür müssen die Cookies der Website aktiviert sein.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": false,
+    "social": false,
+    "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
+    "werbung": false
+   },
+   "id": "adc35ffadbc5",
+   "neu_seit": "2026-12-11"
   },
   {
    "titel": "Gewinne einen Hotel-Gutscheine im Wert von bis zu 1000 €",
@@ -2626,6 +3058,30 @@
    "neu_seit": "2026-12-10"
   },
   {
+   "titel": "*NEU* Türchen für Türchen zur traumhaften AIDA-Kreuzfahrt – dazu täglich Gewinne von HARIBO und AIDA",
+   "gewinn": "1x Traumreise mit AIDA (Hauptgewinn); 24x Tagesgewinn von HARIBO und AIDA (Produktpakete und Sachpreise)",
+   "wert": 4720.0,
+   "ende": "2026-12-24",
+   "link": "https://www.haribo.com/de-de/gewinnen/adventskalender",
+   "quelle": "myStipendium",
+   "anbieter": "",
+   "teilnahme": "Öffne täglich ein Türchen des Adventskalenders und nimm über das Teilnahmeformular an der jeweiligen Tagesverlosung teil.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": false,
+    "social": false,
+    "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
+    "werbung": false
+   },
+   "id": "3600b1377aa8",
+   "neu_seit": "2026-12-11"
+  },
+  {
    "titel": "24 Adventsgewinne, unter anderem DFB-Pokal- und Fortuna-Düsseldorf-Preise",
    "gewinn": "1x exklusiver DFB-Pokal-Gewinn; 1x exklusiver Fortuna-Düsseldorf-Gewinn; 24x tägliche Sachpreise im Adventskalender",
    "wert": 4500.0,
@@ -2752,7 +3208,7 @@
    "ende": "2026-12-31",
    "link": "https://www.eltern.de/familie-urlaub/gewinnspiele/adventsgewinnspiel-14038050.html",
    "quelle": "myStipendium",
-   "anbieter": "",
+   "anbieter": "Eltern Adventskalender 2026 - Gewinnspiel",
    "teilnahme": "Öffne das jeweilige Tagestürchen, löse das Bilderrätsel und fülle anschließend das Teilnahmeformular aus. Mindestalter 18 Jahre.",
    "flags": {
     "newsletter": false,
@@ -2768,6 +3224,30 @@
    },
    "id": "2ffb12f90812",
    "neu_seit": "2026-12-10"
+  },
+  {
+   "titel": "*NEU* Vier Advents-Gewinnpakete mit Wohnaccessoires, Schmuck und Erlebnissen von LEONARDO und Partnern",
+   "gewinn": "1x Gewinnpaket zum 1. Advent (ab 29.11.): LEONARDO-Gewinn plus Partner-Highlight; 1x Gewinnpaket zum 2. Advent (ab 06.12.): LEONARDO-Gewinn plus Partner-Highlight; 1x Gewinnpaket zum 3. Advent (ab 13.12.): LEONARDO-Gewinn plus Partner-Highlight; 1x Gewinnpaket zum 4. Advent (ab 20.12.): LEONARDO-Gew",
+   "wert": 3925.0,
+   "ende": "2026-12-27",
+   "link": "https://www.leonardo.de/pages/adventskalender",
+   "quelle": "myStipendium",
+   "anbieter": "",
+   "teilnahme": "Melde dich über das Teilnahmeformular zum LEONARDO-Newsletter an.",
+   "flags": {
+    "newsletter": true,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": false,
+    "social": false,
+    "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
+    "werbung": false
+   },
+   "id": "295553630144",
+   "neu_seit": "2026-12-11"
   },
   {
    "titel": "*NEU* Gewinne Sachpreise von Top-Marken wie Thule, Salomon, LifeStraw und Aclima im Gesamtwert von über 3.800 €",
@@ -2840,6 +3320,30 @@
    },
    "id": "43631aac098f",
    "neu_seit": "2026-12-10"
+  },
+  {
+   "titel": "*NEU* 24 Preise aus dem Tatonka-Sortiment im Adventskalender",
+   "gewinn": "24x Preis aus dem Tatonka-Sortiment; 1x Rabattcodes",
+   "wert": 3610.0,
+   "ende": "2026-12-24",
+   "link": "https://adventskalender.tatonka.com/",
+   "quelle": "myStipendium",
+   "anbieter": "",
+   "teilnahme": "Öffne täglich das Türchen im Adventskalender und fülle das Teilnahmeformular aus.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": false,
+    "social": false,
+    "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
+    "werbung": false
+   },
+   "id": "3704c512f6fb",
+   "neu_seit": "2026-12-11"
   },
   {
    "titel": "Gewinne einen Übernachtungsgutschein im Wert von 300 €",
@@ -2986,6 +3490,30 @@
    "neu_seit": "2026-12-10"
   },
   {
+   "titel": "*NEU* Ein Jahresvorrat an Übernachtungen bei Motel One oder The Cloud One",
+   "gewinn": "12x Gutschein für je 2 Übernachtungen im Doppelzimmer inkl. Frühstück im Motel One oder The Cloud One Hotel deiner Wahl (Hauptgewinn, insgesamt 1x verlost); 1x Tagesgewinn von Partnern hinter jedem der 24 Türchen",
+   "wert": 3340.0,
+   "ende": "2026-12-30",
+   "link": "https://www.motel-one.com/de/adventskalender/",
+   "quelle": "myStipendium",
+   "anbieter": "",
+   "teilnahme": "Registriere dich als beOne Member oder logge dich in dein Konto ein, öffne die Türchen des Adventskalenders (jedes Türchen ist sieben Tage lang verfügbar) und nimm an den täglichen Gewinnspielen teil. Je öfter du teilnimmst, desto höher ist deine Chance auf den Hauptgewinn.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": true,
+    "app": false,
+    "kauf": false,
+    "frage": false,
+    "social": false,
+    "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
+    "werbung": false
+   },
+   "id": "d1ac2a6b79c4",
+   "neu_seit": "2026-12-11"
+  },
+  {
    "titel": "Gewinne ein BZEN E-Bike im Wert von 3.309 €",
    "gewinn": "1x BZEN E-Bike »Brussels« (16 kg, Shimano Alivio 9-Gang-Kettenschaltung, 10Ah/360Wh-Akku, pannensichere Bereifung)",
    "wert": 3309.0,
@@ -3056,6 +3584,30 @@
    },
    "id": "53ba670a3379",
    "neu_seit": "2026-12-10"
+  },
+  {
+   "titel": "*NEU* 24 Türchen mit über 50 veganen Preisen: Entsafter, Geschenkpakete, Naturkosmetik und mehr",
+   "gewinn": "1x Entsafter; 1x Geschenkpaket mit pflanzlichen Leckereien; 1x Nahrungsergänzung; 1x Naturkosmetik; 1x nachhaltige Mode; 1x Küchenhelfer",
+   "wert": 3000.0,
+   "ende": "2026-12-25",
+   "link": "https://www.isshappy.de/veganer-adventskalender/",
+   "quelle": "myStipendium",
+   "anbieter": "",
+   "teilnahme": "Öffne das jeweilige Kalendertürchen und hinterlasse innerhalb von 24 Stunden einen Kommentar unter dem Blogbeitrag. Gib dabei eine gültige E-Mail-Adresse an.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": false,
+    "social": false,
+    "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
+    "werbung": false
+   },
+   "id": "cdb7beacabde",
+   "neu_seit": "2026-12-11"
   },
   {
    "titel": "Gewinne ein Mountainbike im Wert von 3.000 € und Kochbücher",
@@ -3202,6 +3754,54 @@
    "neu_seit": "2026-12-10"
   },
   {
+   "titel": "*NEU* Familienurlaub und Hotelgutscheine im Familotel-Adventskalender",
+   "gewinn": "1x Familienurlaub in einem Familotel; 1x Hotelgutschein; 1x Hauptpreis aus dem Streak-Lostopf",
+   "wert": 2850.0,
+   "ende": "2026-12-24",
+   "link": "https://www.familotel.com/de/happy-box/gewinnspiele/adventskalender/",
+   "quelle": "myStipendium",
+   "anbieter": "",
+   "teilnahme": "Öffne vom 01. bis 24. Dezember täglich ein Türchen im Adventskalender und nimm am jeweiligen Tages-Gewinnspiel teil. Sammle durch tägliche Teilnahme Streaks für den zusätzlichen Lostopf mit dem Hauptpreis.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": false,
+    "social": false,
+    "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
+    "werbung": false
+   },
+   "id": "277f8fafa22f",
+   "neu_seit": "2026-12-11"
+  },
+  {
+   "titel": "Gewinne eine Woche Familienurlaub im Wohnmobil u.v.m.",
+   "gewinn": "1x Woche Familienurlaub im Dinnebier-Wohnmobil zum Wunschtermin (bis Preisgruppe 3, inkl. Servicepauschale von 299 €, Abholung in Leipzig); 1x Erfüllung eines Weihnachtswunsches eines Kindes von 4 bis 12 Jahren; 1x Erfüllung eines Großeltern-Weihnachtswunsches (jeden Montag)",
+   "wert": 2800.0,
+   "ende": "2026-12-24",
+   "link": "https://www.radioteddy.de/weihnachtsengel",
+   "quelle": "myStipendium",
+   "anbieter": "Radio Teddy Dinnebier-Weihnachtsengel Wohnmobilurlaub 2026 - Gewinnspiel",
+   "teilnahme": "Fülle das Teilnahmeformular aus und reiche deinen Weihnachtswunsch ein.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": false,
+    "social": false,
+    "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
+    "werbung": false
+   },
+   "id": "d3a5c8df1c26",
+   "neu_seit": "2026-12-11"
+  },
+  {
    "titel": "*NEU* Gewinne ein Carver Cityzen E.600 im Wert von 2.799,99 €",
    "gewinn": "1x Carver Cityzen E.600 FL E-Bike (Rahmengröße nach Verfügbarkeit wählbar)",
    "wert": 2799.99,
@@ -3250,6 +3850,54 @@
    "neu_seit": "2026-12-10"
   },
   {
+   "titel": "*NEU* 24 Türchen voller Gewinnchancen: Kreuzfahrt für zwei, Brauereierlebnisse, Fußballtickets und mehr",
+   "gewinn": "1x Kreuzfahrt für zwei; 1x Bitburger-Jahresvorrat; 1x Brauereiführung / Brauereierlebnis; 1x Fußballtickets; 1x Bitburger-Bekleidung; 1x Bitburger-Produkte für die gemeinsame Runde",
+   "wert": 2747.0,
+   "ende": "2026-12-24",
+   "link": "https://www.bitburger.de/aktionen/adventskalender/",
+   "quelle": "myStipendium",
+   "anbieter": "",
+   "teilnahme": "Öffne täglich das Türchen des Adventskalenders und fülle das Teilnahmeformular aus.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": false,
+    "social": false,
+    "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
+    "werbung": false
+   },
+   "id": "98f64d54af65",
+   "neu_seit": "2026-12-11"
+  },
+  {
+   "titel": "*NEU* Traumkreuzfahrten, Reisegutscheine bis zu 1.000 € und Sofortrabatte im nicko cruises Adventskalender",
+   "gewinn": "1x Traumkreuzfahrt mit nicko cruises; 1x Reisegutschein im Wert von bis zu 1.000 €; 1x Rabatt als Sofortgewinn",
+   "wert": 2650.0,
+   "ende": "2026-12-24",
+   "link": "https://www.nicko-cruises.de/adventskalender",
+   "quelle": "myStipendium",
+   "anbieter": "",
+   "teilnahme": "Öffne jeden Tag ein neues Türchen im Adventskalender und fülle das Teilnahmeformular aus.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": false,
+    "social": false,
+    "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
+    "werbung": false
+   },
+   "id": "25a5457ea74d",
+   "neu_seit": "2026-12-11"
+  },
+  {
    "titel": "Gewinne einen Luxus-Wellnessurlaub in Österreich",
    "gewinn": "1x 5 Urlaubstage zu zweit in einer luxuriösen Spa-Suite im Gmachl Genussdorf bei Salzburg",
    "wert": 2600.0,
@@ -3272,6 +3920,30 @@
    },
    "id": "34f52fc26fb1",
    "neu_seit": "2026-12-10"
+  },
+  {
+   "titel": "*NEU* Gewinne alltours Reisegutschein im Wert von 2.500 €",
+   "gewinn": "1x alltours Reisegutschein im Wert von 2.500 €",
+   "wert": 2500.0,
+   "ende": "2026-12-16",
+   "link": "https://www.mystipendium.de/goto/gewinnarena.de/1-quiz-folge-5-alltours-reisegutschein-09-26?sub1=kostenlose-gewinnspiele",
+   "quelle": "myStipendium",
+   "anbieter": "",
+   "teilnahme": "Registriere Dich kostenlos online mit wenigen Klicks.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": true,
+    "app": false,
+    "kauf": false,
+    "frage": true,
+    "social": false,
+    "taeglich": false,
+    "umfrage": true,
+    "kalender": false,
+    "werbung": true
+   },
+   "id": "c4531e721074",
+   "neu_seit": "2026-12-11"
   },
   {
    "titel": "Gewinnen eine Traumreise nach Oman",
@@ -3514,6 +4186,30 @@
    "neu_seit": "2026-12-10"
   },
   {
+   "titel": "*NEU* Beherbergungsgutscheine bis 500 € für einen Urlaub in Ramsau bei Berchtesgaden",
+   "gewinn": "1x Beherbergungsgutschein über 500 €; 1x Beherbergungsgutschein über 300 €; 1x Beherbergungsgutschein über 200 €; 24x Tagespreis: Überraschungspreis der Marke Ramsau",
+   "wert": 2200.0,
+   "ende": "2026-12-24",
+   "link": "https://www.ramsau.de/advent",
+   "quelle": "myStipendium",
+   "anbieter": "",
+   "teilnahme": "Öffne das Türchen des Adventskalenders, beantworte die Tagesfrage richtig und sende deine Antwort ein. Pro Tag und Person ist eine Teilnahme möglich.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": true,
+    "social": false,
+    "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
+    "werbung": false
+   },
+   "id": "71e5f7e33fbb",
+   "neu_seit": "2026-12-11"
+  },
+  {
    "titel": "Gewinne einen Skiurlaub im Mountain Luis Kaprun",
    "gewinn": "1x ein Winterurlaubspaket inkl. Skiurlaub (2 Nächte) für 2 Personen im Cozy Double Deluxe Zimmer inkl. Halbpension im Mountain Luis Kaprun in Österreich, 2-Tages-Skipass pro Person (Ski Alpin Card), 2 limitierte innocent Winter-Pulli-Sets mit Mütze; 8x 1 Set mit jeweils einem der limitierten innocen",
    "wert": 2170.0,
@@ -3682,6 +4378,30 @@
    "neu_seit": "2026-12-10"
   },
   {
+   "titel": "*NEU* 31 Türchen mit über 120 Preisen: Heimkino-Technik von Teufel, Filme, Serien und Fanpakete",
+   "gewinn": "1x Heimkino-Technik von Teufel (Hauptpreis hinter dem Nikolaustürchen am 6. Dezember); 1x Heimkino-Technik; 1x Filme und TV-Serien auf Blu-ray, 4K Ultra HD Blu-ray und DVD; 1x Fanpaket mit Merchandise",
+   "wert": 1920.0,
+   "ende": "2026-12-31",
+   "link": "https://bluray-disc.de/weihnachtskalender-2026",
+   "quelle": "myStipendium",
+   "anbieter": "",
+   "teilnahme": "Registriere dich auf bluray-disc.de, logge dich in dein Blulife-Konto ein und öffne täglich das Türchen, um an der Verlosung teilzunehmen. Teilnahme nur mit Wohnsitz bzw. Lieferanschrift in Deutschland.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": true,
+    "app": false,
+    "kauf": false,
+    "frage": false,
+    "social": false,
+    "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
+    "werbung": false
+   },
+   "id": "e92fedd64fde",
+   "neu_seit": "2026-12-11"
+  },
+  {
    "titel": "Gewinne einen Familienurlaub in Südtirol",
    "gewinn": "1x drei Übernachtungen mit Deiner Familie im einzigartigen La Maiena Meran Resort in Südtirol",
    "wert": 1900.0,
@@ -3728,6 +4448,30 @@
    },
    "id": "22c8536683c3",
    "neu_seit": "2026-12-10"
+  },
+  {
+   "titel": "*NEU* Gewinne ein ADO Air28 Ultra E-Bike",
+   "gewinn": "1x ADO Air28 Ultra E-Bike",
+   "wert": 1899.0,
+   "ende": "2027-02-02",
+   "link": "https://www.homeplaza.de/gewinnspiele/ado-air28-ultra-e-bike-iv/mn_48906",
+   "quelle": "myStipendium",
+   "anbieter": "Homeplaza ADO Air28 Ultra E-Bike 2027 - Gewinnspiel",
+   "teilnahme": "Beantworte sechs Gewinnfragen richtig, gib deinen Namen und deine E-Mail-Adresse an und schicke das Formular ab. Mehrfache Teilnahme ist möglich.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": true,
+    "social": false,
+    "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
+    "werbung": false
+   },
+   "id": "afc585ede94a",
+   "neu_seit": "2026-12-11"
   },
   {
    "titel": "Gewinnen eine Auszeit im Naturresort & Spa Schindelbruch im Südharz",
@@ -3872,6 +4616,30 @@
    },
    "id": "fc39d8aba99b",
    "neu_seit": "2026-12-10"
+  },
+  {
+   "titel": "*NEU* Jeder Advent gewinnt: Tefal OptiGrill, Peugeot-Schmortöpfe, Pizzaöfen und 100 Weihnachtspullover",
+   "gewinn": "1x Tefal OptiGrill Elite XL GC760D (1. Advent); 10x weihnachtliches Tee-Set + 50 € Gutschein von TeeGschwendner (2. Advent); 3x Schmortopf „La Cocotte“ + Gewürzmühlen-Set von Peugeot (3. Advent); 3x Omnia Stovetop Pizza Oven + Géramont Genusspaket (4. Advent); 100x exklusiver Ich liebe Käse-Weihnach",
+   "wert": 1607.0,
+   "ende": "2026-12-27",
+   "link": "https://ich-liebe-kaese.de/aktionen/gewinnspiele/adventsgewinnspiel-2026/",
+   "quelle": "myStipendium",
+   "anbieter": "",
+   "teilnahme": "Öffne den Gewinn der jeweiligen Adventswoche und fülle das Teilnahmeformular aus. Jede Verlosung läuft bis zum nächsten Advent; unter allen Teilnehmern werden zusätzlich 100 Weihnachtspullover verlost.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": false,
+    "social": false,
+    "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
+    "werbung": false
+   },
+   "id": "c49895f77e7e",
+   "neu_seit": "2026-12-11"
   },
   {
    "titel": "Gewinne ein Wochenende im Hotel Vogl's Nest am Fuschlsee und täglich Fellhof-Geschenke",
@@ -4090,6 +4858,30 @@
    "neu_seit": "2026-12-10"
   },
   {
+   "titel": "*NEU* 24 fantastische Reisen & Hotelaufenthalte im Falstaff Travel Adventskalender",
+   "gewinn": "1x Aufenthalt im Hotel Viertler (Tag 1); 1x Aufenthalt bei Avelina (Tag 2); 1x Reise/Aufenthalt (Tag 3); 1x Aufenthalt bei EH (Tag 4); 1x Aufenthalt bei DKL (Tag 5); 1x Aufenthalt im The Green (Tag 6); 1x Aufenthalt bei Zeitwert (Tag 7); 1x Reise/Aufenthalt (Tag 8); 1x Aufenthalt im Posthotel (Tag 9",
+   "wert": 1375.0,
+   "ende": "2026-12-24",
+   "link": "https://www.falstaff-travel.com/adventskalender",
+   "quelle": "myStipendium",
+   "anbieter": "",
+   "teilnahme": "Öffne täglich das Türchen im Adventskalender und nimm am jeweiligen Tagesgewinnspiel über das Teilnahmeformular teil.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": false,
+    "social": false,
+    "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
+    "werbung": false
+   },
+   "id": "386309066dad",
+   "neu_seit": "2026-12-11"
+  },
+  {
    "titel": "Gewinne einen Langlaufurlaub in der Schweiz",
    "gewinn": "1x das Package \"Weitlanglaufen Engadin\" für 2 Personen (inkl. Übernachtungen und Gepäcktransport)",
    "wert": 1365.0,
@@ -4162,6 +4954,30 @@
    "neu_seit": "2026-12-10"
   },
   {
+   "titel": "*NEU* Familienurlaub im Familien Wellness Hotel Seeklause an der Ostsee und täglich neue Preise im Trassenheider Adventskalender",
+   "gewinn": "1x Familienurlaub: 2 Übernachtungen im Familien Wellness Hotel Seeklause – Familotel Ostsee (Wert: 1.250 €); 1x Fahrrad von Fahrrad Kruggel (Wert: 800 €); 1x 2 Übernachtungen zum Valentinstagsspecial in der Pension Fischerhaus (Wert: 184 €); 1x Reisegutschein für das GEW Ferienzentrum Trassenmoor (W",
+   "wert": 1250.0,
+   "ende": "2026-12-24",
+   "link": "https://www.trassenheide.de/de/weihnachtsgewinnspiel/",
+   "quelle": "myStipendium",
+   "anbieter": "",
+   "teilnahme": "Öffne täglich ein Türchen im Adventskalender und beantworte die Tagesfrage richtig. Alle Teilnehmer mit richtiger Antwort kommen zusätzlich in den Lostopf für den Hauptpreis.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": true,
+    "social": false,
+    "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
+    "werbung": false
+   },
+   "id": "328348905bfc",
+   "neu_seit": "2026-12-11"
+  },
+  {
    "titel": "Gewinne eine Kreuzfahrt",
    "gewinn": "1x eine Balkonkabine für 2 Personen für die Reise „5 Nächte - Rainbow Cruise: The next chapter - ab/bis Palma“ auf der Mein Schiff 2",
    "wert": 1249.0,
@@ -4184,6 +5000,30 @@
    },
    "id": "8d349676a78e",
    "neu_seit": "2026-12-10"
+  },
+  {
+   "titel": "*NEU* Allgäuer Adventszauber: Gourmet-Menüs, DaySpa-Tage und Übernachtungen in den Hörnerdörfern",
+   "gewinn": "1x Gourmet-Menü von Spitzenköchen; 1x DaySpa-Tag; 1x Erlebnis; 1x originales Allgäuer Handwerk; 1x Übernachtung in erstklassigen Hotels und Ferienwohnungen",
+   "wert": 1220.0,
+   "ende": "2026-12-24",
+   "link": "https://www.hoernerdoerfer.de/adventskalender",
+   "quelle": "myStipendium",
+   "anbieter": "",
+   "teilnahme": "Öffne ab dem 1. Adventswochenende täglich ein Türchen im Adventskalender und nimm über das Teilnahmeformular am Gewinnspiel teil.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": false,
+    "social": false,
+    "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
+    "werbung": false
+   },
+   "id": "75308ffc46ac",
+   "neu_seit": "2026-12-11"
   },
   {
    "titel": "Gewinne einen Wohlfühlurlaub in Bad Pyrmont",
@@ -4258,6 +5098,30 @@
    "neu_seit": "2026-12-10"
   },
   {
+   "titel": "*NEU* Gewinne einen Familienurlaub auf dem Bauernhof",
+   "gewinn": "2x Gutschein über je 500 € für einen Familienurlaub auf dem Bauernhof; 10x Fan-Paket zum Film „Prinzessin Lillifee – Entdecke die Zauberkraft“ mit Lillifee-Überraschungen",
+   "wert": 1200.0,
+   "ende": "2027-03-31",
+   "link": "https://www.boeklunder.de/gewinnspiele/gewinnspiel-prinzessin-lillifee",
+   "quelle": "myStipendium",
+   "anbieter": "Böklunder Bauernhofurlaub Prinzessin Lillifee 2027 - Gewinnspiel",
+   "teilnahme": "Fülle das Teilnahmeformular mit Name, Anschrift und E-Mail-Adresse aus, akzeptiere die Teilnahmebedingungen und willige in die Datenverarbeitung ein.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": false,
+    "social": false,
+    "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
+    "werbung": false
+   },
+   "id": "c681653af17c",
+   "neu_seit": "2026-12-11"
+  },
+  {
    "titel": "*NEU* Gewinne einen Wellnessurlaub für 2 Personen im Luxus-Chalet „Silbernest“ des Wellnesshotels Riedlberg im Bayerischen Wald",
    "gewinn": "1x Gutschein für 2 Übernachtungen für 2 Personen im Luxus-Chalet „Silbernest“ des Wellnesshotels Riedlberg inkl. ¾-Verwöhnpension, Sekt, privater Sauna und Wellnessbereich im Wert von 1.200 €",
    "wert": 1200.0,
@@ -4280,6 +5144,30 @@
    },
    "id": "1cb4033165f5",
    "neu_seit": "2026-12-10"
+  },
+  {
+   "titel": "*NEU* Tag 11 im crema Adventskalender: Die stromfreie Handhebel-Espressomaschine „Mina“ von Olympia Express, Swiss made",
+   "gewinn": "1x Olympia Express „Mina“ Handhebel-Espressomaschine",
+   "wert": 1150.0,
+   "ende": "2026-12-31",
+   "link": "https://www.cremagazin.de/hohoho/",
+   "quelle": "myStipendium",
+   "anbieter": "",
+   "teilnahme": "Fülle das Teilnahmeformular mit Name, Adresse und E-Mail aus. Du kannst an jeder Tagesverlosung einmal teilnehmen.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": false,
+    "social": false,
+    "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
+    "werbung": false
+   },
+   "id": "bc7153d2d5b7",
+   "neu_seit": "2026-12-11"
   },
   {
    "titel": "Gewinne eine Wanderreise in die Sächsische Schweiz",
@@ -4690,6 +5578,30 @@
    "neu_seit": "2026-12-10"
   },
   {
+   "titel": "*NEU* Gewinne ein langes Wochenende im Premium‑E‑Auto",
+   "gewinn": "1x ein langes Wochenende hinter dem Steuer eines Premium-Elektroautos von Octopus Electric Vehicles",
+   "wert": 900.0,
+   "ende": "2026-12-13",
+   "link": "https://octopusenergy.de/octo-city",
+   "quelle": "myStipendium",
+   "anbieter": "Octopus Energy Wochenende im Premium‑E‑Auto 2026 - Gewinnspiel",
+   "teilnahme": "Fülle das Teilnahmeformular aus. Teilnahmeberechtigt sind alle natürlichen Personen, die mindestens 25 Jahre alt sind und seit 5 Jahren im Besitz eines gültigen deutschen Führerscheins Klasse B sind.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": false,
+    "social": false,
+    "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
+    "werbung": false
+   },
+   "id": "4a192f4ca4b9",
+   "neu_seit": "2026-12-11"
+  },
+  {
    "titel": "Gewinne 7 Übernachtungen im Cocoon München Hotel Theresienwiese",
    "gewinn": "1x 7 Übernachtungen für 2 Personen inkl. der kostenfreien Nutzung des Co-Working-Spaces",
    "wert": 900.0,
@@ -4760,6 +5672,54 @@
    },
    "id": "ddf7b6b51799",
    "neu_seit": "2026-12-10"
+  },
+  {
+   "titel": "*NEU* 24 Gewinntürchen mit Messern und Küchenzubehör von F. DICK und Partnern",
+   "gewinn": "24x Messer und Küchenzubehör von F. DICK und Partnern (je ein Gewinntürchen)",
+   "wert": 869.0,
+   "ende": "2026-12-24",
+   "link": "https://www.dick.de/messer/aktuelles/detail/f-dick-adventskalender-2026",
+   "quelle": "myStipendium",
+   "anbieter": "",
+   "teilnahme": "Öffne täglich das Türchen im F. DICK Adventskalender und fülle das Teilnahmeformular aus. Zusätzliche Gewinnchancen gibt es auf Instagram und Facebook.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": false,
+    "social": true,
+    "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
+    "werbung": false
+   },
+   "id": "1ec5bce5d7ab",
+   "neu_seit": "2026-12-11"
+  },
+  {
+   "titel": "*NEU* Gewinne einen Urlaub im Hotel Rodenberg",
+   "gewinn": "1x Urlaubspaket im Göbel's Hotel Rodenberg (Rotenburg an der Fulda) mit 2 Übernachtungen inklusive Frühstück für die ganze Familie (2 Erwachsene und bis zu 3 Kinder), einlösbar bis 30.04.2028",
+   "wert": 866.0,
+   "ende": "2027-03-07",
+   "link": "https://www.urlaub-tipps.reise/gewinnspiele/goebel-hotels-12-26/",
+   "quelle": "myStipendium",
+   "anbieter": "Göbel's Hotel Rodenberg Familienurlaub 2026 - Gewinnspiel",
+   "teilnahme": "Beantworte die Gewinnspielfrage: Wie heißt das Maskottchen der familienfreundlichen Göbel Hotels?",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": true,
+    "social": false,
+    "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
+    "werbung": false
+   },
+   "id": "8e94285fbbf2",
+   "neu_seit": "2026-12-11"
   },
   {
    "titel": "*NEU* Gewinnspiel 2 Übernachtungen im Buchnas Landhotel Saarschleife im Saarland",
@@ -5002,6 +5962,30 @@
    "neu_seit": "2026-12-10"
   },
   {
+   "titel": "*NEU* Jeden Tag ein neues Brett- oder Gesellschaftsspiel hinter dem Türchen",
+   "gewinn": "24x Brett- oder Gesellschaftsspiel von asmodee (je ein Türchen pro Tag)",
+   "wert": 720.0,
+   "ende": "2026-12-24",
+   "link": "https://www.asmodee.de/adventskalender-2026",
+   "quelle": "myStipendium",
+   "anbieter": "",
+   "teilnahme": "Abonniere den asmodee-Newsletter. Du erhältst dann täglich um 10 Uhr ein geheimes Losungswort, mit dem du am Gewinnspiel teilnimmst.",
+   "flags": {
+    "newsletter": true,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": false,
+    "social": false,
+    "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
+    "werbung": false
+   },
+   "id": "8c98698b356b",
+   "neu_seit": "2026-12-11"
+  },
+  {
    "titel": "Gewinne einen Hamburg-Aufenthalt für Deine Familie",
    "gewinn": "1x 2 Übernachtungen für 4 Personen im JUFA Familienhotel, 4 Eintrittskarten für die Vorstellung von „Der kleine Störtebeker“ und 4 Tickets für eine Hafenrundfahrt",
    "wert": 700.0,
@@ -5122,6 +6106,54 @@
    "neu_seit": "2026-12-10"
   },
   {
+   "titel": "*NEU* Vier Wochen, vier Preise: Apple AirPods, Nintendo Switch und jede Woche ein neuer Gewinn im ALCAR Adventkalender",
+   "gewinn": "1x Apple AirPods; 1x Nintendo Switch",
+   "wert": 648.0,
+   "ende": null,
+   "link": "http://www.alcar-adventcalendar.com",
+   "quelle": "myStipendium",
+   "anbieter": "",
+   "teilnahme": "Fülle das Teilnahmeformular mit deinen persönlichen Daten aus. Pro Woche wird ein neuer Preis verlost. Teilnahmeschluss ist jeweils sonntags um 23:59 Uhr.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": false,
+    "social": false,
+    "taeglich": false,
+    "umfrage": false,
+    "kalender": true,
+    "werbung": false
+   },
+   "id": "0779b0e9a308",
+   "neu_seit": "2026-12-11"
+  },
+  {
+   "titel": "*NEU* 24 Walliser Überraschungen: Raclette, Wein, Wellness und Erlebnisse aus dem Wallis",
+   "gewinn": "1x Walliser Pass; 1x Geschenkbox «Lust auf Erlebnisse»; 1x Gutschein CHF 100.– bei Intchié No; 1x Raclette-Kit; 1x Raclette to go; 1x Set Aprikosen Spritz; 1x Apéro-Set Malternative; 1x Geschenkbox Marke Wallis; 1x Duftkerze «Délices de Noël»; 1x Topf Honig von ApiValais",
+   "wert": 611.0,
+   "ende": "2026-12-24",
+   "link": "https://www.valais.ch/de/adventskalender",
+   "quelle": "myStipendium",
+   "anbieter": "",
+   "teilnahme": "Öffne vom 1. bis 24. Dezember täglich das neue Türchen des Adventskalenders und nimm am jeweiligen Tagesgewinnspiel teil.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": false,
+    "social": false,
+    "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
+    "werbung": false
+   },
+   "id": "010861b6a777",
+   "neu_seit": "2026-12-11"
+  },
+  {
    "titel": "Gewinne einen Wunschgutschein im Wert von 200 €",
    "gewinn": "3x Wunschgutschein im Wert von 200 €",
    "wert": 600.0,
@@ -5146,6 +6178,30 @@
    "neu_seit": "2026-12-10"
   },
   {
+   "titel": "*NEU* 24 Türchen voller Brettspiel-Überraschungen von Pegasus Spiele",
+   "gewinn": "24x Brettspiele bzw. Brettspielpakete (täglich vom 1. bis 24. Dezember)",
+   "wert": 600.0,
+   "ende": "2026-12-24",
+   "link": "https://pegasus.de/Community/Gewinnspiele/Adventskalender/",
+   "quelle": "myStipendium",
+   "anbieter": "",
+   "teilnahme": "Öffne täglich das aktuelle Türchen, beantworte die Gewinnspielfrage und sende das Teilnahmeformular mit Vorname, Nachname und E-Mail-Adresse ab. Die Teilnahme ist jeweils nur am entsprechenden Tag von 0-24 Uhr möglich.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": true,
+    "social": false,
+    "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
+    "werbung": false
+   },
+   "id": "852d2d4a6fdc",
+   "neu_seit": "2026-12-11"
+  },
+  {
    "titel": "Gewinne einen Freiaufenthalt im Seetelhotel Ostseehotel Ahlbeck",
    "gewinn": "1x 4-tägigen Aufenthalt im Seetelhotel Ostseehotel Ahlbeck",
    "wert": 600.0,
@@ -5168,6 +6224,78 @@
    },
    "id": "b32123a3e3a6",
    "neu_seit": "2026-12-10"
+  },
+  {
+   "titel": "*NEU* 3 Nächte Chalet-Auszeit für 2 Personen im barrierefreien Vollholz-Chalet mit Seeblick am Zeulenrodaer Meer",
+   "gewinn": "1x Gutschein für 3 Nächte Chalet-Auszeit für 2 Personen im barrierefreien Chalet I (ca. 60 m²) mit Seeblick in den Bio-Seehotel Chalets am Zeulenrodaer Meer (3 Jahre gültig)",
+   "wert": 600.0,
+   "ende": "2027-03-07",
+   "link": "https://www.urlaub-tipps.reise/gewinnspiele/bio-seehotel-chalets-12-26/",
+   "quelle": "myStipendium",
+   "anbieter": "Bio-Seehotel Chalets Zeulenrodaer Meer 2026 - Gewinnspiel",
+   "teilnahme": "Beantworte die Gewinnspielfrage „Wie viele Bio-Seehotel Chalets gibt es am Zeulenrodaer Meer?“ und sende das Teilnahmeformular ab.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": true,
+    "social": false,
+    "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
+    "werbung": false
+   },
+   "id": "7149ff839dbc",
+   "neu_seit": "2026-12-11"
+  },
+  {
+   "titel": "*NEU* Fährtickets, Überraschungspakete & eine Viking Line Minikreuzfahrt für 2 Personen",
+   "gewinn": "1x Viking Line Minikreuzfahrt-Gutschein für 2 Personen inkl. PKW und Kabine (Hin- und Rückfahrt Stockholm-Helsinki, Stockholm-Turku oder Helsinki-Tallinn); 1x FRS Syltfähre Reisegutschein (Hin- und Rückfahrt Havneby – List auf Sylt); 3x Scandlines Überraschungspaket; 3x Faehren.net Überraschungspake",
+   "wert": 585.0,
+   "ende": "2026-12-24",
+   "link": "https://faehren.net/adventskalender/",
+   "quelle": "myStipendium",
+   "anbieter": "",
+   "teilnahme": "Öffne täglich vom 1. bis 24. Dezember das Türchen, beantworte die Quizfrage richtig und sende deine Daten ab.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": true,
+    "social": false,
+    "taeglich": true,
+    "umfrage": true,
+    "kalender": true,
+    "werbung": false
+   },
+   "id": "6aac5e058586",
+   "neu_seit": "2026-12-11"
+  },
+  {
+   "titel": "*NEU* 24 einzigartige, von Autor:innen persönlich gestaltete Buch-Unikate",
+   "gewinn": "24x von Hanser-Autor:innen (u.a. Douglas Stuart, Birgit Birnbacher, Elias Hirschl, Sophia Fritz, Rafik Schami) kreativ gestaltetes Buch-Unikat (je ein Exemplar pro Türchen)",
+   "wert": 582.0,
+   "ende": "2026-12-24",
+   "link": "https://www.hanser-literaturverlage.de/entdecken/adventskalender-c-195",
+   "quelle": "myStipendium",
+   "anbieter": "",
+   "teilnahme": "Öffne vom 1. Dezember bis Heiligabend täglich das Türchen im literarischen Adventskalender und fülle das Teilnahmeformular aus.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": false,
+    "social": false,
+    "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
+    "werbung": false
+   },
+   "id": "33ce567f78f8",
+   "neu_seit": "2026-12-11"
   },
   {
    "titel": "Gewinne 2 Übernachtungen im Sporthotel zum Hohen Eimberg in Willingen",
@@ -5218,6 +6346,30 @@
    "neu_seit": "2026-12-10"
   },
   {
+   "titel": "*NEU* 24 Tage Urlaubsglück: Auszeiten in aja Resorts und Überraschungen von A-ROSA, Urban Nature und HENRI",
+   "gewinn": "1x Urlaubsgutschein für aja Resorts; 1x Überraschung aus den Schwesterhotels A-ROSA, Urban Nature und HENRI",
+   "wert": 550.0,
+   "ende": "2026-12-24",
+   "link": "https://aja.de/gewinnspiele/adventskalender.html",
+   "quelle": "myStipendium",
+   "anbieter": "",
+   "teilnahme": "Öffne täglich das aktuelle Türchen im Adventskalender und nimm am jeweiligen Gewinnspiel teil.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": false,
+    "social": false,
+    "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
+    "werbung": false
+   },
+   "id": "34f85eb6ea3d",
+   "neu_seit": "2026-12-11"
+  },
+  {
    "titel": "Gewinne drei Nächte in der Radio Bob! Butze",
    "gewinn": "1x 3 Übernachtungen für 2 Personen im Themenzimmer \"Radio Bob! Butze\" im Hotel Bretterbude in Büsum (SH)",
    "wert": 550.0,
@@ -5264,6 +6416,54 @@
    },
    "id": "e2aa7a414946",
    "neu_seit": "2026-12-10"
+  },
+  {
+   "titel": "*NEU* Tägliche Festool-Werkzeuggewinne und ein Hauptgewinn an Heiligabend",
+   "gewinn": "1x Hauptgewinn (Auslosung am 24.12.2026); 1x Festool-Werkzeug als Tagesgewinn pro Adventstag",
+   "wert": 521.0,
+   "ende": "2026-12-24",
+   "link": "https://www.festool.de/kampagnen/adventskalender",
+   "quelle": "myStipendium",
+   "anbieter": "",
+   "teilnahme": "Öffne täglich das Türchen im Online-Adventskalender, beantworte die Quizfrage oder absolviere das Spiel und gib deine Daten ein. Jede Teilnahme zählt automatisch auch für die Auslosung des Hauptgewinns am 24.12.2026.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": true,
+    "social": false,
+    "taeglich": true,
+    "umfrage": true,
+    "kalender": true,
+    "werbung": false
+   },
+   "id": "76d29387d179",
+   "neu_seit": "2026-12-11"
+  },
+  {
+   "titel": "*NEU* 24 Türchen voller Live-Erlebnisse: Täglich Tickets für Konzerte, Shows und mehr in der EVENTIM App gewinnen",
+   "gewinn": "1x Live-Erlebnis Scorpions (Türchen 1); 1x Live-Erlebnis Andrea Berg (Türchen 3); 1x Live-Erlebnis Samra & Capital Bra (Türchen 4); 1x Live-Erlebnis Cavalluna (Türchen 5); 1x Live-Erlebnis Tokio Hotel (Türchen 6); 1x Live-Erlebnis Holiday on Ice (Türchen 7); 1x Live-Erlebnis Sido (Türchen 8); 1x Liv",
+   "wert": 510.0,
+   "ende": "2026-12-24",
+   "link": "https://www.eventim.de/campaign/eventim-adventskalender",
+   "quelle": "myStipendium",
+   "anbieter": "",
+   "teilnahme": "Lade die EVENTIM App in der aktuellsten Version herunter, like den Adventskalender und setze ihn als Favoriten, aktiviere Push-Mitteilungen und öffne ab dem 1. Dezember täglich ein neues Türchen.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": true,
+    "kauf": false,
+    "frage": false,
+    "social": false,
+    "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
+    "werbung": false
+   },
+   "id": "7ad164d92d1d",
+   "neu_seit": "2026-12-11"
   },
   {
    "titel": "Gewinne 3 Übernachtungen im Hotel Dein Franz",
@@ -5504,6 +6704,78 @@
    },
    "id": "f5a8dfcf9c54",
    "neu_seit": "2026-12-10"
+  },
+  {
+   "titel": "*NEU* 24 Tage Urlaubsglück: Hotelaufenthalte und Wellness-Auszeiten bei A-ROSA gewinnen",
+   "gewinn": "1x Hotelaufenthalt in einem A-ROSA Hotel; 1x Wellness-Gewinn bei A-ROSA; 1x Überraschungsgewinn aus den Schwesterhotels aja, Urban Nature und HENRI",
+   "wert": 445.0,
+   "ende": "2026-12-24",
+   "link": "https://arosahotels.de/gewinnspiele/adventskalender.html",
+   "quelle": "myStipendium",
+   "anbieter": "",
+   "teilnahme": "Öffne täglich das aktuelle Türchen im Adventskalender und nimm über das Teilnahmeformular teil.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": false,
+    "social": false,
+    "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
+    "werbung": false
+   },
+   "id": "26ba70b42020",
+   "neu_seit": "2026-12-11"
+  },
+  {
+   "titel": "*NEU* Täglich neue 96-Preise im Online-Adventskalender – heute 4 Tickets fürs Heimspiel gegen den 1. FC Magdeburg",
+   "gewinn": "1x 4 Tickets fürs Heimspiel gegen den 1. FC Magdeburg in der Rückrunde (Tag 11); 1x Fanartikel; 1x Rückrunden-Dauerkarte",
+   "wert": 439.0,
+   "ende": "2026-12-24",
+   "link": "https://www.hannover96.de/weihnachten",
+   "quelle": "myStipendium",
+   "anbieter": "",
+   "teilnahme": "Beantworte die tägliche Quizfrage im Online-Adventskalender und fülle das Teilnahmeformular mit Name und E-Mail-Adresse aus.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": true,
+    "social": false,
+    "taeglich": true,
+    "umfrage": true,
+    "kalender": true,
+    "werbung": false
+   },
+   "id": "59bcbb6b9617",
+   "neu_seit": "2026-12-11"
+  },
+  {
+   "titel": "*NEU* Magische Manga-Pakete an den Adventssonntagen und an Heiligabend: Ghibli-Fanpaket mit Nausicaä-Sammelschuber und Totoro-Plüschie sowie Twisted Wonderland-Fanpakete",
+   "gewinn": "1x GHIBLI-Fanpaket (Sammelschuber NAUSICAÄ AUS DEM TAL DER WINDE mit allen vier Bänden, je ein Band MEIN NACHBAR TOTORO und CHIHIROS REISE INS ZAUBERLAND aus der Studio Ghibli Anime-Comic-Bibliothek, 40 cm TOTORO-Plüschie); 3x TWISTED WONDERLAND-Fanpaket (Art Gallery-Artbook, Heartslabyul-Jutebeutel",
+   "wert": 420.0,
+   "ende": "2027-01-06",
+   "link": "https://www.carlsen.de/manga/adventsgewinnspiel",
+   "quelle": "myStipendium",
+   "anbieter": "",
+   "teilnahme": "Schaue an jedem Adventssonntag sowie am 24. Dezember auf der Aktionsseite vorbei und trage Dich beim jeweils neuesten Gewinnspiel ins Teilnahmeformular ein (E-Mail, Vor- und Nachname). Jede Verlosung läuft 6 Tage, die Gewinnspiele zum 4. Advent und zu Heiligabend laufen bis zum 06.01.2027. Teilnahme ab 16 Jahren, Jüngere benötigen die Einwilligung der Erziehungsberechtigten.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": false,
+    "social": false,
+    "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
+    "werbung": false
+   },
+   "id": "826fee337981",
+   "neu_seit": "2026-12-11"
   },
   {
    "titel": "Gewinne einen Wanderurlaub für 2 Personen",
@@ -5794,6 +7066,54 @@
    "neu_seit": "2026-12-10"
   },
   {
+   "titel": "*NEU* Exklusive Adventsgewinne: Feinkost Käfer Präsente, Beauty-Sets und Wellness-Übernachtung",
+   "gewinn": "1x Feinkost Käfer Präsent; 1x Beauty-Set; 1x Übernachtungsgutschein im Wellnesshotel",
+   "wert": 290.0,
+   "ende": "2026-12-24",
+   "link": "https://kaefer-die-zeitung.de/gewinnspiel/adventskalender-2/",
+   "quelle": "myStipendium",
+   "anbieter": "",
+   "teilnahme": "Klicke auf das Kästchen im Adventskalender und nimm am Gewinnspiel teil.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": false,
+    "social": false,
+    "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
+    "werbung": false
+   },
+   "id": "e657d78eefbe",
+   "neu_seit": "2026-12-11"
+  },
+  {
+   "titel": "*NEU* 24 Türchen voller Überraschungen: Sportbrillen und Eyewear von evil eye",
+   "gewinn": "1x Sportbrillen und Eyewear von evil eye",
+   "wert": 255.0,
+   "ende": "2026-12-24",
+   "link": "https://cloud.my.silhouette-group.com/ee-Advent-Calendar",
+   "quelle": "myStipendium",
+   "anbieter": "",
+   "teilnahme": "Öffne das Türchen im Adventskalender und melde dich mit deiner E-Mail-Adresse für den Newsletter an.",
+   "flags": {
+    "newsletter": true,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": false,
+    "social": false,
+    "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
+    "werbung": false
+   },
+   "id": "aface746da0d",
+   "neu_seit": "2026-12-11"
+  },
+  {
    "titel": "Gewinne mtl. einen 50 € Gutschein von Breuninger",
    "gewinn": "5x Breuninger Gutschein im Wert von 50 €",
    "wert": 250.0,
@@ -5890,6 +7210,30 @@
    "neu_seit": "2026-12-10"
   },
   {
+   "titel": "*NEU* 24 hochwertige Garten- und Genusspreise im kraut&rüben-Adventskalender",
+   "gewinn": "1x Regenfass von Beckmann; 1x Genusspaket von Sonnentor; 1x Futterhäuschen von WARD Gartenbedarf",
+   "wert": 222.0,
+   "ende": "2026-12-31",
+   "link": "https://www.krautundrueben.de/adventskalender-2026",
+   "quelle": "myStipendium",
+   "anbieter": "",
+   "teilnahme": "Klicke auf das Türchen des jeweiligen Tages und beantworte die Quizfragen richtig. Klicke dann auf „Weiter“, trage deine vollständigen Kontaktdaten ins Formular ein und klicke auf „Teilnehmen“. Bis zum 31.12.2026 sind alle Türchen rückwirkend bespielbar.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": true,
+    "social": false,
+    "taeglich": true,
+    "umfrage": true,
+    "kalender": true,
+    "werbung": false
+   },
+   "id": "eee1db548fbb",
+   "neu_seit": "2026-12-11"
+  },
+  {
    "titel": "Gewinne eine von vier bellaflora Geschenkkarten im Wert von je 50 €",
    "gewinn": "4x bellaflora Geschenkkarte im Wert von 50 €",
    "wert": 200.0,
@@ -5962,6 +7306,150 @@
    "neu_seit": "2026-12-10"
   },
   {
+   "titel": "*NEU* 24 Überraschungen im Handwerksblatt-Adventskalender – darunter ein Akku-Multifunktionswerkzeug von Makita",
+   "gewinn": "1x Akku-Multifunktionswerkzeug von Makita; 23x weitere Adventskalender-Überraschung (je eine pro Kalendertag)",
+   "wert": 199.0,
+   "ende": "2026-12-24",
+   "link": "https://www.handwerksblatt.de/panorama/gesellschaft/handwerksblatt-adventskalender-2026",
+   "quelle": "myStipendium",
+   "anbieter": "",
+   "teilnahme": "Registriere dich einmal auf handwerksblatt.de und mache ab dem 1. Dezember täglich beim Adventskalender mit.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": true,
+    "app": false,
+    "kauf": false,
+    "frage": false,
+    "social": false,
+    "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
+    "werbung": false
+   },
+   "id": "34a9e390d85f",
+   "neu_seit": "2026-12-11"
+  },
+  {
+   "titel": "*NEU* Zum 3. Advent: STONIQ Bratpfannen-Set von Hoffmann mit PFAS-freier Antihaftwirkung",
+   "gewinn": "1x STONIQ Bratpfannen-Set von Hoffmann (2 Pfannen)",
+   "wert": 190.0,
+   "ende": "2026-12-17",
+   "link": "https://www.kluth-shop.de/adventskalender",
+   "quelle": "myStipendium",
+   "anbieter": "",
+   "teilnahme": "Fülle das Teilnahmeformular auf der Aktionsseite mit Name, E-Mail-Adresse und Anschrift aus und sende es ab.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": false,
+    "social": false,
+    "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
+    "werbung": false
+   },
+   "id": "cdc363297d91",
+   "neu_seit": "2026-12-11"
+  },
+  {
+   "titel": "*NEU* Jeden Tag ein Türchen öffnen und tolle Bücher von PIPER gewinnen",
+   "gewinn": "1x Bücherpaket von PIPER",
+   "wert": 182.0,
+   "ende": "2026-12-24",
+   "link": "https://www.piper.de/adventskalender",
+   "quelle": "myStipendium",
+   "anbieter": "",
+   "teilnahme": "Öffne ab dem 1. Dezember jeden Tag ein Türchen im Adventskalender und nimm am Gewinnspiel teil.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": false,
+    "social": false,
+    "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
+    "werbung": false
+   },
+   "id": "802be58d80ed",
+   "neu_seit": "2026-12-11"
+  },
+  {
+   "titel": "*NEU* Tägliche Überraschungen im namensbaender.de Adventskalender: Anhänger, Namensbänder und mehr",
+   "gewinn": "1x Anhänger; 1x Namensbruder",
+   "wert": 150.0,
+   "ende": "2026-12-24",
+   "link": "https://www.namensbaender.de/anleitungen-info/adventskalender/",
+   "quelle": "myStipendium",
+   "anbieter": "",
+   "teilnahme": "Öffne das jeweilige Türchen im Adventskalender und nimm über das Gewinnspielformular teil.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": false,
+    "social": false,
+    "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
+    "werbung": false
+   },
+   "id": "c5fb992d8eff",
+   "neu_seit": "2026-12-11"
+  },
+  {
+   "titel": "*NEU* 24 Türchen voller Überraschungen: Gutscheine, Eventtickets und Sachpreise aus Plauen",
+   "gewinn": "1x Gutscheine von Plauener Händlern und Unternehmen; 1x Veranstaltungstickets; 1x Sachpreise",
+   "wert": 148.0,
+   "ende": "2026-12-24",
+   "link": "https://www.plauen.de/Tourismus-Kultur-und-Freizeit/Veranstaltungen/Weihnachten-in-Plauen/Online-Adventskalender/",
+   "quelle": "myStipendium",
+   "anbieter": "",
+   "teilnahme": "Melde dich an, löse vom 1. bis 24. Dezember täglich das Rätsel hinter dem Türchen und fülle das Teilnahmeformular mit deinen persönlichen Angaben aus.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": true,
+    "social": false,
+    "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
+    "werbung": false
+   },
+   "id": "dabe3b1f72f3",
+   "neu_seit": "2026-12-11"
+  },
+  {
+   "titel": "*NEU* Täglich neue Honig-Spezialitäten gewinnen, heute edler Manuka-Honig aus Neuseeland",
+   "gewinn": "3x Bright Summer Manuka-Honig MGO 300+",
+   "wert": 108.0,
+   "ende": "2026-12-24",
+   "link": "https://www.breitsamer.de/online-adventskalender-2026/",
+   "quelle": "myStipendium",
+   "anbieter": "",
+   "teilnahme": "Öffne das heutige Türchen im Online-Adventskalender, fülle das Teilnahmeformular aus und bestätige die Datenschutzerklärung.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": false,
+    "social": false,
+    "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
+    "werbung": false
+   },
+   "id": "33c7a7a0d03c",
+   "neu_seit": "2026-12-11"
+  },
+  {
    "titel": "Gewinne mtl. 1 von 5 Kölln Müsli-Paketen",
    "gewinn": "5x Kölln Überraschungs-Paket",
    "wert": 100.0,
@@ -6008,6 +7496,30 @@
    },
    "id": "3500fff513d0",
    "neu_seit": "2026-12-10"
+  },
+  {
+   "titel": "*NEU* Täglich neue Sachpreise im großen bücher.de Adventskalender",
+   "gewinn": "1x Bücher; 1x Spielzeug; 1x Wintertees; 1x Kinotickets",
+   "wert": 66.0,
+   "ende": "2026-12-24",
+   "link": "https://www.buecher.de/themenwelten/weihnachten/adventskalender",
+   "quelle": "myStipendium",
+   "anbieter": "",
+   "teilnahme": "Klicke täglich auf die Socke mit der passenden Datumsziffer, öffne das Türchen, drücke auf „Play Game“ und hinterlasse nach dem Spiel deine Kontaktdaten.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": false,
+    "social": false,
+    "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
+    "werbung": false
+   },
+   "id": "8446a6375dbd",
+   "neu_seit": "2026-12-11"
   },
   {
    "titel": "Gewinne alle 6 Wochen 1 von 10 Pely Produktpaketen",
@@ -6058,6 +7570,54 @@
    "neu_seit": "2026-12-10"
   },
   {
+   "titel": "*NEU* 24 Wert-Gutscheine im Diabetes-Quiz-Adventskalender",
+   "gewinn": "24x Wert-Gutschein",
+   "wert": 24.0,
+   "ende": "2026-12-24",
+   "link": "https://www.diabsite.de/aktionen/advent/gewinnspiel/index.html",
+   "quelle": "myStipendium",
+   "anbieter": "",
+   "teilnahme": "Öffne täglich ein Türchen des Adventskalenders und wähle aus drei möglichen Antworten die richtige zur Diabetes-Quizfrage aus.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": true,
+    "social": false,
+    "taeglich": true,
+    "umfrage": true,
+    "kalender": true,
+    "werbung": false
+   },
+   "id": "08989eeb6759",
+   "neu_seit": "2026-12-11"
+  },
+  {
+   "titel": "*NEU* Täglich neue Gewinnchancen auf Puzzles, Brettspiele und mehr von Ravensburger",
+   "gewinn": "1x Ravensburger-Preis pro Türchen (Puzzles, Brettspiele u. a.)",
+   "wert": 20.0,
+   "ende": "2026-12-24",
+   "link": "https://www.ravensburger.de/de-DE/start/ravensburger-adventskalender",
+   "quelle": "myStipendium",
+   "anbieter": "",
+   "teilnahme": "Klicke im Adventskalender auf das heutige Türchen und nimm teil.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": false,
+    "social": false,
+    "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
+    "werbung": false
+   },
+   "id": "4658d2a1bdc8",
+   "neu_seit": "2026-12-11"
+  },
+  {
    "titel": "Gewinne täglich neue Preise - von Schlafsäcken über Bällebad und Tonies bis Trinkflaschen",
    "gewinn": "1x täglich neue Preise (Babykleidung, Schlafsäcke, Bällebad, Tonies, Trinkflaschen)",
    "wert": 15.0,
@@ -6104,30 +7664,6 @@
    },
    "id": "b7a8ac50314b",
    "neu_seit": "2026-12-11"
-  },
-  {
-   "titel": "Gewinne einen Fiat 500E",
-   "gewinn": "Ein Fiat 500E",
-   "wert": null,
-   "ende": "2026-12-13",
-   "link": "https://www.ferrero-handzettel.de/netto-mon-cheri",
-   "quelle": "Sparwelt",
-   "anbieter": "Ferrero Deutschland GmbH",
-   "teilnahme": "",
-   "flags": {
-    "newsletter": false,
-    "registrierung": false,
-    "app": false,
-    "kauf": false,
-    "frage": false,
-    "social": false,
-    "taeglich": false,
-    "umfrage": false,
-    "kalender": false,
-    "werbung": false
-   },
-   "id": "e412236f689e",
-   "neu_seit": "2026-12-10"
   },
   {
    "titel": "Krombacher Geschenkejagd - 500 spannende Gewinne warten auf dich",
@@ -6200,6 +7736,150 @@
    },
    "id": "c5360d98a7c5",
    "neu_seit": "2026-12-10"
+  },
+  {
+   "titel": "*NEU* 24 Türchen voller Naturprodukte von Aromapflege Evelyn Deutsch",
+   "gewinn": "1x Hauptgewinn hinter Tür Nr. 24 (Verlosung an Weihnachten); 23x Aromapflege-Naturprodukt (je ein Gewinn pro Türchen)",
+   "wert": null,
+   "ende": "2026-12-24",
+   "link": "https://www.aromapflege.com/Adventskalender",
+   "quelle": "myStipendium",
+   "anbieter": "",
+   "teilnahme": "Öffne täglich das Türchen im Adventskalender und mache beim Tagesgewinnspiel mit.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": false,
+    "social": false,
+    "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
+    "werbung": false
+   },
+   "id": "f48236f3441c",
+   "neu_seit": "2026-12-11"
+  },
+  {
+   "titel": "*NEU* 24 fantastische Preise im Tessin und ein Special Prize im Adventskalender von Ascona-Locarno",
+   "gewinn": "1x Special Prize; 24x Tagespreis aus dem Adventskalender von Ascona-Locarno und Partnern",
+   "wert": null,
+   "ende": "2026-12-24",
+   "link": "https://www.ascona-locarno.com/de/campaigns/adventswettbewerb",
+   "quelle": "myStipendium",
+   "anbieter": "",
+   "teilnahme": "Besuche die Aktionsseite vom 1. bis 24. Dezember täglich und klicke auf das entsprechende Türchen.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": false,
+    "social": false,
+    "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
+    "werbung": false
+   },
+   "id": "e68d688b1428",
+   "neu_seit": "2026-12-11"
+  },
+  {
+   "titel": "*NEU* Urlaubspreise aus Ostfriesland hinter 24 Türchen",
+   "gewinn": "1x Urlaubspreis aus Ostfriesland",
+   "wert": null,
+   "ende": "2026-12-24",
+   "link": "https://adventskalender.ostfriesland.travel/",
+   "quelle": "myStipendium",
+   "anbieter": "",
+   "teilnahme": "Öffne täglich das aktuelle Türchen im Online-Adventskalender und nimm über das Teilnahmeformular teil.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": false,
+    "social": false,
+    "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
+    "werbung": false
+   },
+   "id": "06bcfebbe344",
+   "neu_seit": "2026-12-11"
+  },
+  {
+   "titel": "*NEU* Täglich neue Überraschungen: Gewinne Produktpakete im Dr. Oetker-Adventskalender",
+   "gewinn": "1x Dr. Oetker Produktpaket (täglich)",
+   "wert": null,
+   "ende": "2026-12-24",
+   "link": "https://www.oetker.de/adventskalender",
+   "quelle": "myStipendium",
+   "anbieter": "",
+   "teilnahme": "Öffne täglich das Türchen im Online-Adventskalender und mache beim Tagesgewinnspiel mit.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": false,
+    "social": false,
+    "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
+    "werbung": false
+   },
+   "id": "372c46bad0c4",
+   "neu_seit": "2026-12-11"
+  },
+  {
+   "titel": "*NEU* Täglich neue Sachpreise und Gutscheine aus der Augsburger Innenstadt",
+   "gewinn": "24x Sachpreis oder Gutschein von Augsburger Geschäften und Unternehmen (je ein Preis hinter jedem der 24 Türchen)",
+   "wert": null,
+   "ende": "2026-12-24",
+   "link": "https://www.augsburg-city.de/adventskalender/",
+   "quelle": "myStipendium",
+   "anbieter": "",
+   "teilnahme": "Öffne das Türchen des aktuellen Tages im Adventskalender und trage dich in das Teilnahmeformular ein.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": false,
+    "social": false,
+    "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
+    "werbung": false
+   },
+   "id": "5296a727ae83",
+   "neu_seit": "2026-12-11"
+  },
+  {
+   "titel": "*NEU* Camping- und Outdoor-Equipment im Fritz Berger-Adventskalender",
+   "gewinn": "1x Camping- und Outdoor-Equipment",
+   "wert": null,
+   "ende": "2026-12-24",
+   "link": "https://www.fritz-berger.de/adventskalender/",
+   "quelle": "myStipendium",
+   "anbieter": "",
+   "teilnahme": "Öffne täglich das aktuelle Türchen im Adventskalender und fülle das Teilnahmeformular aus.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": false,
+    "social": false,
+    "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
+    "werbung": false
+   },
+   "id": "e8cb69887827",
+   "neu_seit": "2026-12-11"
   },
   {
    "titel": "Dein Sofortgewinn: Ein Treffen mit Helene Fischer",
