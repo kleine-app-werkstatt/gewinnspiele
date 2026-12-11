@@ -1,6 +1,6 @@
 // Gewinnspiel-Assistent – alles läuft auf dem Gerät (localStorage "gs.v1"). Bei Änderungen APP_VERSION und VERSION in sw.js erhöhen.
 "use strict";
-const APP_VERSION = "1.5";
+const APP_VERSION = "1.6";
 const KEY = "gs.v1";
 const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];
@@ -12,8 +12,8 @@ const tageBis = (s) => s ? Math.round((new Date(s + "T23:59:59") - new Date()) /
 
 const DEF = {
   profil: { anrede: "Herr", vorname: "", nachname: "", email: "", strasse: "", hausnr: "", plz: "", ort: "", land: "Deutschland", telefon: "", geb: "", plus: false },
-  filter: { q: "", min: 0, sort: "wert", werbung: true, newsletter: false, registrierung: false, app: false, kauf: true, ohnewert: true, neu: false, schnell: false },
-  fv: 2,           // Version der Filter-Voreinstellungen
+  filter: { q: "", min: 0, sort: "wert", werbung: true, newsletter: false, registrierung: false, app: false, kauf: true, ohnewert: true, neu: false, schnell: true },
+  fv: 3,           // Version der Filter-Voreinstellungen
   pfKey: "",       // Schlüssel fürs verschlüsselte Postfach (nur auf diesem Gerät)
   mailOk: {},      // erledigte Mail-Hinweise: mailId -> Datum
   bmHash: "",      // Profil-Stand beim letzten Kopieren des Lesezeichens
@@ -36,6 +36,7 @@ function load() {
     const s = JSON.parse(localStorage.getItem(KEY)) || {};
     const st = { ...DEF, ...s, profil: { ...DEF.profil, ...(s.profil || {}) }, filter: { ...DEF.filter, ...(s.filter || {}) } };
     if ((s.fv || 1) < 2) { st.filter.kauf = true; st.fv = 2; }   // "ohne Kauf" ab Werk aktiv
+    if ((st.fv || 1) < 3) { st.filter.schnell = true; st.fv = 3; } // Schnell-Teilnahme ab Werk aktiv
     for (const t of Object.values(st.teil)) if (!t.status) t.status = t.gewonnen ? "gewonnen" : "offen";
     return st;
   } catch { return structuredClone(DEF); }
@@ -65,7 +66,7 @@ function alle() {
   return [...eig, ...DATA.gewinnspiele];
 }
 
-const istSchnell = (g) => { const f = g.flags || {}; return !f.registrierung && !f.frage && !f.app && !f.social && !f.kauf && !f.werbung; };
+const istSchnell = (g) => { const f = g.flags || {}; return !f.registrierung && !f.frage && !f.app && !f.social && !f.kauf && !f.werbung && !f.umfrage && !f.kalender; };
 function gefiltert() {
   const f = S.filter, h = heute();
   const q = f.q.trim().toLowerCase();
@@ -106,6 +107,8 @@ function chips(g) {
   if (fl.app) c.push(`<span class="chip warn">App</span>`);
   if (fl.kauf) c.push(`<span class="chip bad">Kauf</span>`);
   if (fl.social) c.push(`<span class="chip warn">Social Media</span>`);
+  if (fl.umfrage) c.push(`<span class="chip warn">Abstimmung/Umfrage</span>`);
+  if (fl.kalender) c.push(`<span class="chip">Adventskalender</span>`);
   if (fl.werbung) c.push(`<span class="chip bad">Werbung/Adressdaten</span>`);
   return c.join("");
 }
@@ -117,7 +120,7 @@ function karte(g) {
   return `<div class="card gs" data-id="${esc(g.id)}">
     <div class="head">${val}<div><h3>${esc(g.titel)}</h3><div class="sub">${sub}</div></div></div>
     ${g.gewinn && g.gewinn !== g.titel ? `<div class="prize">${esc(g.gewinn)}</div>` : ""}
-    ${g.teilnahme ? `<div class="how"><b>Teilnahme:</b> ${esc(g.teilnahme)}</div>` : ""}
+    ${g.teilnahme ? `<div class="how"><b>So geht's:</b> ${esc(g.teilnahme)}</div>` : ""}
     <div class="chips">${chips(g)}</div>
     <div class="actions">
       <button class="btn primary" data-act="go">Mitmachen ↗</button>

@@ -115,13 +115,15 @@ LEAD = (r"gewinnarena|gewinn-arena|burda ?direct|gewinnspiel-gratis|gratis-gewin
 def flags(t):
     t = (t or "").lower()
     return {
-        "newsletter": bool(re.search(r"newsletter", t)),
+        "newsletter": bool(re.search(r"newsletter|werbeeinwilligung|werbung per|einwilligung in werbung", t)),
         "registrierung": bool(re.search(r"registrier|konto|mitglied|(?:kostenlos|gratis|einmalig)\s+anmelden|anmelden und|login|account", t)),
-        "app": bool(re.search(r"\bapp\b|in der app|über die app", t)),
+        "app": bool(re.search(r"\bapp\b|in der app|über die app|app herunterladen|-app\b", t)),
         "kauf": bool(re.search(r"kassenbon|kaufbeleg|einkauf|kaufe|aktionsprodukt|mindesteinkauf|bestell", t)),
         "frage": bool(re.search(r"gewinnspielfrage|frage|quiz|rätsel|lösung", t)),
         "social": bool(re.search(r"instagram|facebook|tiktok|kommentier|folge |folgen", t)),
         "taeglich": bool(re.search(r"täglich|jeden tag|adventskalender|türchen", t)),
+        "umfrage": bool(re.search(r"abstimm|umfrage|leserwahl|voting|wählen sie|wähle |bewerte|fragebogen|quiz", t)),
+        "kalender": bool(re.search(r"adventskalender|türchen|kalender", t)),
         # Werbe-/Adress-Gewinnspiele (Daten werden für Werbung genutzt bzw. weitergegeben)
         "werbung": bool(re.search(LEAD, t)),
     }

@@ -5,7 +5,7 @@ Antworten auf Deutsch, kurz, Schritt für Schritt. Gleicher Aufbau wie `kleine-a
 
 - Adresse: https://kleine-app-werkstatt.github.io/gewinnspiele/ (GitHub Pages aus `main`, root). Reines HTML/CSS/JS, localStorage `gs.v1`.
 - Daten per Action 5× täglich (+ bei Push auf tools/): `tools/update.py` (nur Standardbibliothek) → `data/gewinnspiele.json`
-  mit id, titel, gewinn, wert, ende, link, quelle, anbieter, teilnahme, flags{newsletter, registrierung, app, kauf, frage, social, taeglich, werbung}, neu_seit.
+  mit id, titel, gewinn, wert, ende, link, quelle, anbieter, teilnahme, flags{newsletter, registrierung, app, kauf, frage, social, taeglich, werbung, umfrage, kalender}, neu_seit.
 - Quellen ohne Anmeldung: Sparwelt (Nuxt-JSON `__NUXT_DATA__`, Objekte mit `affiliateUrl`; Ziel-URL aus `url=`-Parameter),
   myStipendium (`.tbl-row`, Crawl-delay 10 s, `/goto/` ist in robots.txt gesperrt → nie abrufen, nur verlinken).
 - `werbung` = Adresshändler/Lead-Gewinnspiele (Gewinnarena, BurdaDirect, Panels …), standardmäßig ausgeblendet. Liste `LEAD` in update.py.
@@ -19,7 +19,7 @@ Antworten auf Deutsch, kurz, Schritt für Schritt. Gleicher Aufbau wie `kleine-a
   Repo ist öffentlich → nie Klartext-Mails, Namen oder Adressen committen oder ins Log schreiben. Schlüssel erzeugt die App (nur auf dem Gerät).
 - Tracker: `S.teil[id].status` offen | gewonnen | erhalten | nichts (+ gewDatum, preis). „Meine“ → Offen (Mail-Hinweise, Gewinn unterwegs,
   Auslosung vorbei), Postfach, Alle. Zuordnung Mail↔Teilnahme über +Kürzel (= vorletzter Teil des Hostnamens) oder Absender-Domain.
-- Filter „⚡ Schnell-Teilnahme“ (`istSchnell`): ohne Registrierung, Frage, App, Social, Kauf, Werbung.
+- Filter „⚡ Schnell-Teilnahme“ (`istSchnell`, ab Werk an, fv 3): ohne Registrierung, Frage, App, Social, Kauf, Werbung, Umfrage, Kalender.
 - Filter-Voreinstellung: ohne Werbung und ohne Kauf aktiv (`fv` = Version der Voreinstellungen, Migration in `load()`).
 - „Mitmachen“ öffnet in der Home-Bildschirm-App per `x-safari-https://` direkt das echte Safari (Favorit „Ausfüllen“ erreichbar), Fallback window.open.
 - Änderung an fill.min.js → `FILL_VERSION` in app.js erhöhen (App erinnert dann ans Neu-Kopieren).
