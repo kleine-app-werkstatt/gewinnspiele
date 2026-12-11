@@ -139,3 +139,4 @@ h3.sec { font-size: .85rem; color: var(--muted); margin: 14px 4px 8px; font-weig
 .row-done .t span .warnt, .warnt { color: var(--bad); }
 .center { text-align: center; }
 code { font-size: .8rem; background: var(--bg); padding: 1px 5px; border-radius: 5px; word-break: break-all; }
+.check.schnell { margin: 10px 0 0; background: var(--gold-bg); border-radius: 12px; padding: 8px 10px; font-size: .8rem; }

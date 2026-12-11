@@ -10,7 +10,7 @@
   var gebDE = gD ? gD + "." + gM + "." + gY : "";
   var voll = ((P.vorname || "") + " " + (P.nachname || "")).trim();
   var strNr = ((P.strasse || "") + " " + (P.hausnr || "")).trim();
-  var n = 0, first = null;
+  var n = 0, first = null, filled = [];
 
   // Feldart aus autocomplete-Attribut
   var AC = { "given-name": "vorname", "family-name": "nachname", "name": "voll", "email": "email", "tel": "telefon",
@@ -70,6 +70,7 @@
     if (desc && desc.set) desc.set.call(el, v); else el.value = v;
     ["input", "change", "blur"].forEach(function (e) { el.dispatchEvent(new Event(e, { bubbles: true })); });
     el.style.backgroundColor = "#dcf5e3";
+    filled.push(el);
     n++;
   }
   function pickOpt(sel, tests) {
@@ -132,12 +133,74 @@
     if (!first) first = d.querySelector('input[type=checkbox][required]:not(:checked)');
     d.querySelectorAll("iframe").forEach(function (f) { try { if (f.contentDocument) run(f.contentDocument); } catch (e) { } });
   }
-  run(document);
-  var box = document.createElement("div");
-  box.textContent = n ? "✓ " + n + " Felder ausgefüllt – bitte prüfen, Häkchen setzen, absenden." : "Keine passenden Felder gefunden.";
-  box.style.cssText = "position:fixed;left:50%;bottom:24px;transform:translateX(-50%);z-index:2147483647;background:#3b1f5c;color:#fff;" +
-    "padding:12px 16px;border-radius:14px;font:600 15px/1.3 -apple-system,system-ui,sans-serif;box-shadow:0 6px 24px rgba(0,0,0,.3);max-width:90vw;text-align:center";
-  document.body.appendChild(box);
-  setTimeout(function () { box.remove(); }, 4000);
-  if (first && first.scrollIntoView) first.scrollIntoView({ block: "center", behavior: "smooth" });
+  // ---- Formular finden, ausfüllen, Häkchen und Absenden-Knopf zeigen (es wird NICHTS angehakt oder abgeschickt) ----
+  var TXT_START = /jetzt teilnehmen|zum gewinnspiel|am gewinnspiel teilnehmen|mitmachen|teilnehmen|jetzt mitspielen|zur teilnahme/i;
+  var TXT_SEND = /teilnehmen|absenden|abschicken|senden|mitmachen|gewinn|jetzt|weiter|submit|los/i;
+  function txt(e) { return ((e.innerText || e.value || e.getAttribute("aria-label") || "") + "").trim(); }
+  function felderSichtbar() {
+    return [].slice.call(document.querySelectorAll("input,select,textarea")).some(function (e) {
+      return !/hidden|submit|button|checkbox|radio|search/.test(e.type || "") && visible(e);
+    });
+  }
+  function startKnopf() { // z. B. „Jetzt teilnehmen“, das erst das Formular aufklappt – nur wenn noch KEIN Formular zu sehen ist
+    var c = [].slice.call(document.querySelectorAll("a,button,[role=button]")).filter(function (e) {
+      return visible(e) && TXT_START.test(txt(e)) && txt(e).length < 40 && !e.closest("form") && e.type !== "submit";
+    });
+    return c[0] || null;
+  }
+  function sendKnopf(form) {
+    var r = form || document;
+    var c = [].slice.call(r.querySelectorAll('button[type=submit],input[type=submit],button:not([type]),button[type=button],[role=button],a.button,a.btn'))
+      .filter(function (e) { return visible(e) && (e.type === "submit" || TXT_SEND.test(txt(e))) && txt(e).length < 50; });
+    return c[c.length - 1] || null;
+  }
+  function blink(e, farbe) {
+    e.style.outline = "4px solid " + farbe; e.style.outlineOffset = "3px"; e.style.borderRadius = e.style.borderRadius || "6px";
+    e.scrollIntoView({ block: "center", behavior: "smooth" });
+  }
+  function leiste(form) {
+    var alt = document.getElementById("__gs_leiste"); if (alt) alt.remove();
+    var r = form || document;
+    var boxes = [].slice.call(r.querySelectorAll("input[type=checkbox]")).filter(function (e) {
+      var l = e.closest("label") || (e.id && document.querySelector('label[for="' + e.id + '"]')) || e.parentElement;
+      return !e.checked && (visible(e) || (l && visible(l)));
+    });
+    boxes.forEach(function (e) { var l = e.closest("label") || (e.id && document.querySelector('label[for="' + e.id + '"]')); (l || e).style.background = "#fff3b0"; });
+    var send = sendKnopf(form);
+    var bar = document.createElement("div"); bar.id = "__gs_leiste";
+    bar.style.cssText = "position:fixed;left:8px;right:8px;bottom:max(12px,env(safe-area-inset-bottom));z-index:2147483647;background:#3b1f5c;color:#fff;" +
+      "padding:10px 12px;border-radius:16px;font:600 14px/1.3 -apple-system,system-ui,sans-serif;box-shadow:0 6px 24px rgba(0,0,0,.35);display:flex;gap:8px;align-items:center";
+    var info = document.createElement("div"); info.style.flex = "1";
+    var offen = boxes.filter(function (e) { return !e.checked; }).length;
+    info.textContent = (n ? "✓ " + n + " Felder" : "Keine Felder gefunden") + (offen ? " · ☐ " + offen + " Häkchen" : "");
+    bar.appendChild(info);
+    function knopf(t, fn, hell) {
+      var b = document.createElement("button"); b.textContent = t;
+      b.style.cssText = "border:0;border-radius:10px;padding:9px 11px;font:700 13px -apple-system,system-ui,sans-serif;" + (hell ? "background:#f0bd45;color:#2a1a00" : "background:rgba(255,255,255,.15);color:#fff");
+      b.onclick = function (ev) { ev.preventDefault(); ev.stopPropagation(); fn(); }; bar.appendChild(b); return b;
+    }
+    var i = 0;
+    if (offen) knopf("Häkchen ↓", function () {
+      var rest = boxes.filter(function (e) { return !e.checked; });
+      if (!rest.length) { info.textContent = "✓ alle Häkchen gesetzt"; return; }
+      var e = rest[i++ % rest.length]; var l = e.closest("label") || (e.id && document.querySelector('label[for="' + e.id + '"]')) || e;
+      blink(l, "#f0bd45");
+    });
+    if (send) knopf("Absenden ↓", function () { blink(send, "#4ac26b"); }, true);
+    knopf("✕", function () { bar.remove(); });
+    document.body.appendChild(bar);
+    var ziel = first || (filled[0]) || null;
+    if (ziel && ziel.scrollIntoView) ziel.scrollIntoView({ block: "center", behavior: "smooth" });
+  }
+  function fertig() {
+    var form = null;
+    for (var k = 0; k < filled.length && !form; k++) form = filled[k].closest && filled[k].closest("form");
+    leiste(form);
+  }
+  if (!felderSichtbar() && startKnopf()) {
+    startKnopf().click(); // klappt nur das Formular auf, schickt nichts ab
+    setTimeout(function () { run(document); fertig(); }, 1600);
+  } else {
+    run(document); fertig();
+  }
 })(typeof P !== "undefined" ? P : null);

@@ -1,6 +1,6 @@
 // Gewinnspiel-Assistent – alles läuft auf dem Gerät (localStorage "gs.v1"). Bei Änderungen APP_VERSION und VERSION in sw.js erhöhen.
 "use strict";
-const APP_VERSION = "1.4";
+const APP_VERSION = "1.5";
 const KEY = "gs.v1";
 const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];
@@ -12,7 +12,7 @@ const tageBis = (s) => s ? Math.round((new Date(s + "T23:59:59") - new Date()) /
 
 const DEF = {
   profil: { anrede: "Herr", vorname: "", nachname: "", email: "", strasse: "", hausnr: "", plz: "", ort: "", land: "Deutschland", telefon: "", geb: "", plus: false },
-  filter: { q: "", min: 0, sort: "wert", werbung: true, newsletter: false, registrierung: false, app: false, kauf: true, ohnewert: true, neu: false },
+  filter: { q: "", min: 0, sort: "wert", werbung: true, newsletter: false, registrierung: false, app: false, kauf: true, ohnewert: true, neu: false, schnell: false },
   fv: 2,           // Version der Filter-Voreinstellungen
   pfKey: "",       // Schlüssel fürs verschlüsselte Postfach (nur auf diesem Gerät)
   mailOk: {},      // erledigte Mail-Hinweise: mailId -> Datum
@@ -65,6 +65,7 @@ function alle() {
   return [...eig, ...DATA.gewinnspiele];
 }
 
+const istSchnell = (g) => { const f = g.flags || {}; return !f.registrierung && !f.frage && !f.app && !f.social && !f.kauf && !f.werbung; };
 function gefiltert() {
   const f = S.filter, h = heute();
   const q = f.q.trim().toLowerCase();
@@ -77,6 +78,7 @@ function gefiltert() {
     if (f.registrierung && fl.registrierung) return false;
     if (f.app && fl.app) return false;
     if (f.kauf && fl.kauf) return false;
+    if (f.schnell && !istSchnell(g)) return false;
     if (g.wert == null ? !f.ohnewert : g.wert < f.min) return false;
     if (f.neu && !NEU.has(g.id)) return false;
     if (q && !`${g.titel} ${g.gewinn} ${g.anbieter}`.toLowerCase().includes(q)) return false;
@@ -96,6 +98,7 @@ function chips(g) {
   if (NEU.has(g.id)) c.push(`<span class="chip new">NEU</span>`);
   const t = tageBis(g.ende);
   if (t != null && t <= 2) c.push(`<span class="chip bad">${t <= 0 ? "endet heute" : t === 1 ? "endet morgen" : "noch 2 Tage"}</span>`);
+  if (istSchnell(g)) c.push(`<span class="chip ok">⚡ schnell</span>`);
   if (fl.taeglich) c.push(`<span class="chip ok">täglich</span>`);
   if (fl.frage) c.push(`<span class="chip">Frage</span>`);
   if (fl.newsletter) c.push(`<span class="chip warn">Newsletter</span>`);
@@ -135,7 +138,7 @@ function renderList() {
     : `<div class="empty">Keine Gewinnspiele für diese Filter.<br>Filter lockern oder später aktualisieren.</div>`;
   const ph = $("#profile-hint");
   ph.classList.toggle("hidden", !!(S.profil.vorname && S.profil.email) && !bookmarkVeraltet());
-  if (bookmarkVeraltet()) ph.innerHTML = "<b>Profil geändert:</b> Lesezeichen-Code unter „Profil“ neu kopieren und im Lesezeichen ersetzen.";
+  if (bookmarkVeraltet()) ph.innerHTML = "<b>Lesezeichen aktualisieren:</b> Unter „Profil“ auf „Code kopieren“ tippen und im Lesezeichen „Ausfüllen“ ersetzen.";
 }
 
 function dailyList() {
@@ -345,7 +348,7 @@ function renderProfil() {
 function renderFilter() {
   const f = S.filter;
   $("#q").value = f.q; $("#f-min").value = String(f.min); $("#f-sort").value = f.sort;
-  for (const k of ["werbung", "newsletter", "registrierung", "app", "kauf", "ohnewert", "neu"]) $("#f-" + k).checked = !!f[k];
+  for (const k of ["werbung", "newsletter", "registrierung", "app", "kauf", "ohnewert", "neu", "schnell"]) $("#f-" + k).checked = !!f[k];
 }
 
 function renderAll() { renderList(); renderDaily(); renderDone(); renderOffen(); renderPost(); }
@@ -476,7 +479,7 @@ let qT;
 $("#q").addEventListener("input", (e) => { clearTimeout(qT); qT = setTimeout(() => { S.filter.q = e.target.value; save(); shown = 40; renderList(); }, 200); });
 $("#f-min").addEventListener("change", (e) => { S.filter.min = +e.target.value; save(); shown = 40; renderList(); });
 $("#f-sort").addEventListener("change", (e) => { S.filter.sort = e.target.value; save(); renderList(); });
-for (const k of ["werbung", "newsletter", "registrierung", "app", "kauf", "ohnewert", "neu"])
+for (const k of ["werbung", "newsletter", "registrierung", "app", "kauf", "ohnewert", "neu", "schnell"])
   $("#f-" + k).addEventListener("change", (e) => { S.filter[k] = e.target.checked; save(); shown = 40; renderList(); });
 
 // Tabs
@@ -501,7 +504,8 @@ $("#p-save").addEventListener("click", () => {
   toast(ohnePlus && !S.profil.plus && $("#p-plus").checked ? "Gespeichert – „+Seitenname“ ausgeschaltet (geht bei diesem Anbieter nicht)" : "Gespeichert – Lesezeichen-Code neu kopieren");
 });
 
-const profilHash = () => JSON.stringify(S.profil);
+const FILL_VERSION = 2;   // erhöhen, wenn sich fill.min.js ändert → App erinnert ans Neu-Kopieren des Lesezeichens
+const profilHash = () => FILL_VERSION + JSON.stringify(S.profil);
 function bookmarkVeraltet() { return !!S.bmHash && S.bmHash !== profilHash(); }
 function bookmarklet() {
   const P = {}; for (const [k, v] of Object.entries(S.profil)) if (v) P[k] = v;
