@@ -1,13 +1,13 @@
 {
- "stand": "2026-12-11T07:59+01:00",
+ "stand": "2026-12-11T11:59+01:00",
  "quellen": {
-  "https://www.sparwelt.de/gewinnspiele": 28,
-  "https://www.mystipendium.de/geld/kostenlose-gewinnspiele": 246,
+  "https://www.sparwelt.de/gewinnspiele": 30,
+  "https://www.mystipendium.de/geld/kostenlose-gewinnspiele": 245,
   "https://www.mystipendium.de/geld/adventskalender-gewinnspiele": 48,
-  "https://www.mystipendium.de/geld/gewinnspiele-heute": 1,
+  "https://www.mystipendium.de/geld/gewinnspiele-heute": 0,
   "https://www.mystipendium.de/geld/reise-gewinnen": 152
  },
- "anzahl": 261,
+ "anzahl": 262,
  "gewinnspiele": [
   {
    "titel": "*NEU* 10.000x 50 € REWE Bonus-Guthaben im Adventskalender der REWE App",
@@ -79,6 +79,30 @@
     "werbung": false
    },
    "id": "e39147e1b43f",
+   "neu_seit": "2026-12-10"
+  },
+  {
+   "titel": "toom Adventskalender 2026 - Gewinne im Gesamtwert von 180.000€",
+   "gewinn": "Jeden Tag neue Produkte aus Kategorien Zuhause, Heimwerk und Freizeit von Top-Marken wie BOSCH, Anker, Navimow, Gardena, Villeroy & Boch und Philips Hue.",
+   "wert": 180000.0,
+   "ende": "2026-12-24",
+   "link": "https://www.awin1.com/cread.php?awinmid=16017&awinaffid=320207&ued=https%3A%2F%2Ftoom.de%2Fangebote-aktionen%2Fadventskalender%2F",
+   "quelle": "Sparwelt",
+   "anbieter": "toom Baumarkt GmbH",
+   "teilnahme": ".",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": false,
+    "social": false,
+    "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
+    "werbung": false
+   },
+   "id": "ed91b2629676",
    "neu_seit": "2026-12-10"
   },
   {
@@ -4666,30 +4690,6 @@
    "neu_seit": "2026-12-10"
   },
   {
-   "titel": "Gewinne einen BMW X3 20 xDrive",
-   "gewinn": "Ein BMW X3 20 xDrive in Dune Grey metallic",
-   "wert": 950.0,
-   "ende": "2026-12-26",
-   "link": "https://www.awin1.com/cread.php?awinmid=13936&awinaffid=320207&ued=https%3A%2F%2Fwww.lidl.de%2Fc%2Flidl-gewinnspiele%2Fs10019702",
-   "quelle": "Sparwelt",
-   "anbieter": "Lidl Digital Deutschland GmbH & Co. KG",
-   "teilnahme": ".",
-   "flags": {
-    "newsletter": true,
-    "registrierung": false,
-    "app": false,
-    "kauf": true,
-    "frage": false,
-    "social": false,
-    "taeglich": false,
-    "umfrage": false,
-    "kalender": false,
-    "werbung": false
-   },
-   "id": "ed91b2629676",
-   "neu_seit": "2026-12-10"
-  },
-  {
    "titel": "Gewinne 7 Übernachtungen im Cocoon München Hotel Theresienwiese",
    "gewinn": "1x 7 Übernachtungen für 2 Personen inkl. der kostenfreien Nutzung des Co-Working-Spaces",
    "wert": 900.0,
@@ -6080,6 +6080,30 @@
    },
    "id": "48ece3b75d75",
    "neu_seit": "2026-12-10"
+  },
+  {
+   "titel": "Gewinne einen Philips 55PUS8500/12 Fernseher",
+   "gewinn": "Ein Philips 55PUS8500/12 55\" 4K QLED Smart-TV",
+   "wert": null,
+   "ende": "2026-12-12",
+   "link": "https://www.medimax.de/adventsgewinnspiel",
+   "quelle": "Sparwelt",
+   "anbieter": "MEDIMAX Zentrale Electronic SE",
+   "teilnahme": ".",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": false,
+    "social": false,
+    "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
+    "werbung": false
+   },
+   "id": "b7a8ac50314b",
+   "neu_seit": "2026-12-11"
   },
   {
    "titel": "Gewinne einen Fiat 500E",
