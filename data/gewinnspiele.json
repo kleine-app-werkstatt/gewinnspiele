@@ -1,13 +1,13 @@
 {
- "stand": "2026-12-11T19:40+01:00",
+ "stand": "2026-12-11T23:29+01:00",
  "quellen": {
   "https://www.sparwelt.de/gewinnspiele": 30,
-  "https://www.mystipendium.de/geld/kostenlose-gewinnspiele": 317,
-  "https://www.mystipendium.de/geld/adventskalender-gewinnspiele": 110,
+  "https://www.mystipendium.de/geld/kostenlose-gewinnspiele": 318,
+  "https://www.mystipendium.de/geld/adventskalender-gewinnspiele": 111,
   "https://www.mystipendium.de/geld/gewinnspiele-heute": 1,
   "https://www.mystipendium.de/geld/reise-gewinnen": 156
  },
- "anzahl": 332,
+ "anzahl": 333,
  "gewinnspiele": [
   {
    "titel": "*NEU* 10.000x 50 € REWE Bonus-Guthaben im Adventskalender der REWE App",
@@ -1546,6 +1546,30 @@
    "neu_seit": "2026-12-10"
   },
   {
+   "titel": "*NEU* Gewinne ein Propain Hugene CF 29 Trail-Bike im Wert von 6.000 € oder ein Giant Contend AR 1 Rennrad",
+   "gewinn": "1x Propain Hugene CF 29 im Wert von 6.000 €; 1x Giant Contend AR 1 im Wert von 1.700 €; 100x Digitalabo im Wert von 69,90 €",
+   "wert": 14690.0,
+   "ende": "2027-01-08",
+   "link": "https://www.tour-magazin.de/leserumfrage-2026/",
+   "quelle": "myStipendium",
+   "anbieter": "Tour Propain Hugene CF 29 2026 - Gewinnspiel",
+   "teilnahme": "Nimm an der TOUR Leserumfrage 2026/2027 teil und fülle das Formular am Ende des Artikels aus.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": true,
+    "social": false,
+    "taeglich": false,
+    "umfrage": true,
+    "kalender": false,
+    "werbung": false
+   },
+   "id": "d82d20afeb11",
+   "neu_seit": "2026-12-11"
+  },
+  {
    "titel": "Gewinne eine Traumreise nach Kanada",
    "gewinn": "1x eine Heliskiwoche für eine Person bei White Wilderness Heliskiing in British Columbia; 1x ein Economy-Flugticket von KLM von Deutschland nach Kanada; 1x 500 € Reisegutschein vom Heliskiing-Spezialisten Travelzone bei Reisebuchung ab 10.000 €",
    "wert": 13500.0,
@@ -1688,6 +1712,30 @@
    },
    "id": "c37c64f27075",
    "neu_seit": "2026-12-10"
+  },
+  {
+   "titel": "*NEU* Gewinne eine E-Bike Canyon Citylite:ON, Küchenmaschine, Gutscheine u.v.m.",
+   "gewinn": "1x E-Bike Canyon Citylite:ON, Modell „Klassisch“ für Körpergrößen von 165 bis 195 cm im Wert von 2.999 €; 1x Sage Barista Touch im Wert von 1.049,90 €; 1x Segway Navimow i205 AWD Mähroboter ohne Begrenzungsdraht, mit Garage S im Wert von 999 €; 1x KitchenAid Küchenmaschine Artisan, Farbe Crème im We",
+   "wert": 11399.8,
+   "ende": "2026-12-24",
+   "link": "https://adventskalender.evernest.com/",
+   "quelle": "myStipendium",
+   "anbieter": "Evernest Adventskalender 2026 - Gewinnspiel",
+   "teilnahme": "Öffne das jeweilige Türchen und fülle das Gewinnspiel-Formular aus.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": false,
+    "social": false,
+    "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
+    "werbung": false
+   },
+   "id": "61289428cf82",
+   "neu_seit": "2026-12-11"
   },
   {
    "titel": "*NEU* 24 Türchen voller Tauch-Equipment und Reisen im Gesamtwert von über 11.000 Euro",
@@ -2624,30 +2672,6 @@
    },
    "id": "a12950f820c9",
    "neu_seit": "2026-12-10"
-  },
-  {
-   "titel": "*NEU* Gewinne ein Propain Hugene CF 29 Trail-Bike im Wert von 6.000 € oder ein Giant Contend AR 1 Rennrad",
-   "gewinn": "1x Propain Hugene CF 29 (Wert: 6.000 €); 1x Giant Contend AR 1 (Wert: 1.700 €); 100x Digitalabo (Wert: je 69,90 €)",
-   "wert": 6000.0,
-   "ende": "2027-01-08",
-   "link": "https://www.tour-magazin.de/leserumfrage-2026/",
-   "quelle": "myStipendium",
-   "anbieter": "",
-   "teilnahme": "Nimm an der TOUR Leserumfrage 2026/2027 teil und fülle das Formular am Ende des Artikels aus.",
-   "flags": {
-    "newsletter": false,
-    "registrierung": false,
-    "app": false,
-    "kauf": false,
-    "frage": true,
-    "social": false,
-    "taeglich": false,
-    "umfrage": true,
-    "kalender": false,
-    "werbung": false
-   },
-   "id": "d82d20afeb11",
-   "neu_seit": "2026-12-11"
   },
   {
    "titel": "*NEU* 24 Überraschungspreise aus dem Allgäu: Hotelaufenthalte, Gutscheine und regionale Genusspreise",
