@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-10T23:38+01:00",
+ "stand": "2026-12-11T07:00+01:00",
  "quellen": {
   "https://www.sparwelt.de/gewinnspiele": 28,
   "https://www.mystipendium.de/geld/kostenlose-gewinnspiele": 246,
@@ -7,7 +7,7 @@
   "https://www.mystipendium.de/geld/gewinnspiele-heute": 1,
   "https://www.mystipendium.de/geld/reise-gewinnen": 152
  },
- "anzahl": 262,
+ "anzahl": 261,
  "gewinnspiele": [
   {
    "titel": "*NEU* 10.000x 50 € REWE Bonus-Guthaben im Adventskalender der REWE App",
@@ -1110,7 +1110,7 @@
    "neu_seit": "2026-12-10"
   },
   {
-   "titel": "*NEU* Gewinne einen Xiaomi Instant Photo Printer, PlayStation 5 Slim Digital u.v.m.",
+   "titel": "Gewinne einen Xiaomi Instant Photo Printer, PlayStation 5 Slim Digital u.v.m.",
    "gewinn": "1x TP-Link M8550 5G-Router; 1x devolo WiFi 7 Mesh BE6500 2-Pack; 3× Xiaomi Instant Photo Printer 1S Set inkl. Extra-Fotopapier; 1x FRITZ!Box 6690 Pro und FRITZ!Repeater 2700; 1x tado° Produktpaket im Wert von 400 €; 1x Ecovacs Deebot T50 Max Pro Omni Gen2 Saug- und Wischroboter; 1x Apple Watch Serie",
    "wert": 15000.0,
    "ende": "2026-12-24",
@@ -1283,28 +1283,6 @@
     "werbung": false
    },
    "id": "655e7c7f9989",
-   "neu_seit": "2026-12-10"
-  },
-  {
-   "titel": "Gewinne einen BMW M3 für 6 Monate",
-   "gewinn": "1x BMW M3 Competition M xDrive Touringr für Nutzungszeitraum sechs Monate inkl. 12.000 Freikilometer",
-   "wert": 12000.0,
-   "ende": "2026-12-10",
-   "link": "https://www.bmw.de/de/mehr-bmw/landingpage/bmw-M-Special-2026.html",
-   "quelle": "myStipendium",
-   "anbieter": "BMW M Modell 2026 - Gewinnspiel",
-   "teilnahme": "Fülle das Gewinnspielformular aus.",
-   "flags": {
-    "newsletter": false,
-    "registrierung": false,
-    "app": false,
-    "kauf": false,
-    "frage": false,
-    "social": false,
-    "taeglich": false,
-    "werbung": false
-   },
-   "id": "9e8664424b20",
    "neu_seit": "2026-12-10"
   },
   {
@@ -2012,7 +1990,7 @@
    "neu_seit": "2026-12-10"
   },
   {
-   "titel": "*NEU* Gewinne einen von 38 Preisen im Gesamtwert von rund 6.000 €",
+   "titel": "Gewinne einen von 38 Preisen im Gesamtwert von rund 6.000 €",
    "gewinn": "Reisen (u.a. eine Nacht im Blockhaushotel und eine Reise mit drei Übernachtungen); Technikpreise (u.a. Wasserkocher, Fensterreinigungsroboter,; andere Sachpreise (u.a. Feuerstelle für den Garten, SodaStream Ultimate Multi-Drink, Wäschekorb von Joseph Joseph, Pflanzgefäße von Scheurich)",
    "wert": 6000.0,
    "ende": "2026-12-24",
