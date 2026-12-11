@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-11T07:00+01:00",
+ "stand": "2026-12-11T07:04+01:00",
  "quellen": {
   "https://www.sparwelt.de/gewinnspiele": 28,
   "https://www.mystipendium.de/geld/kostenlose-gewinnspiele": 246,
@@ -26,6 +26,8 @@
     "frage": false,
     "social": false,
     "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
     "werbung": false
    },
    "id": "bb28ae8b6dba",
@@ -48,6 +50,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "ede269c381a6",
@@ -70,6 +74,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": true,
+    "kalender": false,
     "werbung": false
    },
    "id": "e39147e1b43f",
@@ -92,6 +98,8 @@
     "frage": false,
     "social": false,
     "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
     "werbung": false
    },
    "id": "7c5075a22f8f",
@@ -114,6 +122,8 @@
     "frage": false,
     "social": false,
     "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
     "werbung": false
    },
    "id": "51302af45e14",
@@ -136,6 +146,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": true
    },
    "id": "5c7919de8396",
@@ -158,6 +170,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "9c46823e55e2",
@@ -180,6 +194,8 @@
     "frage": false,
     "social": false,
     "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
     "werbung": false
    },
    "id": "7963625740c5",
@@ -202,6 +218,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "80d81cf82316",
@@ -224,6 +242,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "78939ce5b441",
@@ -246,6 +266,8 @@
     "frage": true,
     "social": false,
     "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
     "werbung": false
    },
    "id": "7a2b0a9cd22a",
@@ -268,6 +290,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": true,
+    "kalender": false,
     "werbung": false
    },
    "id": "05e007ca0258",
@@ -290,6 +314,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "5af17960e860",
@@ -312,6 +338,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "1c1c97e030e1",
@@ -327,13 +355,15 @@
    "anbieter": "Nordkurier Mercedes-Benz CLA 200 2026 - Gewinnspiel",
    "teilnahme": "Fülle das Gewinnformular inklusive Werbeeinwilligung aus.",
    "flags": {
-    "newsletter": false,
+    "newsletter": true,
     "registrierung": false,
     "app": false,
     "kauf": false,
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "f279841c4b7f",
@@ -356,6 +386,8 @@
     "frage": false,
     "social": false,
     "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
     "werbung": false
    },
    "id": "4dd315c5a9dc",
@@ -378,6 +410,8 @@
     "frage": false,
     "social": false,
     "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
     "werbung": false
    },
    "id": "3fc4871699e3",
@@ -400,6 +434,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": true
    },
    "id": "29e553167fba",
@@ -422,6 +458,8 @@
     "frage": true,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "436da6688ac2",
@@ -444,6 +482,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": true
    },
    "id": "a8647bdb32b9",
@@ -466,6 +506,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "cbda576f242a",
@@ -488,6 +530,8 @@
     "frage": false,
     "social": false,
     "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
     "werbung": false
    },
    "id": "ee1b449e6983",
@@ -510,6 +554,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": true
    },
    "id": "fa9a20fd39cd",
@@ -532,6 +578,8 @@
     "frage": false,
     "social": false,
     "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
     "werbung": false
    },
    "id": "72e67083aada",
@@ -554,6 +602,8 @@
     "frage": false,
     "social": false,
     "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
     "werbung": false
    },
    "id": "c0b56f8d1b05",
@@ -576,6 +626,8 @@
     "frage": true,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "f7d45ad284e5",
@@ -598,6 +650,8 @@
     "frage": false,
     "social": false,
     "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
     "werbung": false
    },
    "id": "aff9fd5f26ab",
@@ -620,6 +674,8 @@
     "frage": true,
     "social": false,
     "taeglich": true,
+    "umfrage": true,
+    "kalender": true,
     "werbung": false
    },
    "id": "d556dcf1920f",
@@ -635,13 +691,15 @@
    "anbieter": "Wellness Heaven Awards 10.2026 - Gewinnspiel",
    "teilnahme": "Wähle in mindestens einer der fünf Testkategorien Dein Lieblings-Hotel aus, die übrigen Kategorien sind freiwillig. Fülle das Formular aus. Werbeeinwilligung erforderlich.",
    "flags": {
-    "newsletter": false,
+    "newsletter": true,
     "registrierung": false,
     "app": false,
     "kauf": false,
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": true,
+    "kalender": false,
     "werbung": false
    },
    "id": "918d17814cbc",
@@ -664,6 +722,8 @@
     "frage": false,
     "social": false,
     "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
     "werbung": true
    },
    "id": "3dbba87891cb",
@@ -686,6 +746,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": true
    },
    "id": "c71528764035",
@@ -708,6 +770,8 @@
     "frage": true,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "050569dd6701",
@@ -730,6 +794,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "dada8f2eb9c9",
@@ -752,6 +818,8 @@
     "frage": true,
     "social": false,
     "taeglich": true,
+    "umfrage": true,
+    "kalender": true,
     "werbung": false
    },
    "id": "b7ea93842890",
@@ -774,6 +842,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "7544b498daa3",
@@ -796,6 +866,8 @@
     "frage": true,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "b21651ddd7b4",
@@ -818,6 +890,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "778e663fad29",
@@ -840,6 +914,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "1b3895a7e5b5",
@@ -862,6 +938,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "ea1d58e409cc",
@@ -884,6 +962,8 @@
     "frage": false,
     "social": false,
     "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
     "werbung": false
    },
    "id": "809e9c3cfee5",
@@ -906,6 +986,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": true
    },
    "id": "891580408fb6",
@@ -928,6 +1010,8 @@
     "frage": false,
     "social": false,
     "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
     "werbung": false
    },
    "id": "975ad7e5a42d",
@@ -950,6 +1034,8 @@
     "frage": false,
     "social": false,
     "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
     "werbung": false
    },
    "id": "8dc9bc41b906",
@@ -972,6 +1058,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": true
    },
    "id": "255f5f7920c9",
@@ -994,6 +1082,8 @@
     "frage": false,
     "social": true,
     "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
     "werbung": false
    },
    "id": "acfb44b73737",
@@ -1016,6 +1106,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": true
    },
    "id": "58d2316e35f9",
@@ -1038,6 +1130,8 @@
     "frage": false,
     "social": false,
     "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
     "werbung": false
    },
    "id": "427ec28eec19",
@@ -1060,6 +1154,8 @@
     "frage": true,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "b7f4d7fe68a5",
@@ -1082,6 +1178,8 @@
     "frage": false,
     "social": false,
     "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
     "werbung": false
    },
    "id": "3b065c5adeee",
@@ -1104,6 +1202,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "f444c8e182bd",
@@ -1126,6 +1226,8 @@
     "frage": false,
     "social": false,
     "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
     "werbung": false
    },
    "id": "04dbd564e42f",
@@ -1148,6 +1250,8 @@
     "frage": false,
     "social": false,
     "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
     "werbung": false
    },
    "id": "8b2fc7f1ed01",
@@ -1170,6 +1274,8 @@
     "frage": false,
     "social": false,
     "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
     "werbung": false
    },
    "id": "e3b98654e69d",
@@ -1192,6 +1298,8 @@
     "frage": false,
     "social": false,
     "taeglich": true,
+    "umfrage": true,
+    "kalender": true,
     "werbung": false
    },
    "id": "318c99063bb9",
@@ -1214,6 +1322,8 @@
     "frage": false,
     "social": false,
     "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
     "werbung": false
    },
    "id": "4da6c55816f5",
@@ -1236,6 +1346,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": true,
+    "kalender": false,
     "werbung": false
    },
    "id": "586126d3b121",
@@ -1258,6 +1370,8 @@
     "frage": true,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "a93d6aa3a73f",
@@ -1280,6 +1394,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "655e7c7f9989",
@@ -1302,6 +1418,8 @@
     "frage": false,
     "social": false,
     "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
     "werbung": false
    },
    "id": "00cc221d9e12",
@@ -1324,6 +1442,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "c37c64f27075",
@@ -1346,6 +1466,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "8d5790be8f21",
@@ -1368,6 +1490,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "aba6260fe12b",
@@ -1390,6 +1514,8 @@
     "frage": true,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "8d5341a799de",
@@ -1412,6 +1538,8 @@
     "frage": false,
     "social": false,
     "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
     "werbung": false
    },
    "id": "35e3ecb79ca3",
@@ -1434,6 +1562,8 @@
     "frage": true,
     "social": false,
     "taeglich": true,
+    "umfrage": true,
+    "kalender": true,
     "werbung": false
    },
    "id": "48473d092fe9",
@@ -1456,6 +1586,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": true
    },
    "id": "308894936318",
@@ -1478,6 +1610,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": true
    },
    "id": "9e6d6b048bb2",
@@ -1500,6 +1634,8 @@
     "frage": true,
     "social": false,
     "taeglich": true,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "23c964a755d3",
@@ -1522,6 +1658,8 @@
     "frage": true,
     "social": true,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "0bba5781b034",
@@ -1544,6 +1682,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "1e2809a15bbf",
@@ -1566,6 +1706,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "6f819e2f9e7a",
@@ -1588,6 +1730,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "1de716912750",
@@ -1610,6 +1754,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "efe79c0d3286",
@@ -1632,6 +1778,8 @@
     "frage": false,
     "social": false,
     "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
     "werbung": false
    },
    "id": "bc154ca122a9",
@@ -1654,6 +1802,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "88691aa1cd1a",
@@ -1676,6 +1826,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "37b3d47e1416",
@@ -1698,6 +1850,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "55a373639498",
@@ -1720,6 +1874,8 @@
     "frage": false,
     "social": false,
     "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
     "werbung": false
    },
    "id": "33ad7be3220c",
@@ -1742,6 +1898,8 @@
     "frage": true,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "3507ea7f8bc8",
@@ -1764,6 +1922,8 @@
     "frage": false,
     "social": false,
     "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
     "werbung": false
    },
    "id": "ee69ca2bcdec",
@@ -1786,6 +1946,8 @@
     "frage": false,
     "social": false,
     "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
     "werbung": false
    },
    "id": "c53edaae9b7a",
@@ -1808,6 +1970,8 @@
     "frage": false,
     "social": false,
     "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
     "werbung": false
    },
    "id": "6afe565083c7",
@@ -1830,6 +1994,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "9cc971959280",
@@ -1852,6 +2018,8 @@
     "frage": false,
     "social": false,
     "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
     "werbung": false
    },
    "id": "9a7fe4bfeab3",
@@ -1874,6 +2042,8 @@
     "frage": true,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "2635df2c4e1a",
@@ -1896,6 +2066,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "745790a1b623",
@@ -1918,6 +2090,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "3f1eec7c0851",
@@ -1940,6 +2114,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "1e22c0246d2c",
@@ -1962,6 +2138,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "2c5f0a35c28c",
@@ -1984,6 +2162,8 @@
     "frage": true,
     "social": false,
     "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
     "werbung": false
    },
    "id": "9b3ba363a6c7",
@@ -2006,6 +2186,8 @@
     "frage": false,
     "social": false,
     "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
     "werbung": false
    },
    "id": "144b25295a5d",
@@ -2028,6 +2210,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "a12950f820c9",
@@ -2050,6 +2234,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "1ea880b481b0",
@@ -2072,6 +2258,8 @@
     "frage": true,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "d9c7ada53b2c",
@@ -2094,6 +2282,8 @@
     "frage": true,
     "social": false,
     "taeglich": true,
+    "umfrage": true,
+    "kalender": true,
     "werbung": false
    },
    "id": "950f4bb5022c",
@@ -2116,6 +2306,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "c3b618370ee3",
@@ -2138,6 +2330,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "dab043765034",
@@ -2160,6 +2354,8 @@
     "frage": true,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "2b6fe47b3db1",
@@ -2182,6 +2378,8 @@
     "frage": false,
     "social": false,
     "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
     "werbung": false
    },
    "id": "1706ef941ef2",
@@ -2204,6 +2402,8 @@
     "frage": false,
     "social": false,
     "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
     "werbung": false
    },
    "id": "3af1a0f8c634",
@@ -2226,6 +2426,8 @@
     "frage": false,
     "social": false,
     "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
     "werbung": false
    },
    "id": "424c6effe713",
@@ -2248,6 +2450,8 @@
     "frage": false,
     "social": false,
     "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
     "werbung": false
    },
    "id": "01d59f0f2b8b",
@@ -2270,6 +2474,8 @@
     "frage": true,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "b3d8e4ce24e5",
@@ -2292,6 +2498,8 @@
     "frage": true,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "3cf988c6ddf8",
@@ -2314,6 +2522,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "8ee4ef7d8483",
@@ -2336,6 +2546,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "449867936b7d",
@@ -2358,6 +2570,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "e6ca65574039",
@@ -2380,6 +2594,8 @@
     "frage": false,
     "social": false,
     "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
     "werbung": false
    },
    "id": "c198859ae806",
@@ -2402,6 +2618,8 @@
     "frage": false,
     "social": false,
     "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
     "werbung": false
    },
    "id": "a6ff0d756333",
@@ -2424,6 +2642,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "ae54a896f014",
@@ -2446,6 +2666,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "705e0054b9d4",
@@ -2468,6 +2690,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "5d6d316d8e59",
@@ -2490,6 +2714,8 @@
     "frage": true,
     "social": false,
     "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
     "werbung": false
    },
    "id": "1985b7746240",
@@ -2512,6 +2738,8 @@
     "frage": true,
     "social": false,
     "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
     "werbung": false
    },
    "id": "2ffb12f90812",
@@ -2534,6 +2762,8 @@
     "frage": false,
     "social": false,
     "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
     "werbung": false
    },
    "id": "2a2f0c11c8db",
@@ -2556,6 +2786,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "ea9d0700ac64",
@@ -2578,6 +2810,8 @@
     "frage": true,
     "social": false,
     "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
     "werbung": false
    },
    "id": "43631aac098f",
@@ -2600,6 +2834,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "59b87f794fd1",
@@ -2622,6 +2858,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "ea1111541b8c",
@@ -2644,6 +2882,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "9f14643bd3d6",
@@ -2666,6 +2906,8 @@
     "frage": true,
     "social": false,
     "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
     "werbung": false
    },
    "id": "2dc2887c828f",
@@ -2688,6 +2930,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "4c6a7b3cbe55",
@@ -2703,13 +2947,15 @@
    "anbieter": "Mannheimer Morgen Fred Fuchs Reise ins Disneyland Paris 2026 - Gewinnspiel",
    "teilnahme": "Fülle das Teilnahmeformular aus. Telefonnummer und Werbeeinwilligung erforderlich.",
    "flags": {
-    "newsletter": false,
+    "newsletter": true,
     "registrierung": false,
     "app": false,
     "kauf": false,
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "2399a2e6b0d7",
@@ -2732,6 +2978,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": true,
+    "kalender": false,
     "werbung": false
    },
    "id": "0e994ee31e90",
@@ -2754,6 +3002,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "b4b922425801",
@@ -2776,6 +3026,8 @@
     "frage": false,
     "social": false,
     "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
     "werbung": false
    },
    "id": "53ba670a3379",
@@ -2798,6 +3050,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "633756139db4",
@@ -2820,6 +3074,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "57f756816700",
@@ -2842,6 +3098,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "fe7af392e4e4",
@@ -2864,6 +3122,8 @@
     "frage": true,
     "social": true,
     "taeglich": false,
+    "umfrage": true,
+    "kalender": false,
     "werbung": true
    },
    "id": "3a08360660e2",
@@ -2886,6 +3146,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "2b30950b0b8a",
@@ -2908,6 +3170,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "038021ac546f",
@@ -2930,6 +3194,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "b3a9bc1677e6",
@@ -2952,6 +3218,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": true
    },
    "id": "66a7889512ca",
@@ -2974,6 +3242,8 @@
     "frage": false,
     "social": true,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "34f52fc26fb1",
@@ -2996,6 +3266,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "7e5b7e6805ee",
@@ -3018,6 +3290,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "71a704eea76b",
@@ -3040,6 +3314,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "111b4633c8bd",
@@ -3062,6 +3338,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "7a6071bf3f47",
@@ -3084,6 +3362,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "a1efd73d02ca",
@@ -3106,6 +3386,8 @@
     "frage": true,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "ba6a2af67505",
@@ -3128,6 +3410,8 @@
     "frage": true,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "76c004240480",
@@ -3150,6 +3434,8 @@
     "frage": true,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "f602f165ded7",
@@ -3172,6 +3458,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "9eba012d238d",
@@ -3194,6 +3482,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "6f47ff077ebb",
@@ -3216,6 +3506,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "a5488d1acaa4",
@@ -3238,6 +3530,8 @@
     "frage": true,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "76548654da06",
@@ -3260,6 +3554,8 @@
     "frage": true,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "216e0904e300",
@@ -3282,6 +3578,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "d3dce28704d4",
@@ -3304,6 +3602,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "b565a14bf33f",
@@ -3326,6 +3626,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "7eb8fb32c420",
@@ -3348,6 +3650,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "84330ac9a6de",
@@ -3370,6 +3674,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "a3200395df59",
@@ -3392,6 +3698,8 @@
     "frage": true,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "22c8536683c3",
@@ -3414,6 +3722,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "ac5da3ce8cba",
@@ -3436,6 +3746,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "83b33c3107e5",
@@ -3458,6 +3770,8 @@
     "frage": true,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "32210bfc170d",
@@ -3480,6 +3794,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "b2eda4d9ce37",
@@ -3502,6 +3818,8 @@
     "frage": true,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": true,
     "werbung": false
    },
    "id": "aa3e9a6d9ee9",
@@ -3524,6 +3842,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "fc39d8aba99b",
@@ -3546,6 +3866,8 @@
     "frage": false,
     "social": false,
     "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
     "werbung": false
    },
    "id": "5ba3128e5a88",
@@ -3568,6 +3890,8 @@
     "frage": true,
     "social": false,
     "taeglich": true,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "9632b36ebad0",
@@ -3590,6 +3914,8 @@
     "frage": true,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "7201f70b060a",
@@ -3612,6 +3938,8 @@
     "frage": false,
     "social": true,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "7aaec6aceaa5",
@@ -3634,6 +3962,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "df560f30004d",
@@ -3656,6 +3986,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "5d2305c291f3",
@@ -3678,6 +4010,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "728e7d87c97e",
@@ -3700,6 +4034,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "14400a78e8ca",
@@ -3722,6 +4058,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "2ab726b58a4c",
@@ -3744,6 +4082,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "44cf6d7b5523",
@@ -3766,6 +4106,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "8ccaa7b25ee1",
@@ -3788,6 +4130,8 @@
     "frage": true,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "7b3c7c6bc5b5",
@@ -3810,6 +4154,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "8d349676a78e",
@@ -3832,6 +4178,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "15f16067cd7b",
@@ -3854,6 +4202,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "1af58112c305",
@@ -3876,6 +4226,8 @@
     "frage": true,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "8b6ebe9d8043",
@@ -3898,6 +4250,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "1cb4033165f5",
@@ -3920,6 +4274,8 @@
     "frage": true,
     "social": false,
     "taeglich": false,
+    "umfrage": true,
+    "kalender": false,
     "werbung": false
    },
    "id": "a6cf04b66aa7",
@@ -3942,6 +4298,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "8dac95dfc0bd",
@@ -3964,6 +4322,8 @@
     "frage": true,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "79a851f7a3f7",
@@ -3986,6 +4346,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "9de3c7889a59",
@@ -4008,6 +4370,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": true
    },
    "id": "c6a7500d52aa",
@@ -4030,6 +4394,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "ef0c3a1b8903",
@@ -4052,6 +4418,8 @@
     "frage": true,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "0875d73c183d",
@@ -4074,6 +4442,8 @@
     "frage": true,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "82a344ef394a",
@@ -4096,6 +4466,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "265229d76379",
@@ -4118,6 +4490,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "f89e6d02b4f7",
@@ -4140,6 +4514,8 @@
     "frage": true,
     "social": false,
     "taeglich": false,
+    "umfrage": true,
+    "kalender": false,
     "werbung": true
    },
    "id": "75e9af9ae7d6",
@@ -4162,6 +4538,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "9a7f9da4ce50",
@@ -4184,6 +4562,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "3c9b2ac05c6a",
@@ -4206,6 +4586,8 @@
     "frage": false,
     "social": false,
     "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
     "werbung": false
    },
    "id": "8b86657aafb8",
@@ -4228,6 +4610,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "f43b31fbde4a",
@@ -4250,6 +4634,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "adeb1910d556",
@@ -4272,6 +4658,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": true
    },
    "id": "ac71c165e321",
@@ -4294,6 +4682,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "ed91b2629676",
@@ -4316,6 +4706,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "26dbd418a466",
@@ -4338,6 +4730,8 @@
     "frage": true,
     "social": false,
     "taeglich": false,
+    "umfrage": true,
+    "kalender": false,
     "werbung": true
    },
    "id": "2125f4006c2a",
@@ -4360,6 +4754,8 @@
     "frage": false,
     "social": false,
     "taeglich": true,
+    "umfrage": false,
+    "kalender": false,
     "werbung": true
    },
    "id": "ddf7b6b51799",
@@ -4382,6 +4778,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "9054afb75635",
@@ -4404,6 +4802,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "10cdc3ce98cc",
@@ -4426,6 +4826,8 @@
     "frage": true,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "f3b8f2fa9d3f",
@@ -4448,6 +4850,8 @@
     "frage": true,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "7e17c528a0a8",
@@ -4470,6 +4874,8 @@
     "frage": false,
     "social": false,
     "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
     "werbung": false
    },
    "id": "a9dbc463cc94",
@@ -4492,6 +4898,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "e0d5c87a498b",
@@ -4514,6 +4922,8 @@
     "frage": true,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "6f7e4b620715",
@@ -4536,6 +4946,8 @@
     "frage": true,
     "social": false,
     "taeglich": false,
+    "umfrage": true,
+    "kalender": false,
     "werbung": false
    },
    "id": "2a12da1f3919",
@@ -4558,6 +4970,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "0275a9d6465e",
@@ -4580,6 +4994,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "7f897b827642",
@@ -4602,6 +5018,8 @@
     "frage": true,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "2b612eb996fd",
@@ -4624,6 +5042,8 @@
     "frage": true,
     "social": false,
     "taeglich": false,
+    "umfrage": true,
+    "kalender": false,
     "werbung": false
    },
    "id": "e1685ccf466a",
@@ -4646,6 +5066,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "ac149551c921",
@@ -4668,6 +5090,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": true,
+    "kalender": false,
     "werbung": false
    },
    "id": "d158e338303a",
@@ -4690,6 +5114,8 @@
     "frage": true,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "7d7c3460985a",
@@ -4712,6 +5138,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "62d1384f3dec",
@@ -4734,6 +5162,8 @@
     "frage": true,
     "social": true,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "b32123a3e3a6",
@@ -4756,6 +5186,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "c12a16eb1fd8",
@@ -4778,6 +5210,8 @@
     "frage": false,
     "social": false,
     "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
     "werbung": false
    },
    "id": "1fc3ab1c1ad2",
@@ -4800,6 +5234,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "7c8a2349f634",
@@ -4822,6 +5258,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "e2aa7a414946",
@@ -4844,6 +5282,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "8b191ea986c3",
@@ -4866,6 +5306,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "3da40af6d08b",
@@ -4888,6 +5330,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "af018b8c57a7",
@@ -4910,6 +5354,8 @@
     "frage": true,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "21a7dcf322ba",
@@ -4932,6 +5378,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "b0280a96202e",
@@ -4954,6 +5402,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "234376cdbf4f",
@@ -4976,6 +5426,8 @@
     "frage": false,
     "social": true,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "1d8600c4821f",
@@ -4998,6 +5450,8 @@
     "frage": true,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "864b9e8feefc",
@@ -5020,6 +5474,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "e2b171f6441a",
@@ -5042,6 +5498,8 @@
     "frage": true,
     "social": false,
     "taeglich": false,
+    "umfrage": true,
+    "kalender": false,
     "werbung": false
    },
    "id": "f5a8dfcf9c54",
@@ -5064,6 +5522,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "c4a9b2307b44",
@@ -5086,6 +5546,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "cddcda0f7fc5",
@@ -5108,6 +5570,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "f2e54718a58b",
@@ -5130,6 +5594,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "4469984c1691",
@@ -5152,6 +5618,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "ea3deb51abc4",
@@ -5174,6 +5642,8 @@
     "frage": true,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "d1b4ea204acb",
@@ -5196,6 +5666,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": true
    },
    "id": "0f6e8e8ef11c",
@@ -5218,6 +5690,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "750ae6965408",
@@ -5240,6 +5714,8 @@
     "frage": true,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "cee968283ca8",
@@ -5262,6 +5738,8 @@
     "frage": true,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "07a05c756728",
@@ -5284,6 +5762,8 @@
     "frage": false,
     "social": false,
     "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
     "werbung": false
    },
    "id": "43bba6ddfe28",
@@ -5306,6 +5786,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "c6335d100f74",
@@ -5328,6 +5810,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "7c25ae0bd8e7",
@@ -5350,6 +5834,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "f73a2e27e602",
@@ -5372,6 +5858,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "fca272e7556e",
@@ -5394,6 +5882,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": true,
+    "kalender": false,
     "werbung": false
    },
    "id": "4c0f4683811f",
@@ -5416,6 +5906,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "6d5b89191320",
@@ -5438,6 +5930,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "fa4a2a5af4d8",
@@ -5460,6 +5954,8 @@
     "frage": true,
     "social": false,
     "taeglich": true,
+    "umfrage": true,
+    "kalender": true,
     "werbung": false
    },
    "id": "efaa2ba2c6bd",
@@ -5482,6 +5978,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "f58ea6f37508",
@@ -5504,6 +6002,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "3500fff513d0",
@@ -5526,6 +6026,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "0979e91b67e2",
@@ -5548,6 +6050,8 @@
     "frage": true,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "c3854cfda0ac",
@@ -5570,6 +6074,8 @@
     "frage": true,
     "social": false,
     "taeglich": true,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "48ece3b75d75",
@@ -5592,6 +6098,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "e412236f689e",
@@ -5614,6 +6122,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "8f7b1a3e8927",
@@ -5636,6 +6146,8 @@
     "frage": false,
     "social": false,
     "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
     "werbung": false
    },
    "id": "87218cea8c64",
@@ -5658,6 +6170,8 @@
     "frage": false,
     "social": false,
     "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
     "werbung": true
    },
    "id": "c5360d98a7c5",
@@ -5680,6 +6194,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "82b2563f6b67",
@@ -5702,6 +6218,8 @@
     "frage": false,
     "social": true,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": true
    },
    "id": "26b78cdf385a",
@@ -5724,6 +6242,8 @@
     "frage": true,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "6cec2d510215",
@@ -5746,6 +6266,8 @@
     "frage": false,
     "social": false,
     "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
     "werbung": false
    },
    "id": "b6224d4384c8",
