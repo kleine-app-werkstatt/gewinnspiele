@@ -1,11 +1,11 @@
 {
- "stand": "2026-12-12T19:18+01:00",
+ "stand": "2026-12-12T23:32+01:00",
  "quellen": {
   "https://www.sparwelt.de/gewinnspiele": 30,
   "https://www.mystipendium.de/geld/kostenlose-gewinnspiele": 318,
   "https://www.mystipendium.de/geld/adventskalender-gewinnspiele": 111,
   "https://www.mystipendium.de/geld/gewinnspiele-heute": 15,
-  "https://www.mystipendium.de/geld/reise-gewinnen": 157
+  "https://www.mystipendium.de/geld/reise-gewinnen": 159
  },
  "anzahl": 334,
  "gewinnspiele": [
@@ -634,30 +634,6 @@
    "neu_seit": "2026-12-10"
   },
   {
-   "titel": "*NEU* 30 Jahre AIDA – 30 Türchen mit AIDA Reisegutscheinen im Gesamtwert von 37.000 €",
-   "gewinn": "1x AIDA Gutschein im Wert von 3.000 € (Zusatzverlosung unter allen, die bei allen 30 Türchen mitmachen); 34x AIDA Gutschein im Wert von je 1.000 €",
-   "wert": 37000.0,
-   "ende": "2026-12-30",
-   "link": "https://www.aida.de/adventskalender.40427.html",
-   "quelle": "myStipendium",
-   "anbieter": "",
-   "teilnahme": "Öffne die Türchen im AIDA Online-Adventskalender und nimm an den täglichen Verlosungen teil. Wer bei allen 30 Türchen mitmacht, hat zusätzlich die Chance auf den 3.000 € Gutschein.",
-   "flags": {
-    "newsletter": false,
-    "registrierung": false,
-    "app": false,
-    "kauf": false,
-    "frage": false,
-    "social": false,
-    "taeglich": true,
-    "umfrage": false,
-    "kalender": true,
-    "werbung": false
-   },
-   "id": "caf8cb0cf465",
-   "neu_seit": "2026-12-11"
-  },
-  {
    "titel": "FOCUS online Adventskalender: 10.000 € Cash gewinnen",
    "gewinn": "Hauptgewinn: 10.000 € Cash von der Deutschen Fernsehlotterie; Reisen: Thailand-Urlaub für zwei mit Emirates Holidays, A-ROSA, nicko cruises; Technik und Haushalt: Segway, ECOVACS, Nintendo, Jacob Jensen, Russell Hobbs, TITAN, Teufel und vieles mehr",
    "wert": 33000.0,
@@ -922,14 +898,14 @@
    "neu_seit": "2026-12-10"
   },
   {
-   "titel": "*NEU* 32 Türchen voller Weihnachtsfreude: Gewinne Städtetrips, Skiurlaub in Kärnten, iPhones, PlayStation 5, Thermomix und über 750 weitere Sachpreise",
+   "titel": "*NEU* Gewinne Städtetrips, Skiurlaub in Kärnten, iPhones, PlayStation 5, Thermomix und über 750 weitere Sachpreise",
    "gewinn": "3x Städtetrip-Wochenende für 2 Personen in Wien; 1x Städtetrip-Wochenende für 2 Personen nach Amsterdam; 1x Reise nach Kärnten: 7 Nächte Skiurlaub für 2 Personen; 2x Apple iPhone Duo; 5x Apple iPhone 18 Pro; 3x Apple iPhone 15 128 GB; 6x Apple iPad Air 11; 1x SONY PlayStation 5 inkl. 2 DualSense Con",
-   "wert": 26541.0,
+   "wert": 27000.0,
    "ende": "2026-12-24",
    "link": "https://www.netto-online.de/ueber-netto/adventskalender-2026.chtm",
    "quelle": "myStipendium",
-   "anbieter": "",
-   "teilnahme": "Öffne täglich das Türchen des Netto APPventskalenders in der Netto plus App und sichere Dir Deine Gewinnchance (ab 18 Jahren, Wohnsitz in Deutschland).",
+   "anbieter": "Netto APPventskalender 2026 - Gewinnspiel",
+   "teilnahme": "Öffne täglich das Türchen des Netto APPventskalenders in der Netto plus App und sichere Dir Deine Gewinnchance.",
    "flags": {
     "newsletter": false,
     "registrierung": false,
@@ -946,14 +922,14 @@
    "neu_seit": "2026-12-11"
   },
   {
-   "titel": "*NEU* Täglich 1.000 € für Ihre Weihnachtseinkäufe bei EDEKA NORDWEST",
-   "gewinn": "24x EDEKA NORDWEST Einkaufsgutschein im Wert von 1.000 € (täglich vom 1. bis 24.12.); 1x Gutschein im Wert von 1.000 € (Extra-Verlosung unter allen Sprachnachrichten über die App ARD Sounds)",
+   "titel": "*NEU* Gewinne täglich 1.000 € für Deine Weihnachtseinkäufe bei Edeka Nordwest",
+   "gewinn": "24x Edeka Nordwest Einkaufsgutschein im Wert von 1.000 € (täglich vom 1. bis 24.12.); 1x Gutschein im Wert von 1.000 € (Extra-Verlosung unter allen Sprachnachrichten über die App ARD Sounds)",
    "wert": 25000.0,
    "ende": "2026-12-24",
    "link": "https://www1.wdr.de/radio/wdr4/aktionen/weihnachtsbonus/wdr-vier-weihnachtsbonus-100.html",
    "quelle": "myStipendium",
-   "anbieter": "",
-   "teilnahme": "Fülle das Anmeldeformular aus und melde dich am Telefon mit \"Guten Morgen WDR 4\", wenn WDR 4 morgens zwischen 6 und 11 Uhr anruft. Für die Extra-Chance schickst du eine Sprachnachricht an WDR 4 über die App ARD Sounds.",
+   "anbieter": "WDR 4 Weihnachtsbonus 2026 - Gewinnspiel",
+   "teilnahme": "Fülle das Anmeldeformular aus und melde Dich am Telefon mit \"Guten Morgen WDR 4\", wenn WDR 4 morgens zwischen 6 und 11 Uhr anruft. Für die Extra-Chance schickst Du eine Sprachnachricht an WDR 4 über die App ARD Sounds.",
    "flags": {
     "newsletter": false,
     "registrierung": false,
@@ -1400,6 +1376,30 @@
    },
    "id": "3b065c5adeee",
    "neu_seit": "2026-12-10"
+  },
+  {
+   "titel": "*NEU* Gewinne eine AIDA-Kreuzfahrt u.v.m. im Haribo Adventskalender",
+   "gewinn": "1x AIDA-Reisegutschein im Wert von 5.000 € (Hauptgewinn); 24x Tagesgewinn von Haribo und Aida (Produktpakete und Sachpreise)",
+   "wert": 15200.0,
+   "ende": "2026-12-24",
+   "link": "https://www.haribo.com/de-de/gewinnen/adventskalender",
+   "quelle": "myStipendium",
+   "anbieter": "Haribo Adventskalender AIDA-Reise 2026 - Gewinnspiel",
+   "teilnahme": "Öffne täglich ein Türchen des Adventskalenders und nimm über das Teilnahmeformular an der jeweiligen Tagesverlosung teil.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": false,
+    "social": false,
+    "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
+    "werbung": false
+   },
+   "id": "3600b1377aa8",
+   "neu_seit": "2026-12-11"
   },
   {
    "titel": "Gewinne exklusive Mittelmeer-Kreuzfahrt für zwei Personen",
@@ -2026,13 +2026,13 @@
    "neu_seit": "2026-12-10"
   },
   {
-   "titel": "*NEU* Täglich neue Smart-Home-Technikpreise im Adventskalender von COMPUTER BILD und tink",
+   "titel": "*NEU* Täglich neue Smart-Home-Technikpreise im Adventskalender von Computer Bild",
    "gewinn": "1x Philips Hue Festavia Lichterkette; 1x Paar Abus Eyseo 360° Innenkameras; 1x 6er-Set tink Basics Heizkörperthermostate; 1x 2er-Set eufy SoloCam S340 + HomeBase 3; 1x tado° X Starter Kit; 1x Aura Frames Aspen; 1x TP-Link Kasa KE100 Kit; 1x Bosch Smart Home Starter-Set Heizung II; 1x Abus Smartvest ",
    "wert": 10000.0,
    "ende": "2027-01-01",
    "link": "https://www.computerbild.de/adventskalender/",
    "quelle": "myStipendium",
-   "anbieter": "",
+   "anbieter": "Computer Bild Adventskalender Smart Home 2026 - Gewinnspiel",
    "teilnahme": "Öffne täglich das Türchen im Adventskalender, beantworte die Tagesfrage richtig und gib eine gültige E-Mail-Adresse im Gewinnspielformular an. Verpasste Türchen können bis einschließlich 01.01.2027 nachgeholt werden.",
    "flags": {
     "newsletter": false,
@@ -2288,6 +2288,30 @@
    },
    "id": "33ad7be3220c",
    "neu_seit": "2026-12-10"
+  },
+  {
+   "titel": "*NEU* Gewinne Kaffeemaschinen und Kaffeezubehör im crema Adventskalender",
+   "gewinn": "24x Kaffeemaschinen und Kaffeezubehör",
+   "wert": 7500.0,
+   "ende": "2026-12-31",
+   "link": "https://www.cremagazin.de/hohoho/",
+   "quelle": "myStipendium",
+   "anbieter": "crema Magazin Adventskalender 2026 - Gewinnspiel",
+   "teilnahme": "Fülle das Teilnahmeformular mit Name, Adresse und E-Mail aus. Du kannst an jeder Tagesverlosung einmal teilnehmen.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": false,
+    "social": false,
+    "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
+    "werbung": false
+   },
+   "id": "bc7153d2d5b7",
+   "neu_seit": "2026-12-11"
   },
   {
    "titel": "Gewinne eines von drei unvergesslichen Abenteuern in Disneyland Paris für 4 Personen",
@@ -3010,6 +3034,30 @@
    "neu_seit": "2026-12-10"
   },
   {
+   "titel": "*NEU* Gewinne ein iPhone 18 und weitere Preise im tesa Adventskalender",
+   "gewinn": "1x Hauptgewinn: iPhone 18; 24x weitere Preise",
+   "wert": 5000.0,
+   "ende": "2026-12-31",
+   "link": "https://www.tesa.com/de-de/buero-und-zuhause/lp/weihnachten/advent-calendar",
+   "quelle": "myStipendium",
+   "anbieter": "tesa Adventskalender 2026 - Gewinnspiel",
+   "teilnahme": "Öffne ab 8 Uhr morgens jeden Tag ein Türchen und löse die jeweilige Frage. Notiere Dir deine Antworten gut, denn der Anfangsbuchstabe jeder Antwort ergibt in der richtigen Reihenfolge am Ende den 24-stelligen Lösungssatz. Ab dem 24.12. kannst Du diesen über das Teilnahmeformular einreichen.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": true,
+    "social": true,
+    "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
+    "werbung": false
+   },
+   "id": "7bbd29f3a149",
+   "neu_seit": "2026-12-12"
+  },
+  {
    "titel": "Gewinne einen Reisegutschein im Wert von 5.000 €",
    "gewinn": "1x Reisegutschein im Wert von 5.000 €",
    "wert": 5000.0,
@@ -3104,30 +3152,6 @@
    },
    "id": "c198859ae806",
    "neu_seit": "2026-12-10"
-  },
-  {
-   "titel": "*NEU* Türchen für Türchen zur traumhaften AIDA-Kreuzfahrt – dazu täglich Gewinne von HARIBO und AIDA",
-   "gewinn": "1x Traumreise mit AIDA (Hauptgewinn); 24x Tagesgewinn von HARIBO und AIDA (Produktpakete und Sachpreise)",
-   "wert": 4720.0,
-   "ende": "2026-12-24",
-   "link": "https://www.haribo.com/de-de/gewinnen/adventskalender",
-   "quelle": "myStipendium",
-   "anbieter": "",
-   "teilnahme": "Öffne täglich ein Türchen des Adventskalenders und nimm über das Teilnahmeformular an der jeweiligen Tagesverlosung teil.",
-   "flags": {
-    "newsletter": false,
-    "registrierung": false,
-    "app": false,
-    "kauf": false,
-    "frage": false,
-    "social": false,
-    "taeglich": true,
-    "umfrage": false,
-    "kalender": true,
-    "werbung": false
-   },
-   "id": "3600b1377aa8",
-   "neu_seit": "2026-12-11"
   },
   {
    "titel": "24 Adventsgewinne, unter anderem DFB-Pokal- und Fortuna-Düsseldorf-Preise",
@@ -4426,14 +4450,14 @@
    "neu_seit": "2026-12-10"
   },
   {
-   "titel": "*NEU* 31 Türchen mit über 120 Preisen: Heimkino-Technik von Teufel, Filme, Serien und Fanpakete",
-   "gewinn": "1x Heimkino-Technik von Teufel (Hauptpreis hinter dem Nikolaustürchen am 6. Dezember); 1x Heimkino-Technik; 1x Filme und TV-Serien auf Blu-ray, 4K Ultra HD Blu-ray und DVD; 1x Fanpaket mit Merchandise",
+   "titel": "*NEU* Gewinne Heimkino-Technik von Teufel, Filme, Serien und Fanpakete",
+   "gewinn": "1x Heimkino-Technik von Teufel (Hauptpreis hinter dem Nikolaustürchen am 6. Dezember); 1x Heimkino-Technik; 1x Filme und TV-Serien auf Blu-ray, 4K Ultra HD Blu-ray und DVD; 1x Fanpaket mit Merchandise; weitere Preise",
    "wert": 1920.0,
    "ende": "2026-12-31",
    "link": "https://bluray-disc.de/weihnachtskalender-2026",
    "quelle": "myStipendium",
-   "anbieter": "",
-   "teilnahme": "Registriere dich auf bluray-disc.de, logge dich in dein Blulife-Konto ein und öffne täglich das Türchen, um an der Verlosung teilzunehmen. Teilnahme nur mit Wohnsitz bzw. Lieferanschrift in Deutschland.",
+   "anbieter": "bluray-disc.de Weihnachtskalender 2026 - Gewinnspiel",
+   "teilnahme": "Registriere dich auf bluray-disc.de, logge Dich in Dein Blulife-Konto ein und öffne täglich das Türchen, um an der Verlosung teilzunehmen.",
    "flags": {
     "newsletter": false,
     "registrierung": true,
@@ -5194,30 +5218,6 @@
    "neu_seit": "2026-12-10"
   },
   {
-   "titel": "*NEU* Tag 11 im crema Adventskalender: Die stromfreie Handhebel-Espressomaschine „Mina“ von Olympia Express, Swiss made",
-   "gewinn": "1x Olympia Express „Mina“ Handhebel-Espressomaschine",
-   "wert": 1150.0,
-   "ende": "2026-12-31",
-   "link": "https://www.cremagazin.de/hohoho/",
-   "quelle": "myStipendium",
-   "anbieter": "",
-   "teilnahme": "Fülle das Teilnahmeformular mit Name, Adresse und E-Mail aus. Du kannst an jeder Tagesverlosung einmal teilnehmen.",
-   "flags": {
-    "newsletter": false,
-    "registrierung": false,
-    "app": false,
-    "kauf": false,
-    "frage": false,
-    "social": false,
-    "taeglich": true,
-    "umfrage": false,
-    "kalender": true,
-    "werbung": false
-   },
-   "id": "bc7153d2d5b7",
-   "neu_seit": "2026-12-11"
-  },
-  {
    "titel": "Gewinne eine Wanderreise in die Sächsische Schweiz",
    "gewinn": "1x eine 5-tägige Wanderreise „Highlight-Tour Malerweg Sächsische Schweiz“ für 2 Personen im Doppelzimmer, bereitgestellt durch AugustusTours; Sachpreise rund ums Wandern und Draußensein (z. B. Tassen, Zubehör)",
    "wert": 1130.0,
@@ -5312,6 +5312,54 @@
    },
    "id": "9de3c7889a59",
    "neu_seit": "2026-12-10"
+  },
+  {
+   "titel": "*NEU* Gewinne Apple AirPods, Nintendo Switch und jede Woche ein neuer Gewinn im Alcar Adventkalender",
+   "gewinn": "1x Apple AirPods; 1x Nintendo Switch; 1x DJI Osmo Action 6",
+   "wert": 1000.0,
+   "ende": "2026-12-24",
+   "link": "http://www.alcar-adventcalendar.com",
+   "quelle": "myStipendium",
+   "anbieter": "ALCAR Adventkalender 2026 - Gewinnspiel",
+   "teilnahme": "Fülle das Teilnahmeformular mit deinen persönlichen Daten aus. Pro Woche wird ein neuer Preis verlost.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": false,
+    "social": false,
+    "taeglich": false,
+    "umfrage": false,
+    "kalender": true,
+    "werbung": false
+   },
+   "id": "0779b0e9a308",
+   "neu_seit": "2026-12-11"
+  },
+  {
+   "titel": "*NEU* 24 Türchen voller Naturprodukte im Aromapflege Adventskalender",
+   "gewinn": "1x Hauptgewinn hinter Tür Nr. 24 (Verlosung an Weihnachten); 23x Aromapflege-Naturprodukt (je ein Gewinn pro Türchen)",
+   "wert": 1000.0,
+   "ende": "2026-12-24",
+   "link": "https://www.aromapflege.com/Adventskalender",
+   "quelle": "myStipendium",
+   "anbieter": "Aromapflege Evelyn Deutsch Adventskalender 2026 - Gewinnspiel",
+   "teilnahme": "Öffne täglich das Türchen im Adventskalender und mache beim Tagesgewinnspiel mit.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": false,
+    "social": false,
+    "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
+    "werbung": false
+   },
+   "id": "f48236f3441c",
+   "neu_seit": "2026-12-11"
   },
   {
    "titel": "Gewinne einen 1.000 € Technik-Gutschein",
@@ -6152,30 +6200,6 @@
    },
    "id": "7d7c3460985a",
    "neu_seit": "2026-12-10"
-  },
-  {
-   "titel": "*NEU* Vier Wochen, vier Preise: Apple AirPods, Nintendo Switch und jede Woche ein neuer Gewinn im ALCAR Adventkalender",
-   "gewinn": "1x Apple AirPods; 1x Nintendo Switch",
-   "wert": 648.0,
-   "ende": null,
-   "link": "http://www.alcar-adventcalendar.com",
-   "quelle": "myStipendium",
-   "anbieter": "",
-   "teilnahme": "Fülle das Teilnahmeformular mit deinen persönlichen Daten aus. Pro Woche wird ein neuer Preis verlost. Teilnahmeschluss ist jeweils sonntags um 23:59 Uhr.",
-   "flags": {
-    "newsletter": false,
-    "registrierung": false,
-    "app": false,
-    "kauf": false,
-    "frage": false,
-    "social": false,
-    "taeglich": false,
-    "umfrage": false,
-    "kalender": true,
-    "werbung": false
-   },
-   "id": "0779b0e9a308",
-   "neu_seit": "2026-12-11"
   },
   {
    "titel": "*NEU* 24 Walliser Überraschungen: Raclette, Wein, Wellness und Erlebnisse aus dem Wallis",
@@ -7784,30 +7808,6 @@
    },
    "id": "c5360d98a7c5",
    "neu_seit": "2026-12-10"
-  },
-  {
-   "titel": "*NEU* 24 Türchen voller Naturprodukte von Aromapflege Evelyn Deutsch",
-   "gewinn": "1x Hauptgewinn hinter Tür Nr. 24 (Verlosung an Weihnachten); 23x Aromapflege-Naturprodukt (je ein Gewinn pro Türchen)",
-   "wert": null,
-   "ende": "2026-12-24",
-   "link": "https://www.aromapflege.com/Adventskalender",
-   "quelle": "myStipendium",
-   "anbieter": "",
-   "teilnahme": "Öffne täglich das Türchen im Adventskalender und mache beim Tagesgewinnspiel mit.",
-   "flags": {
-    "newsletter": false,
-    "registrierung": false,
-    "app": false,
-    "kauf": false,
-    "frage": false,
-    "social": false,
-    "taeglich": true,
-    "umfrage": false,
-    "kalender": true,
-    "werbung": false
-   },
-   "id": "f48236f3441c",
-   "neu_seit": "2026-12-11"
   },
   {
    "titel": "*NEU* 24 fantastische Preise im Tessin und ein Special Prize im Adventskalender von Ascona-Locarno",
