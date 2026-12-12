@@ -1,16 +1,16 @@
 {
- "stand": "2026-12-11T23:29+01:00",
+ "stand": "2026-12-12T07:46+01:00",
  "quellen": {
   "https://www.sparwelt.de/gewinnspiele": 30,
   "https://www.mystipendium.de/geld/kostenlose-gewinnspiele": 318,
   "https://www.mystipendium.de/geld/adventskalender-gewinnspiele": 111,
   "https://www.mystipendium.de/geld/gewinnspiele-heute": 1,
-  "https://www.mystipendium.de/geld/reise-gewinnen": 156
+  "https://www.mystipendium.de/geld/reise-gewinnen": 157
  },
  "anzahl": 333,
  "gewinnspiele": [
   {
-   "titel": "*NEU* 10.000x 50 € REWE Bonus-Guthaben im Adventskalender der REWE App",
+   "titel": "10.000x 50 € REWE Bonus-Guthaben im Adventskalender der REWE App",
    "gewinn": "10.000x 50 € REWE Bonus-Guthaben",
    "wert": 500000.0,
    "ende": "2026-12-24",
@@ -754,7 +754,7 @@
    "neu_seit": "2026-12-10"
   },
   {
-   "titel": "*NEU* Gewinne VW T-Roc",
+   "titel": "Gewinne VW T-Roc",
    "gewinn": "1x VW T-Roc (Neuwagen)",
    "wert": 30995.0,
    "ende": "2026-12-14",
@@ -848,6 +848,30 @@
    },
    "id": "dada8f2eb9c9",
    "neu_seit": "2026-12-10"
+  },
+  {
+   "titel": "*NEU* Gewinne eine Reise nach New York, Reise nach Japan, Skiabenteuer u.v.m.",
+   "gewinn": "1x Japan Reise; 1x New York Reise; 1x Skiabenteuer in den Alpen; 21x weitere Tagespreise hinter den Adventskalender-Türchen",
+   "wert": 28000.0,
+   "ende": "2026-12-27",
+   "link": "https://highlights.urlaubspiraten.de/adventskalender-2026",
+   "quelle": "myStipendium",
+   "anbieter": "Urlaubspiraten Adventskalender Reisen 2026 - Gewinnspiel",
+   "teilnahme": "Öffne das heutige Türchen, trage deine E-Mail-Adresse ein und bestätige deine Teilnahme über die E-Mail, die dir zugeschickt wird.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": false,
+    "social": false,
+    "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
+    "werbung": false
+   },
+   "id": "a68a276ad798",
+   "neu_seit": "2026-12-11"
   },
   {
    "titel": "connect Adventskalender: Kreuzfahrt mit TUI Cruises gewinnen",
@@ -1354,7 +1378,7 @@
    "neu_seit": "2026-12-10"
   },
   {
-   "titel": "*NEU* Gewinne exklusive Mittelmeer-Kreuzfahrt für zwei Personen",
+   "titel": "Gewinne exklusive Mittelmeer-Kreuzfahrt für zwei Personen",
    "gewinn": "1x Mittelmeer-Kreuzfahrt mit Silversea für zwei Personen inkl. luxuriöser Suite",
    "wert": 15000.0,
    "ende": "2026-12-13",
@@ -1402,7 +1426,7 @@
    "neu_seit": "2026-12-10"
   },
   {
-   "titel": "*NEU* Gewinne ein Gravel Bike und tägliche Preise im Delius-Klasing-Adventskalender",
+   "titel": "Gewinne ein Gravel Bike und tägliche Preise im Delius-Klasing-Adventskalender",
    "gewinn": "1x Myvelo Gavia Gravel Bike im Wert von 1.699 €; 1x Tagespreis hinter jedem Adventskalendertürchen; 1x Dankeschön von Jacques’ Wein-Depot für Teilnehmer ohne Hauptpreis",
    "wert": 15000.0,
    "ende": "2026-12-24",
@@ -1474,7 +1498,7 @@
    "neu_seit": "2026-12-11"
   },
   {
-   "titel": "*NEU* Gewinne ein Scott Sweep E-Bike und täglich hochwertige Preise im GALA-Adventskalender",
+   "titel": "Gewinne ein Scott Sweep E-Bike und täglich hochwertige Preise im GALA-Adventskalender",
    "gewinn": "1x Scott Sweep E-Bike im Wert von 2.599 €; Tagespreise hinter 24 Türchen, u. a. Hotelgutscheine, Genuss- und Fashionprodukte, Technik, Konzertkarten und Gutscheine",
    "wert": 15000.0,
    "ende": "2026-12-31",
@@ -1498,7 +1522,7 @@
    "neu_seit": "2026-12-10"
   },
   {
-   "titel": "*NEU* Gewinne ein Scott Sweep E-Bike und täglich wechselnde Preise im Brigitte Adventskalender",
+   "titel": "Gewinne ein Scott Sweep E-Bike und täglich wechselnde Preise im Brigitte Adventskalender",
    "gewinn": "1x Scott Sweep E-Bike im Wert von 2.599 €; 24x wechselnder Tagespreis hinter den Türchen (z.B. Kurzaufenthalte, Konzertkarten, Gutscheine)",
    "wert": 15000.0,
    "ende": "2026-12-31",
@@ -2218,31 +2242,7 @@
    "neu_seit": "2026-12-10"
   },
   {
-   "titel": "*NEU* Traumreisen hinter den Türchen des Urlaubspiraten Adventskalenders",
-   "gewinn": "1x Japan Reise; 1x New York Reise; 22x weitere Tagespreise hinter den Adventskalender-Türchen",
-   "wert": 8300.0,
-   "ende": "2026-12-27",
-   "link": "https://highlights.urlaubspiraten.de/adventskalender-2026",
-   "quelle": "myStipendium",
-   "anbieter": "",
-   "teilnahme": "Öffne das heutige Türchen, trage deine E-Mail-Adresse ein und bestätige deine Teilnahme über die E-Mail, die dir zugeschickt wird.",
-   "flags": {
-    "newsletter": false,
-    "registrierung": false,
-    "app": false,
-    "kauf": false,
-    "frage": false,
-    "social": false,
-    "taeglich": true,
-    "umfrage": false,
-    "kalender": true,
-    "werbung": false
-   },
-   "id": "a68a276ad798",
-   "neu_seit": "2026-12-11"
-  },
-  {
-   "titel": "*NEU* Täglich neue Preise rund um Gaming, Hardware und Software im mindfactory Adventskalender",
+   "titel": "Täglich neue Preise rund um Gaming, Hardware und Software im mindfactory Adventskalender",
    "gewinn": "1x Tagespreis rund um Gaming, Hardware und Software",
    "wert": 8000.0,
    "ende": "2026-12-24",
@@ -2290,7 +2290,7 @@
    "neu_seit": "2026-12-10"
   },
   {
-   "titel": "*NEU* Scott Sweep E-Bike im Wert von ca. 2.600 € und 24 Tagespreise im Adventskalender",
+   "titel": "Scott Sweep E-Bike im Wert von ca. 2.600 € und 24 Tagespreise im Adventskalender",
    "gewinn": "1x Scott Sweep E-Bike (ca. 2.600 €); 24x Tagesgewinn hinter den Adventskalender-Türchen (Technik, Möbel, Wohlfühl-Pakete, Reisen, Gutscheine)",
    "wert": 7299.0,
    "ende": "2026-12-31",
@@ -2314,7 +2314,7 @@
    "neu_seit": "2026-12-10"
   },
   {
-   "titel": "*NEU* 24 Türchen voller Vorwerk-Gewinne von Kobold und Thermomix",
+   "titel": "24 Türchen voller Vorwerk-Gewinne von Kobold und Thermomix",
    "gewinn": "24x Tagespreis aus der Vorwerk-Produktpalette (Kobold und Thermomix)",
    "wert": 7200.0,
    "ende": "2026-12-24",
@@ -2338,7 +2338,7 @@
    "neu_seit": "2026-12-10"
   },
   {
-   "titel": "*NEU* Tägliche Adventsverlosung der Stiftung Warentest",
+   "titel": "Tägliche Adventsverlosung der Stiftung Warentest",
    "gewinn": "Täglich wechselnde Preise, z. B. ein Philips Steam Airfryer XXL mit Ratgeber-Buch; Täglich weitere Bücher der Stiftung Warentest",
    "wert": 7200.0,
    "ende": "2026-12-24",
@@ -2650,7 +2650,7 @@
    "neu_seit": "2026-12-10"
   },
   {
-   "titel": "*NEU* Gewinne 8-tägige Flussreise für zwei Personen mit Thurgau Travel an Bord der Douro Spirit",
+   "titel": "Gewinne 8-tägige Flussreise für zwei Personen mit Thurgau Travel an Bord der Douro Spirit",
    "gewinn": "1x 8-tägige Douro-Flussreise für zwei Personen mit Thurgau Travel an Bord der Douro Spirit inkl. Hin- und Rückflug ab Deutschland oder Österreich, Vollpension, ausgewählten Getränken und Ausflugspaket (Reisezeitraum April bis November 2027)",
    "wert": 6000.0,
    "ende": "2026-12-31",
@@ -2722,7 +2722,7 @@
    "neu_seit": "2026-12-10"
   },
   {
-   "titel": "*NEU* Gewinne eine exklusive AREA M Experience Snow Plus sowie LEGO Speed Champions Sets",
+   "titel": "Gewinne eine exklusive AREA M Experience Snow Plus sowie LEGO Speed Champions Sets",
    "gewinn": "2x AREA M Experience Snow Plus (2 Tage & 2 Übernachtungen im 5-Sterne-Hotel \"Das Central Alpine. Luxury. Life.\", Fahraktive Winter-Basics, Drift-Basics, Drift-Gymkhana, Offroad-Parcours, Agentenwende, inkl. Versicherung & Verpflegung); 7x LEGO Speed Champions M3 (E30)",
    "wert": 5376.0,
    "ende": "2027-01-10",
@@ -2770,7 +2770,7 @@
    "neu_seit": "2026-12-10"
   },
   {
-   "titel": "*NEU* Große Krombacher Geschenkejagd im Advent – 500 Gewinne, darunter Schlitten mit Krombacher Branding",
+   "titel": "Große Krombacher Geschenkejagd im Advent – 500 Gewinne, darunter Schlitten mit Krombacher Branding",
    "gewinn": "5x Schlitten mit Krombacher Branding; 40x Weihnachtsgläser im 6er Pack; 155x Socken im Weihnachtsdesign; 100x Krombacher Frische-Fässchen im Doppelpack; 200x Beanie mit Ex-Pokal Logo",
    "wert": 5334.0,
    "ende": "2026-12-23",
@@ -2842,7 +2842,7 @@
    "neu_seit": "2026-12-10"
   },
   {
-   "titel": "*NEU* Täglich Sachpreise, Produktpakete, Gutscheine und exklusive Sets im dm Online-Adventskalender",
+   "titel": "Täglich Sachpreise, Produktpakete, Gutscheine und exklusive Sets im dm Online-Adventskalender",
    "gewinn": "24x Tagespreis (hochwertige Sachpreise, Produktpakete aus dem dm-Sortiment, Gutscheine oder exklusive Sets)",
    "wert": 5000.0,
    "ende": "2026-12-24",
@@ -2866,7 +2866,7 @@
    "neu_seit": "2026-12-10"
   },
   {
-   "titel": "*NEU* Gewinne ein Cube Gravelbike u.v.m. im Leonardo Adventskalender",
+   "titel": "Gewinne ein Cube Gravelbike u.v.m. im Leonardo Adventskalender",
    "gewinn": "1x Cube Gravelbike (von Partner Liquid-Life); 1x Leonardo Home & Living Set (To Go Becher Sano, Trinkgläser Sano, Vase Hazel); weitere Preise (u.a. Produkte aus unserem Sortiment Jewels und Deko, Produkte von Kooperationspartnern)",
    "wert": 5000.0,
    "ende": "2026-12-24",
@@ -3202,7 +3202,7 @@
    "neu_seit": "2026-12-10"
   },
   {
-   "titel": "*NEU* 24 Preise für Pferd und Reiter im Cavallo Adventskalender",
+   "titel": "24 Preise für Pferd und Reiter im Cavallo Adventskalender",
    "gewinn": "24x Preise für Pferd und Reiter (u.a. Heubedampfer, Winterstiefel, Pferdefutter, Pflegepakete)",
    "wert": 4000.0,
    "ende": "2026-12-31",
@@ -3226,7 +3226,7 @@
    "neu_seit": "2026-12-10"
   },
   {
-   "titel": "*NEU* Adventskalender mit täglichen Preisen und einem Scott Sweep E-Bike als Hauptgewinn",
+   "titel": "Adventskalender mit täglichen Preisen und einem Scott Sweep E-Bike als Hauptgewinn",
    "gewinn": "1x Scott Sweep E-Bike (ca. 2.600 €); Tagespreise hinter jedem Türchen, z. B. Kaffeevollautomaten, Wassersprudler, E-Reader, Schuhe, Hotelaufenthalte und Event-Tickets",
    "wert": 3950.0,
    "ende": "2026-12-31",
@@ -3274,7 +3274,7 @@
    "neu_seit": "2026-12-11"
   },
   {
-   "titel": "*NEU* Gewinne Sachpreise von Top-Marken wie Thule, Salomon, LifeStraw und Aclima im Gesamtwert von über 3.800 €",
+   "titel": "Gewinne Sachpreise von Top-Marken wie Thule, Salomon, LifeStraw und Aclima im Gesamtwert von über 3.800 €",
    "gewinn": "1x Aclima WarmWool Hoodsweater w/zip; 1x Paar Salomon Aero Blaze 4 (Frauen); 1x Paar Salomon Aero Blaze 4 (Männer); 1x LifeStraw Peak-Serie zusammenklappbare Quetschflasche; 1x Thule EnRoute Rucksack (44L); 19x weitere Preise",
    "wert": 3800.0,
    "ende": "2026-12-24",
@@ -3826,7 +3826,7 @@
    "neu_seit": "2026-12-11"
   },
   {
-   "titel": "*NEU* Gewinne ein Carver Cityzen E.600 im Wert von 2.799,99 €",
+   "titel": "Gewinne ein Carver Cityzen E.600 im Wert von 2.799,99 €",
    "gewinn": "1x Carver Cityzen E.600 FL E-Bike (Rahmengröße nach Verfügbarkeit wählbar)",
    "wert": 2799.99,
    "ende": "2027-01-10",
@@ -3952,7 +3952,7 @@
    "ende": "2026-12-16",
    "link": "https://www.mystipendium.de/goto/gewinnarena.de/1-quiz-folge-5-alltours-reisegutschein-09-26?sub1=kostenlose-gewinnspiele",
    "quelle": "myStipendium",
-   "anbieter": "",
+   "anbieter": "Gewinnarena Das 1% Quiz alltours Reisegutschein 2026 - Gewinnspiel",
    "teilnahme": "Registriere Dich kostenlos online mit wenigen Klicks.",
    "flags": {
     "newsletter": false,
@@ -4282,7 +4282,7 @@
    "neu_seit": "2026-12-10"
   },
   {
-   "titel": "*NEU* Gewinne einen Bio-Urlaub in Tirol",
+   "titel": "Gewinne einen Bio-Urlaub in Tirol",
    "gewinn": "1x Urlaubsgutschein für einen Aufenthalt am Pension-Biobauernhof Hagenhof in Scheffau am Wilden Kaiser (Tirol) im Wert von 1.500 €; 3x Tirol-Wanderrucksack, gefüllt mit ausgewählten regionalen Tiroler Spezialitäten; 5x Kochbuch von „Qualität Tirol“",
    "wert": 2022.0,
    "ende": "2027-01-15",
@@ -5146,7 +5146,7 @@
    "neu_seit": "2026-12-11"
   },
   {
-   "titel": "*NEU* Gewinne einen Wellnessurlaub für 2 Personen im Luxus-Chalet „Silbernest“ des Wellnesshotels Riedlberg im Bayerischen Wald",
+   "titel": "Gewinne einen Wellnessurlaub für 2 Personen im Luxus-Chalet „Silbernest“ des Wellnesshotels Riedlberg im Bayerischen Wald",
    "gewinn": "1x Gutschein für 2 Übernachtungen für 2 Personen im Luxus-Chalet „Silbernest“ des Wellnesshotels Riedlberg inkl. ¾-Verwöhnpension, Sekt, privater Sauna und Wellnessbereich im Wert von 1.200 €",
    "wert": 1200.0,
    "ende": "2027-04-01",
@@ -5554,7 +5554,7 @@
    "neu_seit": "2026-12-10"
   },
   {
-   "titel": "*NEU* Gewinne Traumnächte über den Dächern Berlins im neuen Estrel Tower inkl. Dinner im Sky Restaurant und Showabend",
+   "titel": "Gewinne Traumnächte über den Dächern Berlins im neuen Estrel Tower inkl. Dinner im Sky Restaurant und Showabend",
    "gewinn": "1x 2 Übernachtungen für zwei Personen im Estrel Tower Berlin; 1x exklusives Dinner für zwei Personen im Sky Restaurant (43. Etage); 1x 3-Gänge-Menü für zwei Personen im Restaurant „Portofino“; 1x 2 Tickets für „Stars in Concert“ oder eine aktuelle Tribute-Show im Estrel Showtheater",
    "wert": 970.0,
    "ende": "2027-02-12",
@@ -5746,7 +5746,7 @@
    "neu_seit": "2026-12-11"
   },
   {
-   "titel": "*NEU* Gewinnspiel 2 Übernachtungen im Buchnas Landhotel Saarschleife im Saarland",
+   "titel": "Gewinnspiel 2 Übernachtungen im Buchnas Landhotel Saarschleife im Saarland",
    "gewinn": "2x Übernachtungen für 2 Personen im Buchnas Landhotel Saarschleife; 2x reichhaltiges Land-Frühstücksbüfett mit regionalen Produkten; 2x Buchnas kulinarischer Tag (Kuchenangebot in der Dorfküche und Abend-Kulinarik); 1x Präsenttüte mit zwei regionalen Produkten; 1x Buchnas Inklusivleistungen",
    "wert": 851.0,
    "ende": "2027-02-28",
