@@ -1,13 +1,13 @@
 {
- "stand": "2026-12-12T07:46+01:00",
+ "stand": "2026-12-12T11:39+01:00",
  "quellen": {
   "https://www.sparwelt.de/gewinnspiele": 30,
   "https://www.mystipendium.de/geld/kostenlose-gewinnspiele": 318,
   "https://www.mystipendium.de/geld/adventskalender-gewinnspiele": 111,
-  "https://www.mystipendium.de/geld/gewinnspiele-heute": 1,
+  "https://www.mystipendium.de/geld/gewinnspiele-heute": 15,
   "https://www.mystipendium.de/geld/reise-gewinnen": 157
  },
- "anzahl": 333,
+ "anzahl": 334,
  "gewinnspiele": [
   {
    "titel": "10.000x 50 € REWE Bonus-Guthaben im Adventskalender der REWE App",
@@ -488,6 +488,30 @@
    },
    "id": "436da6688ac2",
    "neu_seit": "2026-12-10"
+  },
+  {
+   "titel": "*NEU* Gewinne einen BMW iX1 eDrive20",
+   "gewinn": "1x BMW iX1 eDrive20",
+   "wert": 49000.0,
+   "ende": "2026-12-13",
+   "link": "https://www.aktion-mensch.de/lotterie/dein-gewinn",
+   "quelle": "myStipendium",
+   "anbieter": "Aktion Mensch Weihnachtsziehung 2026 - Gewinnspiel",
+   "teilnahme": "Kaufe ein Glückslos, um an einem Gewinnspiel teilzunehmen.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": true,
+    "frage": false,
+    "social": false,
+    "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
+    "werbung": false
+   },
+   "id": "a7bc415a66ba",
+   "neu_seit": "2026-12-12"
   },
   {
    "titel": "Gewinne 45.000 € Staffelpreis bei \"The Taste 2026\"",
