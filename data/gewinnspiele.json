@@ -1,11 +1,11 @@
 {
- "stand": "2026-12-13T11:47+01:00",
+ "stand": "2026-12-13T15:39+01:00",
  "quellen": {
   "https://www.sparwelt.de/gewinnspiele": 29,
   "https://www.mystipendium.de/geld/kostenlose-gewinnspiele": 318,
   "https://www.mystipendium.de/geld/adventskalender-gewinnspiele": 111,
   "https://www.mystipendium.de/geld/gewinnspiele-heute": 20,
-  "https://www.mystipendium.de/geld/reise-gewinnen": 169
+  "https://www.mystipendium.de/geld/reise-gewinnen": 171
  },
  "anzahl": 333,
  "gewinnspiele": [
@@ -2362,14 +2362,14 @@
    "neu_seit": "2026-12-10"
   },
   {
-   "titel": "*NEU* 24 Tage Freiberger Adventskalender: täglich neue Fanartikel, Brauhausführungen, Bollerwagen und eine Schlittenfahrt für 10 Personen",
+   "titel": "*NEU* Gewinne täglich Fanartikel, Brauhausführungen, Bollerwagen und eine Schlittenfahrt im Freiberger Adventskalender",
    "gewinn": "1x Gutschein Fahrt mit Schlitten/Pferdefuhrwerk für 10 Personen; 3x Freiberger Bollerwagen; 3x Freiberger Bierkastengrill; 3x Freiberger Brauhausführung für 4 Personen; 3x Freiberger Schwibbogen; 3x Freiberger Fußmatte; 3x Freiberger Haamit-Kistl; 9x Freiberger Bockbierbrandkelch 0,35l; 9x Freiberge",
    "wert": 8729.0,
    "ende": "2026-12-24",
    "link": "https://www.freiberger-pils.de/gewinnspiel/adventskalender/",
    "quelle": "myStipendium",
-   "anbieter": "",
-   "teilnahme": "Öffne täglich das Türchen, beantworte die Gewinnspielfrage im Antwortfeld und fülle das Teilnahmeformular aus – bei richtiger Antwort landest du im Lostopf der jeweiligen Tagesverlosung.",
+   "anbieter": "Freiberger Pils Adventskalender 2026 - Gewinnspiel",
+   "teilnahme": "Öffne täglich das Türchen, beantworte die Gewinnspielfrage im Antwortfeld und fülle das Teilnahmeformular aus – bei richtiger Antwort landest Du im Lostopf der jeweiligen Tagesverlosung.",
    "flags": {
     "newsletter": false,
     "registrierung": false,
@@ -3130,6 +3130,30 @@
    "neu_seit": "2026-12-10"
   },
   {
+   "titel": "*NEU* Gewinne eine Kreuzfahrt für zwei, Brauereierlebnisse, Fußballtickets und mehr",
+   "gewinn": "1x Kreuzfahrt für zwei; 1x Bitburger-Jahresvorrat; 1x Brauereiführung / Brauereierlebnis; 1x Fußballtickets; 1x Bitburger-Bekleidung; 1x Bitburger-Produkte für die gemeinsame Runde",
+   "wert": 5000.0,
+   "ende": "2026-12-24",
+   "link": "https://www.bitburger.de/aktionen/adventskalender/",
+   "quelle": "myStipendium",
+   "anbieter": "Bitburger Adventskalender Kreuzfahrt 2026 - Gewinnspiel",
+   "teilnahme": "Öffne täglich das Türchen des Adventskalenders und fülle das Teilnahmeformular aus.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": false,
+    "social": false,
+    "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
+    "werbung": false
+   },
+   "id": "98f64d54af65",
+   "neu_seit": "2026-12-11"
+  },
+  {
    "titel": "*NEU* Gewinne Hotelaufenthalte bei Motel One oder The Cloud One",
    "gewinn": "12x Gutschein für je 2 Übernachtungen im Doppelzimmer inkl. Frühstück im Motel One oder The Cloud One Hotel deiner Wahl (Hauptgewinn, insgesamt 1x verlost); 1x Tagesgewinn von Partnern hinter jedem der 24 Türchen",
    "wert": 5000.0,
@@ -3778,6 +3802,30 @@
    "neu_seit": "2026-12-10"
   },
   {
+   "titel": "*NEU* Gewinne täglich neue Sachpreise und Gutscheine aus der Augsburger Innenstadt",
+   "gewinn": "24x Sachpreis oder Gutschein von Augsburger Geschäften und Unternehmen",
+   "wert": 3200.0,
+   "ende": "2026-12-24",
+   "link": "https://www.augsburg-city.de/adventskalender/",
+   "quelle": "myStipendium",
+   "anbieter": "Augsburg City-Adventskalender 2026 - Gewinnspiel",
+   "teilnahme": "Öffne das Türchen des aktuellen Tages im Adventskalender und trage dich in das Teilnahmeformular ein.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": false,
+    "social": false,
+    "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
+    "werbung": false
+   },
+   "id": "5296a727ae83",
+   "neu_seit": "2026-12-11"
+  },
+  {
    "titel": "Gewinne einen Urlaub an der Nordseeküste Dänemarks",
    "gewinn": "1x Esmark-Gutscheine im Wert von 700 €; 1x Esmark-Gutscheine im Wert von 300 €; 1x Esmark-Gutscheine im Wert von 100 €; 4x Esmark-Gutscheine im Wert von 500 € (Newsletteranmeldung erforderlich)",
    "wert": 3100.0,
@@ -3826,13 +3874,13 @@
    "neu_seit": "2026-12-10"
   },
   {
-   "titel": "*NEU* 24 Türchen mit über 50 veganen Preisen: Entsafter, Geschenkpakete, Naturkosmetik und mehr",
+   "titel": "*NEU* 24 Türchen mit über 50 veganen Preisen im Iss Happy Adventskalender",
    "gewinn": "1x Entsafter; 1x Geschenkpaket mit pflanzlichen Leckereien; 1x Nahrungsergänzung; 1x Naturkosmetik; 1x nachhaltige Mode; 1x Küchenhelfer",
    "wert": 3000.0,
    "ende": "2026-12-25",
    "link": "https://www.isshappy.de/veganer-adventskalender/",
    "quelle": "myStipendium",
-   "anbieter": "",
+   "anbieter": "IssHappy Veganer Adventskalender 2026 - Gewinnspiel",
    "teilnahme": "Öffne das jeweilige Kalendertürchen und hinterlasse innerhalb von 24 Stunden einen Kommentar unter dem Blogbeitrag. Gib dabei eine gültige E-Mail-Adresse an.",
    "flags": {
     "newsletter": false,
@@ -4066,30 +4114,6 @@
    "neu_seit": "2026-12-10"
   },
   {
-   "titel": "*NEU* 24 Türchen voller Gewinnchancen: Kreuzfahrt für zwei, Brauereierlebnisse, Fußballtickets und mehr",
-   "gewinn": "1x Kreuzfahrt für zwei; 1x Bitburger-Jahresvorrat; 1x Brauereiführung / Brauereierlebnis; 1x Fußballtickets; 1x Bitburger-Bekleidung; 1x Bitburger-Produkte für die gemeinsame Runde",
-   "wert": 2747.0,
-   "ende": "2026-12-24",
-   "link": "https://www.bitburger.de/aktionen/adventskalender/",
-   "quelle": "myStipendium",
-   "anbieter": "",
-   "teilnahme": "Öffne täglich das Türchen des Adventskalenders und fülle das Teilnahmeformular aus.",
-   "flags": {
-    "newsletter": false,
-    "registrierung": false,
-    "app": false,
-    "kauf": false,
-    "frage": false,
-    "social": false,
-    "taeglich": true,
-    "umfrage": false,
-    "kalender": true,
-    "werbung": false
-   },
-   "id": "98f64d54af65",
-   "neu_seit": "2026-12-11"
-  },
-  {
    "titel": "Gewinne einen Luxus-Wellnessurlaub in Österreich",
    "gewinn": "1x 5 Urlaubstage zu zweit in einer luxuriösen Spa-Suite im Gmachl Genussdorf bei Salzburg",
    "wert": 2600.0,
@@ -4280,6 +4304,30 @@
    },
    "id": "ba6a2af67505",
    "neu_seit": "2026-12-10"
+  },
+  {
+   "titel": "*NEU* Gewinne täglich Produktpakete im Dr. Oetker-Adventskalender",
+   "gewinn": "24x Dr. Oetker Produktpaket (täglich)",
+   "wert": 2400.0,
+   "ende": "2026-12-24",
+   "link": "https://www.oetker.de/adventskalender",
+   "quelle": "myStipendium",
+   "anbieter": "Dr. Oetker Adventskalender 2026 - Gewinnspiel",
+   "teilnahme": "Öffne täglich das Türchen im Online-Adventskalender und mache beim Tagesgewinnspiel mit.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": false,
+    "social": false,
+    "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
+    "werbung": false
+   },
+   "id": "372c46bad0c4",
+   "neu_seit": "2026-12-11"
   },
   {
    "titel": "Gewinne ein Wochenende in Hamburg für Zwei und Einkaufsgutscheine",
@@ -4688,6 +4736,30 @@
    },
    "id": "ac5da3ce8cba",
    "neu_seit": "2026-12-10"
+  },
+  {
+   "titel": "*NEU* Gewinne täglich neue Sachpreise im großen bücher.de Adventskalender",
+   "gewinn": "24x Bücher, Spielzeug, Wintertees, Kinotickets",
+   "wert": 1800.0,
+   "ende": "2026-12-24",
+   "link": "https://www.buecher.de/themenwelten/weihnachten/adventskalender",
+   "quelle": "myStipendium",
+   "anbieter": "bücher.de Adventskalender 2026 - Gewinnspiel",
+   "teilnahme": "Klicke täglich auf die Socke mit der passenden Datumsziffer, öffne das Türchen, drücke auf „Play Game“ und hinterlasse nach dem Spiel Deine Kontaktdaten.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": false,
+    "social": false,
+    "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
+    "werbung": false
+   },
+   "id": "8446a6375dbd",
+   "neu_seit": "2026-12-11"
   },
   {
    "titel": "Gewinne eine Reise nach Teneriffa",
@@ -5122,13 +5194,13 @@
    "neu_seit": "2026-12-10"
   },
   {
-   "titel": "*NEU* Familienurlaub im Familien Wellness Hotel Seeklause an der Ostsee und täglich neue Preise im Trassenheider Adventskalender",
+   "titel": "*NEU* Gewinne einen Familienurlaub im Familien Wellness Hotel Seeklause an der Ostsee und täglich neue Preise im Trassenheider Adventskalender",
    "gewinn": "1x Familienurlaub: 2 Übernachtungen im Familien Wellness Hotel Seeklause – Familotel Ostsee (Wert: 1.250 €); 1x Fahrrad von Fahrrad Kruggel (Wert: 800 €); 1x 2 Übernachtungen zum Valentinstagsspecial in der Pension Fischerhaus (Wert: 184 €); 1x Reisegutschein für das GEW Ferienzentrum Trassenmoor (W",
    "wert": 1250.0,
    "ende": "2026-12-24",
    "link": "https://www.trassenheide.de/de/weihnachtsgewinnspiel/",
    "quelle": "myStipendium",
-   "anbieter": "",
+   "anbieter": "Trassenheide Adventskalender Familienurlaub 2026 - Gewinnspiel",
    "teilnahme": "Öffne täglich ein Türchen im Adventskalender und beantworte die Tagesfrage richtig. Alle Teilnehmer mit richtiger Antwort kommen zusätzlich in den Lostopf für den Hauptpreis.",
    "flags": {
     "newsletter": false,
@@ -5216,6 +5288,30 @@
    },
    "id": "15f16067cd7b",
    "neu_seit": "2026-12-10"
+  },
+  {
+   "titel": "*NEU* Gewinne 24 einzigartige, von Autor:innen persönlich gestaltete Buch-Unikate",
+   "gewinn": "24x von Hanser-Autor:innen (u.a. Douglas Stuart, Birgit Birnbacher, Elias Hirschl, Sophia Fritz, Rafik Schami) kreativ gestaltetes Buch-Unikat (je ein Exemplar pro Türchen)",
+   "wert": 1200.0,
+   "ende": "2026-12-24",
+   "link": "https://www.hanser-literaturverlage.de/entdecken/adventskalender-c-195",
+   "quelle": "myStipendium",
+   "anbieter": "HANSER-Adventskalender 24 signierte Buch-Unikate 2026 - Gewinnspiel",
+   "teilnahme": "Öffne vom 1. Dezember bis Heiligabend täglich das Türchen im literarischen Adventskalender und fülle das Teilnahmeformular aus.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": false,
+    "social": false,
+    "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
+    "werbung": false
+   },
+   "id": "33ce567f78f8",
+   "neu_seit": "2026-12-11"
   },
   {
    "titel": "Gewinne ein 300 € DanWest Ferienhausurlaub Gutschein",
@@ -5386,6 +5482,30 @@
    "neu_seit": "2026-12-10"
   },
   {
+   "titel": "*NEU* Gewinne Küchengeräte, Kochgeschirr und Lebensmittel im Kluth Adventskalender",
+   "gewinn": "1x Ninja Creami Scoop & Swirl im Farbton grau; 1x ein Olivenöl Set der Marke OYL bestehend aus OYL Duo heiß & kalt sowie OYL Duo heiß & kalt Nachfüllset; 1x Stoniq Pfannen-Duo (1x 24 cm, 1x 28 cm) inkl. Deckel; 1x ein Ooni Koda 2 Pizzaofen in schwarz",
+   "wert": 1010.0,
+   "ende": "2026-12-24",
+   "link": "https://www.kluth-shop.de/adventskalender",
+   "quelle": "myStipendium",
+   "anbieter": "Kluth Adventskalender 2026 - Gewinnspiel",
+   "teilnahme": "Fülle das Teilnahmeformular auf der Aktionsseite mit Name, E-Mail-Adresse und Anschrift aus und sende es ab.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": false,
+    "social": false,
+    "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
+    "werbung": false
+   },
+   "id": "cdc363297d91",
+   "neu_seit": "2026-12-11"
+  },
+  {
    "titel": "Gewinne Dein Blind Date mit Saale-Unstrut",
    "gewinn": "1x ein Wochenende in Saale-Unstrut mit Überraschungserlebnis",
    "wert": 1000.0,
@@ -5455,6 +5575,30 @@
     "werbung": false
    },
    "id": "f48236f3441c",
+   "neu_seit": "2026-12-11"
+  },
+  {
+   "titel": "*NEU* Gewinne Küchenzubehör von Friedr. Dick und Partnern",
+   "gewinn": "24x Messer und Küchenzubehör von Friedr. Dick und Partnern",
+   "wert": 1000.0,
+   "ende": "2026-12-24",
+   "link": "https://www.dick.de/messer/aktuelles/detail/f-dick-adventskalender-2026",
+   "quelle": "myStipendium",
+   "anbieter": "F. DICK Adventskalender 2026 - Gewinnspiel",
+   "teilnahme": "Öffne täglich das Türchen im Friedr. Dick Adventskalender und fülle das Teilnahmeformular aus. Zusätzliche Gewinnchancen gibt es auf Instagram und Facebook.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": false,
+    "social": true,
+    "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
+    "werbung": false
+   },
+   "id": "1ec5bce5d7ab",
    "neu_seit": "2026-12-11"
   },
   {
@@ -5746,6 +5890,30 @@
    "neu_seit": "2026-12-10"
   },
   {
+   "titel": "*NEU* Gewinne täglich neue Honig-Spezialitäten",
+   "gewinn": "24x Tagesgewinnen (Honig, Genussprodukte und Partner-Gewinnpakete)",
+   "wert": 960.0,
+   "ende": "2026-12-24",
+   "link": "https://www.breitsamer.de/online-adventskalender-2026/",
+   "quelle": "myStipendium",
+   "anbieter": "Breitsamer Honig-Adventskalender 2026 - Gewinnspiel",
+   "teilnahme": "Öffne das heutige Türchen im Online-Adventskalender, fülle das Teilnahmeformular aus und bestätige die Datenschutzerklärung.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": false,
+    "social": false,
+    "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
+    "werbung": false
+   },
+   "id": "33c7a7a0d03c",
+   "neu_seit": "2026-12-11"
+  },
+  {
    "titel": "Dein Sofortgewinn: Ein Samsung Galaxy S25",
    "gewinn": "Ein Samsung Galaxy Smartphone S25 im Wert von 959€",
    "wert": 959.0,
@@ -5864,30 +6032,6 @@
    },
    "id": "ddf7b6b51799",
    "neu_seit": "2026-12-10"
-  },
-  {
-   "titel": "*NEU* 24 Gewinntürchen mit Messern und Küchenzubehör von F. DICK und Partnern",
-   "gewinn": "24x Messer und Küchenzubehör von F. DICK und Partnern (je ein Gewinntürchen)",
-   "wert": 869.0,
-   "ende": "2026-12-24",
-   "link": "https://www.dick.de/messer/aktuelles/detail/f-dick-adventskalender-2026",
-   "quelle": "myStipendium",
-   "anbieter": "",
-   "teilnahme": "Öffne täglich das Türchen im F. DICK Adventskalender und fülle das Teilnahmeformular aus. Zusätzliche Gewinnchancen gibt es auf Instagram und Facebook.",
-   "flags": {
-    "newsletter": false,
-    "registrierung": false,
-    "app": false,
-    "kauf": false,
-    "frage": false,
-    "social": true,
-    "taeglich": true,
-    "umfrage": false,
-    "kalender": true,
-    "werbung": false
-   },
-   "id": "1ec5bce5d7ab",
-   "neu_seit": "2026-12-11"
   },
   {
    "titel": "*NEU* Gewinne einen Urlaub im Hotel Rodenberg",
@@ -6304,7 +6448,7 @@
    "ende": "2026-12-24",
    "link": "https://www.valais.ch/de/adventskalender",
    "quelle": "myStipendium",
-   "anbieter": "",
+   "anbieter": "Wallis Adventskalender 2026 - Gewinnspiel",
    "teilnahme": "Öffne vom 1. bis 24. Dezember täglich das neue Türchen des Adventskalenders und nimm am jeweiligen Tagesgewinnspiel teil.",
    "flags": {
     "newsletter": false,
@@ -6439,30 +6583,6 @@
     "werbung": false
    },
    "id": "6aac5e058586",
-   "neu_seit": "2026-12-11"
-  },
-  {
-   "titel": "*NEU* 24 einzigartige, von Autor:innen persönlich gestaltete Buch-Unikate",
-   "gewinn": "24x von Hanser-Autor:innen (u.a. Douglas Stuart, Birgit Birnbacher, Elias Hirschl, Sophia Fritz, Rafik Schami) kreativ gestaltetes Buch-Unikat (je ein Exemplar pro Türchen)",
-   "wert": 582.0,
-   "ende": "2026-12-24",
-   "link": "https://www.hanser-literaturverlage.de/entdecken/adventskalender-c-195",
-   "quelle": "myStipendium",
-   "anbieter": "",
-   "teilnahme": "Öffne vom 1. Dezember bis Heiligabend täglich das Türchen im literarischen Adventskalender und fülle das Teilnahmeformular aus.",
-   "flags": {
-    "newsletter": false,
-    "registrierung": false,
-    "app": false,
-    "kauf": false,
-    "frage": false,
-    "social": false,
-    "taeglich": true,
-    "umfrage": false,
-    "kalender": true,
-    "werbung": false
-   },
-   "id": "33ce567f78f8",
    "neu_seit": "2026-12-11"
   },
   {
@@ -6607,6 +6727,30 @@
     "werbung": false
    },
    "id": "7ad164d92d1d",
+   "neu_seit": "2026-12-11"
+  },
+  {
+   "titel": "*NEU* Gewinne Wert-Gutscheine im Diabetes-Quiz-Adventskalender",
+   "gewinn": "24x Wert-Gutschein",
+   "wert": 500.0,
+   "ende": "2026-12-24",
+   "link": "https://www.diabsite.de/aktionen/advent/gewinnspiel/index.html",
+   "quelle": "myStipendium",
+   "anbieter": "DiabSite Adventskalender 24 Wert-Gutscheine 2026 - Gewinnspiel",
+   "teilnahme": "Öffne täglich ein Türchen des Adventskalenders und wähle aus drei möglichen Antworten die richtige zur Diabetes-Quizfrage aus.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": true,
+    "social": false,
+    "taeglich": true,
+    "umfrage": true,
+    "kalender": true,
+    "werbung": false
+   },
+   "id": "08989eeb6759",
    "neu_seit": "2026-12-11"
   },
   {
@@ -7450,30 +7594,6 @@
    "neu_seit": "2026-12-11"
   },
   {
-   "titel": "*NEU* Zum 3. Advent: STONIQ Bratpfannen-Set von Hoffmann mit PFAS-freier Antihaftwirkung",
-   "gewinn": "1x STONIQ Bratpfannen-Set von Hoffmann (2 Pfannen)",
-   "wert": 190.0,
-   "ende": "2026-12-17",
-   "link": "https://www.kluth-shop.de/adventskalender",
-   "quelle": "myStipendium",
-   "anbieter": "",
-   "teilnahme": "Fülle das Teilnahmeformular auf der Aktionsseite mit Name, E-Mail-Adresse und Anschrift aus und sende es ab.",
-   "flags": {
-    "newsletter": false,
-    "registrierung": false,
-    "app": false,
-    "kauf": false,
-    "frage": false,
-    "social": false,
-    "taeglich": true,
-    "umfrage": false,
-    "kalender": true,
-    "werbung": false
-   },
-   "id": "cdc363297d91",
-   "neu_seit": "2026-12-11"
-  },
-  {
    "titel": "*NEU* Jeden Tag ein Türchen öffnen und tolle Bücher von PIPER gewinnen",
    "gewinn": "1x Bücherpaket von PIPER",
    "wert": 182.0,
@@ -7546,30 +7666,6 @@
    "neu_seit": "2026-12-11"
   },
   {
-   "titel": "*NEU* Täglich neue Honig-Spezialitäten gewinnen, heute edler Manuka-Honig aus Neuseeland",
-   "gewinn": "3x Bright Summer Manuka-Honig MGO 300+",
-   "wert": 108.0,
-   "ende": "2026-12-24",
-   "link": "https://www.breitsamer.de/online-adventskalender-2026/",
-   "quelle": "myStipendium",
-   "anbieter": "",
-   "teilnahme": "Öffne das heutige Türchen im Online-Adventskalender, fülle das Teilnahmeformular aus und bestätige die Datenschutzerklärung.",
-   "flags": {
-    "newsletter": false,
-    "registrierung": false,
-    "app": false,
-    "kauf": false,
-    "frage": false,
-    "social": false,
-    "taeglich": true,
-    "umfrage": false,
-    "kalender": true,
-    "werbung": false
-   },
-   "id": "33c7a7a0d03c",
-   "neu_seit": "2026-12-11"
-  },
-  {
    "titel": "Gewinne mtl. 1 von 5 Kölln Müsli-Paketen",
    "gewinn": "5x Kölln Überraschungs-Paket",
    "wert": 100.0,
@@ -7618,30 +7714,6 @@
    "neu_seit": "2026-12-10"
   },
   {
-   "titel": "*NEU* Täglich neue Sachpreise im großen bücher.de Adventskalender",
-   "gewinn": "1x Bücher; 1x Spielzeug; 1x Wintertees; 1x Kinotickets",
-   "wert": 66.0,
-   "ende": "2026-12-24",
-   "link": "https://www.buecher.de/themenwelten/weihnachten/adventskalender",
-   "quelle": "myStipendium",
-   "anbieter": "",
-   "teilnahme": "Klicke täglich auf die Socke mit der passenden Datumsziffer, öffne das Türchen, drücke auf „Play Game“ und hinterlasse nach dem Spiel deine Kontaktdaten.",
-   "flags": {
-    "newsletter": false,
-    "registrierung": false,
-    "app": false,
-    "kauf": false,
-    "frage": false,
-    "social": false,
-    "taeglich": true,
-    "umfrage": false,
-    "kalender": true,
-    "werbung": false
-   },
-   "id": "8446a6375dbd",
-   "neu_seit": "2026-12-11"
-  },
-  {
    "titel": "Gewinne alle 6 Wochen 1 von 10 Pely Produktpaketen",
    "gewinn": "1x Produktpaket mit diversen Pely Artikeln",
    "wert": 40.0,
@@ -7688,30 +7760,6 @@
    },
    "id": "c3854cfda0ac",
    "neu_seit": "2026-12-10"
-  },
-  {
-   "titel": "*NEU* 24 Wert-Gutscheine im Diabetes-Quiz-Adventskalender",
-   "gewinn": "24x Wert-Gutschein",
-   "wert": 24.0,
-   "ende": "2026-12-24",
-   "link": "https://www.diabsite.de/aktionen/advent/gewinnspiel/index.html",
-   "quelle": "myStipendium",
-   "anbieter": "",
-   "teilnahme": "Öffne täglich ein Türchen des Adventskalenders und wähle aus drei möglichen Antworten die richtige zur Diabetes-Quizfrage aus.",
-   "flags": {
-    "newsletter": false,
-    "registrierung": false,
-    "app": false,
-    "kauf": false,
-    "frage": true,
-    "social": false,
-    "taeglich": true,
-    "umfrage": true,
-    "kalender": true,
-    "werbung": false
-   },
-   "id": "08989eeb6759",
-   "neu_seit": "2026-12-11"
   },
   {
    "titel": "*NEU* Täglich neue Gewinnchancen auf Puzzles, Brettspiele und mehr von Ravensburger",
@@ -7832,54 +7880,6 @@
    },
    "id": "c5360d98a7c5",
    "neu_seit": "2026-12-10"
-  },
-  {
-   "titel": "*NEU* Täglich neue Überraschungen: Gewinne Produktpakete im Dr. Oetker-Adventskalender",
-   "gewinn": "1x Dr. Oetker Produktpaket (täglich)",
-   "wert": null,
-   "ende": "2026-12-24",
-   "link": "https://www.oetker.de/adventskalender",
-   "quelle": "myStipendium",
-   "anbieter": "",
-   "teilnahme": "Öffne täglich das Türchen im Online-Adventskalender und mache beim Tagesgewinnspiel mit.",
-   "flags": {
-    "newsletter": false,
-    "registrierung": false,
-    "app": false,
-    "kauf": false,
-    "frage": false,
-    "social": false,
-    "taeglich": true,
-    "umfrage": false,
-    "kalender": true,
-    "werbung": false
-   },
-   "id": "372c46bad0c4",
-   "neu_seit": "2026-12-11"
-  },
-  {
-   "titel": "*NEU* Täglich neue Sachpreise und Gutscheine aus der Augsburger Innenstadt",
-   "gewinn": "24x Sachpreis oder Gutschein von Augsburger Geschäften und Unternehmen (je ein Preis hinter jedem der 24 Türchen)",
-   "wert": null,
-   "ende": "2026-12-24",
-   "link": "https://www.augsburg-city.de/adventskalender/",
-   "quelle": "myStipendium",
-   "anbieter": "",
-   "teilnahme": "Öffne das Türchen des aktuellen Tages im Adventskalender und trage dich in das Teilnahmeformular ein.",
-   "flags": {
-    "newsletter": false,
-    "registrierung": false,
-    "app": false,
-    "kauf": false,
-    "frage": false,
-    "social": false,
-    "taeglich": true,
-    "umfrage": false,
-    "kalender": true,
-    "werbung": false
-   },
-   "id": "5296a727ae83",
-   "neu_seit": "2026-12-11"
   },
   {
    "titel": "*NEU* Camping- und Outdoor-Equipment im Fritz Berger-Adventskalender",
