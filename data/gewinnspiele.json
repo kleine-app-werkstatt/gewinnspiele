@@ -1,9 +1,9 @@
 {
- "stand": "2026-12-13T19:17+01:00",
+ "stand": "2026-12-13T23:30+01:00",
  "quellen": {
   "https://www.sparwelt.de/gewinnspiele": 29,
-  "https://www.mystipendium.de/geld/kostenlose-gewinnspiele": 318,
-  "https://www.mystipendium.de/geld/adventskalender-gewinnspiele": 111,
+  "https://www.mystipendium.de/geld/kostenlose-gewinnspiele": 316,
+  "https://www.mystipendium.de/geld/adventskalender-gewinnspiele": 110,
   "https://www.mystipendium.de/geld/gewinnspiele-heute": 20,
   "https://www.mystipendium.de/geld/reise-gewinnen": 172
  },
@@ -1522,6 +1522,30 @@
    "neu_seit": "2026-12-10"
   },
   {
+   "titel": "*NEU* Gewinne ein Scott Sweep E-Bike und täglich wechselnde Preise im Eltern Adventskalender",
+   "gewinn": "1x Scott Sweep E-Bike im Wert von 2.599 €; 24x wechselnder Tagespreis hinter den Türchen (z.B. Kurzaufenthalte, Konzertkarten, Gutscheine)",
+   "wert": 15000.0,
+   "ende": "2026-12-24",
+   "link": "https://www.eltern.de/familie-urlaub/gewinnspiele/adventsgewinnspiel-14038050.html",
+   "quelle": "myStipendium",
+   "anbieter": "Eltern Adventskalender 2026 - Gewinnspiel",
+   "teilnahme": "Öffne das jeweilige Türchen, löse das Puzzle und fülle anschließend das Gewinnspiel-Formular aus. Verpasste Türchen kannst du bis zum 31.12. nachspielen.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": false,
+    "social": false,
+    "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
+    "werbung": false
+   },
+   "id": "2ffb12f90812",
+   "neu_seit": "2026-12-10"
+  },
+  {
    "titel": "*NEU* Gewinne ein Gravel Bike und tägliche Preise im Delius-Klasing-Adventskalender",
    "gewinn": "1x Myvelo Gavia Gravel Bike im Wert von 1.699 €; 1x Tagespreis hinter jedem Adventskalendertürchen; 1x Dankeschön von Jacques’ Wein-Depot für Teilnehmer ohne Hauptpreis",
    "wert": 15000.0,
@@ -1615,6 +1639,30 @@
     "werbung": false
    },
    "id": "4da6c55816f5",
+   "neu_seit": "2026-12-10"
+  },
+  {
+   "titel": "Gewinne ein Scott Sweep E-Bike und täglich wechselnde Preise im Essen&Trinken Adventskalender",
+   "gewinn": "1x Scott Sweep E-Bike im Wert von 2.599 €; 24x wechselnder Tagespreis hinter den Türchen (z.B. Kurzaufenthalte, Konzertkarten, Gutscheine)",
+   "wert": 15000.0,
+   "ende": "2026-12-31",
+   "link": "https://www.essen-und-trinken.de/adventskalender",
+   "quelle": "myStipendium",
+   "anbieter": "Essen und Trinken Adventskalender 2026 - Gewinnspiel",
+   "teilnahme": "Öffne das jeweilige Türchen, löse das Puzzle und fülle anschließend das Gewinnspiel-Formular aus. Verpasste Türchen kannst du bis zum 31.12. nachspielen.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": false,
+    "social": false,
+    "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
+    "werbung": false
+   },
+   "id": "ee69ca2bcdec",
    "neu_seit": "2026-12-10"
   },
   {
@@ -1906,14 +1954,14 @@
    "neu_seit": "2026-12-11"
   },
   {
-   "titel": "*NEU* 24 Türchen voller Tauch-Equipment und Reisen im Gesamtwert von über 11.000 Euro",
+   "titel": "*NEU* Gewinne Tauch-Equipment und Reisen im Gesamtwert von über 11.000 €",
    "gewinn": "24x Tagesgewinn (Tauch-Equipment und Reisen, ein Preis pro Adventskalender-Türchen)",
    "wert": 11000.0,
    "ende": "2026-12-24",
    "link": "https://www.tauchen.de/adventskalender/",
    "quelle": "myStipendium",
-   "anbieter": "",
-   "teilnahme": "Klicke vom 1. bis 24. Dezember täglich auf das Türchen des Tages und fülle das Gewinn-Formular aus. Die Teilnahme ist einmal pro Tag und E-Mail-Adresse möglich.",
+   "anbieter": "Tauchen Adventskalender Tauch-Equipment und Reisen 2026 - Gewinnspiel",
+   "teilnahme": "Klicke vom 1. bis 24. Dezember täglich auf das Türchen des Tages und fülle das Gewinn-Formular aus.",
    "flags": {
     "newsletter": false,
     "registrierung": false,
@@ -2530,30 +2578,6 @@
    "neu_seit": "2026-12-10"
   },
   {
-   "titel": "Scott Sweep E-Bike im Wert von ca. 2.600 € und 24 Tagespreise im Adventskalender",
-   "gewinn": "1x Scott Sweep E-Bike (ca. 2.600 €); 24x Tagesgewinn hinter den Adventskalender-Türchen (Technik, Möbel, Wohlfühl-Pakete, Reisen, Gutscheine)",
-   "wert": 7299.0,
-   "ende": "2026-12-31",
-   "link": "https://www.essen-und-trinken.de/adventskalender",
-   "quelle": "myStipendium",
-   "anbieter": "",
-   "teilnahme": "Öffne täglich vom 1.12. bis 24.12. ein Türchen, löse das Bilderpuzzle und fülle anschließend das Gewinnspielformular aus. Verpasste Türchen kannst Du bis zum 31.12. nachträglich spielen.",
-   "flags": {
-    "newsletter": false,
-    "registrierung": false,
-    "app": false,
-    "kauf": false,
-    "frage": false,
-    "social": false,
-    "taeglich": true,
-    "umfrage": false,
-    "kalender": true,
-    "werbung": false
-   },
-   "id": "ee69ca2bcdec",
-   "neu_seit": "2026-12-10"
-  },
-  {
    "titel": "24 Türchen voller Vorwerk-Gewinne von Kobold und Thermomix",
    "gewinn": "24x Tagespreis aus der Vorwerk-Produktpalette (Kobold und Thermomix)",
    "wert": 7200.0,
@@ -2600,6 +2624,30 @@
    },
    "id": "6afe565083c7",
    "neu_seit": "2026-12-10"
+  },
+  {
+   "titel": "*NEU* Gewinne Hotelaufenthalte, Wellness, Gourmet-Menüs, Erlebnisgutscheine und Handwerksprodukte",
+   "gewinn": "24x Tagesgewinne (u.a. Gourmet-Menüs von Spitzenköchen, DaySpa-Tage, Übernachtungen in Hotels und Ferienwohnungen)",
+   "wert": 7200.0,
+   "ende": "2026-12-24",
+   "link": "https://www.hoernerdoerfer.de/adventskalender",
+   "quelle": "myStipendium",
+   "anbieter": "HörnerDörfer Adventskalender 2026 - Gewinnspiel",
+   "teilnahme": "Öffne ab dem 1. Adventswochenende täglich ein Türchen im Adventskalender und nimm über das Teilnahmeformular am Gewinnspiel teil.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": false,
+    "social": false,
+    "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
+    "werbung": false
+   },
+   "id": "75308ffc46ac",
+   "neu_seit": "2026-12-11"
   },
   {
    "titel": "Gewinne einen VW ID.3 Neo",
@@ -3058,6 +3106,30 @@
    "neu_seit": "2026-12-11"
   },
   {
+   "titel": "*NEU* Gewinne Tefal OptiGrill, Peugeot-Schmortöpfe, Pizzaöfen und 100 Weihnachtspullover",
+   "gewinn": "1x Tefal OptiGrill Elite XL GC760D (1. Advent); 10x weihnachtliches Tee-Set + 50 € Gutschein von TeeGschwendner (2. Advent); 3x Schmortopf „La Cocotte“ + Gewürzmühlen-Set von Peugeot (3. Advent); 3x Omnia Stovetop Pizza Oven + Géramont Genusspaket (4. Advent); 100x exklusiver Ich liebe Käse-Weihnach",
+   "wert": 5200.0,
+   "ende": "2026-12-27",
+   "link": "https://ich-liebe-kaese.de/aktionen/gewinnspiele/adventsgewinnspiel-2026/",
+   "quelle": "myStipendium",
+   "anbieter": "Ich liebe Käse Adventsgewinnspiel 2026 - Gewinnspiel",
+   "teilnahme": "Öffne den Gewinn der jeweiligen Adventswoche und fülle das Teilnahmeformular aus. Jede Verlosung läuft bis zum nächsten Advent; unter allen Teilnehmern werden zusätzlich 100 Weihnachtspullover verlost.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": false,
+    "social": false,
+    "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
+    "werbung": false
+   },
+   "id": "c49895f77e7e",
+   "neu_seit": "2026-12-11"
+  },
+  {
    "titel": "Gewinne einen VIP-Fußball-Trip nach Frankfurt",
    "gewinn": "1x 2 VIP-Tickets für das UEFA-Europa-League-Finale 2027 inkl. Hin- und Rückflug nach Frankfurt sowie 2 Übernachtungen in einer Premium-Unterkunft; 3× Hankook Reifensätze",
    "wert": 5200.0,
@@ -3442,6 +3514,30 @@
    "neu_seit": "2026-12-11"
   },
   {
+   "titel": "*NEU* Gewinne Feinkost Käfer Präsente, Beauty-Sets und Wellness-Übernachtung",
+   "gewinn": "24x Tagesgewinne (u.a. Feinkostpakete, Beauty-Sets und Wellnesshotelaufenthalte)",
+   "wert": 4800.0,
+   "ende": "2026-12-24",
+   "link": "https://kaefer-die-zeitung.de/gewinnspiel/adventskalender-2/",
+   "quelle": "myStipendium",
+   "anbieter": "Käfer Die Zeitung Adventskalender 2026 - Gewinnspiel",
+   "teilnahme": "Klicke auf das Kästchen im Adventskalender und nimm am Gewinnspiel teil.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": false,
+    "social": false,
+    "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
+    "werbung": false
+   },
+   "id": "e657d78eefbe",
+   "neu_seit": "2026-12-11"
+  },
+  {
    "titel": "24 Adventsgewinne, unter anderem DFB-Pokal- und Fortuna-Düsseldorf-Preise",
    "gewinn": "1x exklusiver DFB-Pokal-Gewinn; 1x exklusiver Fortuna-Düsseldorf-Gewinn; 24x tägliche Sachpreise im Adventskalender",
    "wert": 4500.0,
@@ -3586,30 +3682,6 @@
    "neu_seit": "2026-12-10"
   },
   {
-   "titel": "Adventskalender mit täglichen Preisen und einem Scott Sweep E-Bike als Hauptgewinn",
-   "gewinn": "1x Scott Sweep E-Bike (ca. 2.600 €); Tagespreise hinter jedem Türchen, z. B. Kaffeevollautomaten, Wassersprudler, E-Reader, Schuhe, Hotelaufenthalte und Event-Tickets",
-   "wert": 3950.0,
-   "ende": "2026-12-31",
-   "link": "https://www.eltern.de/familie-urlaub/gewinnspiele/adventsgewinnspiel-14038050.html",
-   "quelle": "myStipendium",
-   "anbieter": "Eltern Adventskalender 2026 - Gewinnspiel",
-   "teilnahme": "Öffne das jeweilige Tagestürchen, löse das Bilderrätsel und fülle anschließend das Teilnahmeformular aus. Mindestalter 18 Jahre.",
-   "flags": {
-    "newsletter": false,
-    "registrierung": false,
-    "app": false,
-    "kauf": false,
-    "frage": true,
-    "social": false,
-    "taeglich": true,
-    "umfrage": false,
-    "kalender": true,
-    "werbung": false
-   },
-   "id": "2ffb12f90812",
-   "neu_seit": "2026-12-10"
-  },
-  {
    "titel": "Gewinne Sachpreise von Top-Marken wie Thule, Salomon, LifeStraw und Aclima im Gesamtwert von über 3.800 €",
    "gewinn": "1x Aclima WarmWool Hoodsweater w/zip; 1x Paar Salomon Aero Blaze 4 (Frauen); 1x Paar Salomon Aero Blaze 4 (Männer); 1x LifeStraw Peak-Serie zusammenklappbare Quetschflasche; 1x Thule EnRoute Rucksack (44L); 19x weitere Preise",
    "wert": 3800.0,
@@ -3682,13 +3754,13 @@
    "neu_seit": "2026-12-10"
   },
   {
-   "titel": "*NEU* 24 Preise aus dem Tatonka-Sortiment im Adventskalender",
-   "gewinn": "24x Preis aus dem Tatonka-Sortiment; 1x Rabattcodes",
+   "titel": "*NEU* Gewinne täglich Preise aus dem Tatonka-Sortiment im Adventskalender",
+   "gewinn": "24x Preis aus dem Tatonka-Sortiment",
    "wert": 3610.0,
    "ende": "2026-12-24",
    "link": "https://adventskalender.tatonka.com/",
    "quelle": "myStipendium",
-   "anbieter": "",
+   "anbieter": "Tatonka Adventskalender 2026 - Gewinnspiel",
    "teilnahme": "Öffne täglich das Türchen im Adventskalender und fülle das Teilnahmeformular aus.",
    "flags": {
     "newsletter": false,
@@ -3703,6 +3775,30 @@
     "werbung": false
    },
    "id": "3704c512f6fb",
+   "neu_seit": "2026-12-11"
+  },
+  {
+   "titel": "*NEU* Gewinne täglich 96-Fanartikel, Trikots, Eintrittskarten und Erlebnispreise",
+   "gewinn": "24x Tagesgewinne (Fanartikel, Trikots, Eintrittskarten und Erlebnispreise)",
+   "wert": 3600.0,
+   "ende": "2026-12-24",
+   "link": "https://www.hannover96.de/weihnachten",
+   "quelle": "myStipendium",
+   "anbieter": "Hannover 96 Adventskalender 2026 - Gewinnspiel",
+   "teilnahme": "Beantworte die tägliche Quizfrage im Online-Adventskalender und fülle das Teilnahmeformular mit Name und E-Mail-Adresse aus.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": true,
+    "social": false,
+    "taeglich": true,
+    "umfrage": true,
+    "kalender": true,
+    "werbung": false
+   },
+   "id": "59bcbb6b9617",
    "neu_seit": "2026-12-11"
   },
   {
@@ -5002,30 +5098,6 @@
    "neu_seit": "2026-12-10"
   },
   {
-   "titel": "*NEU* Jeder Advent gewinnt: Tefal OptiGrill, Peugeot-Schmortöpfe, Pizzaöfen und 100 Weihnachtspullover",
-   "gewinn": "1x Tefal OptiGrill Elite XL GC760D (1. Advent); 10x weihnachtliches Tee-Set + 50 € Gutschein von TeeGschwendner (2. Advent); 3x Schmortopf „La Cocotte“ + Gewürzmühlen-Set von Peugeot (3. Advent); 3x Omnia Stovetop Pizza Oven + Géramont Genusspaket (4. Advent); 100x exklusiver Ich liebe Käse-Weihnach",
-   "wert": 1607.0,
-   "ende": "2026-12-27",
-   "link": "https://ich-liebe-kaese.de/aktionen/gewinnspiele/adventsgewinnspiel-2026/",
-   "quelle": "myStipendium",
-   "anbieter": "",
-   "teilnahme": "Öffne den Gewinn der jeweiligen Adventswoche und fülle das Teilnahmeformular aus. Jede Verlosung läuft bis zum nächsten Advent; unter allen Teilnehmern werden zusätzlich 100 Weihnachtspullover verlost.",
-   "flags": {
-    "newsletter": false,
-    "registrierung": false,
-    "app": false,
-    "kauf": false,
-    "frage": false,
-    "social": false,
-    "taeglich": false,
-    "umfrage": false,
-    "kalender": false,
-    "werbung": false
-   },
-   "id": "c49895f77e7e",
-   "neu_seit": "2026-12-11"
-  },
-  {
    "titel": "Gewinne ein Wochenende im Hotel Vogl's Nest am Fuschlsee und täglich Fellhof-Geschenke",
    "gewinn": "1x Auszeit zu zweit im Hotel Vogl's Nest am Fuschlsee samt Fellhof-Ausstattung (Hauptpreis am 24.12.2026); 24x Fellhof-Produkt (täglicher Gewinn hinter jedem Türchen)",
    "wert": 1600.0,
@@ -5362,30 +5434,6 @@
    "neu_seit": "2026-12-10"
   },
   {
-   "titel": "*NEU* Allgäuer Adventszauber: Gourmet-Menüs, DaySpa-Tage und Übernachtungen in den Hörnerdörfern",
-   "gewinn": "1x Gourmet-Menü von Spitzenköchen; 1x DaySpa-Tag; 1x Erlebnis; 1x originales Allgäuer Handwerk; 1x Übernachtung in erstklassigen Hotels und Ferienwohnungen",
-   "wert": 1220.0,
-   "ende": "2026-12-24",
-   "link": "https://www.hoernerdoerfer.de/adventskalender",
-   "quelle": "myStipendium",
-   "anbieter": "",
-   "teilnahme": "Öffne ab dem 1. Adventswochenende täglich ein Türchen im Adventskalender und nimm über das Teilnahmeformular am Gewinnspiel teil.",
-   "flags": {
-    "newsletter": false,
-    "registrierung": false,
-    "app": false,
-    "kauf": false,
-    "frage": false,
-    "social": false,
-    "taeglich": true,
-    "umfrage": false,
-    "kalender": true,
-    "werbung": false
-   },
-   "id": "75308ffc46ac",
-   "neu_seit": "2026-12-11"
-  },
-  {
    "titel": "Gewinne einen Wohlfühlurlaub in Bad Pyrmont",
    "gewinn": "1x Gutschein: 7 Übernachtungen für zwei Personen in einem Superior Zimmer mit Kingsize Bett inkl. Frühstück sowie einer Flasche Wasser bei der Anreise",
    "wert": 1200.0,
@@ -5455,6 +5503,30 @@
     "werbung": false
    },
    "id": "4658d2a1bdc8",
+   "neu_seit": "2026-12-11"
+  },
+  {
+   "titel": "*NEU* Gewinne jeden Tag Bücher im Piper Adventskalender",
+   "gewinn": "24x Bücherpaket von Piper",
+   "wert": 1200.0,
+   "ende": "2026-12-24",
+   "link": "https://www.piper.de/adventskalender",
+   "quelle": "myStipendium",
+   "anbieter": "Piper Adventskalender Bücher 2026 - Gewinnspiel",
+   "teilnahme": "Öffne ab dem 1. Dezember jeden Tag ein Türchen im Adventskalender und nimm am Gewinnspiel teil.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": false,
+    "social": false,
+    "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
+    "werbung": false
+   },
+   "id": "802be58d80ed",
    "neu_seit": "2026-12-11"
   },
   {
@@ -6490,6 +6562,30 @@
    "neu_seit": "2026-12-10"
   },
   {
+   "titel": "*NEU* Gewinne tägliche Überraschungen im namensbaender.de Adventskalender",
+   "gewinn": "24x Tagesgewinne (u.a. Anhänger, Namensbänder und mehr)",
+   "wert": 750.0,
+   "ende": "2026-12-24",
+   "link": "https://www.namensbaender.de/anleitungen-info/adventskalender/",
+   "quelle": "myStipendium",
+   "anbieter": "namensbaender.de Adventskalender 2026 - Gewinnspiel",
+   "teilnahme": "Öffne das jeweilige Türchen im Adventskalender und nimm über das Gewinnspielformular teil.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": false,
+    "social": false,
+    "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
+    "werbung": false
+   },
+   "id": "c5fb992d8eff",
+   "neu_seit": "2026-12-11"
+  },
+  {
    "titel": "Gewinne eine Auszeit in einem traditionellen Iglu auf der Zugspitze",
    "gewinn": "1x eine Übernachtung für zwei Personen in einem traditionellen Iglu auf der Zugspitze inkl. Käsefondue, nächtliche Schneewanderung, entspannte Stunden in Sauna und Whirlpool sowie ein Frühstück im Bergrestaurant",
    "wert": 750.0,
@@ -7162,30 +7258,6 @@
    "neu_seit": "2026-12-10"
   },
   {
-   "titel": "*NEU* Täglich neue 96-Preise im Online-Adventskalender – heute 4 Tickets fürs Heimspiel gegen den 1. FC Magdeburg",
-   "gewinn": "1x 4 Tickets fürs Heimspiel gegen den 1. FC Magdeburg in der Rückrunde (Tag 11); 1x Fanartikel; 1x Rückrunden-Dauerkarte",
-   "wert": 439.0,
-   "ende": "2026-12-24",
-   "link": "https://www.hannover96.de/weihnachten",
-   "quelle": "myStipendium",
-   "anbieter": "",
-   "teilnahme": "Beantworte die tägliche Quizfrage im Online-Adventskalender und fülle das Teilnahmeformular mit Name und E-Mail-Adresse aus.",
-   "flags": {
-    "newsletter": false,
-    "registrierung": false,
-    "app": false,
-    "kauf": false,
-    "frage": true,
-    "social": false,
-    "taeglich": true,
-    "umfrage": true,
-    "kalender": true,
-    "werbung": false
-   },
-   "id": "59bcbb6b9617",
-   "neu_seit": "2026-12-11"
-  },
-  {
    "titel": "Gewinne einen Wanderurlaub für 2 Personen",
    "gewinn": "1x 2 Nächte für 2 Personen inkl. Halbpension in einem ausgewählten Wanderhotel",
    "wert": 400.0,
@@ -7474,30 +7546,6 @@
    "neu_seit": "2026-12-10"
   },
   {
-   "titel": "*NEU* Exklusive Adventsgewinne: Feinkost Käfer Präsente, Beauty-Sets und Wellness-Übernachtung",
-   "gewinn": "1x Feinkost Käfer Präsent; 1x Beauty-Set; 1x Übernachtungsgutschein im Wellnesshotel",
-   "wert": 290.0,
-   "ende": "2026-12-24",
-   "link": "https://kaefer-die-zeitung.de/gewinnspiel/adventskalender-2/",
-   "quelle": "myStipendium",
-   "anbieter": "",
-   "teilnahme": "Klicke auf das Kästchen im Adventskalender und nimm am Gewinnspiel teil.",
-   "flags": {
-    "newsletter": false,
-    "registrierung": false,
-    "app": false,
-    "kauf": false,
-    "frage": false,
-    "social": false,
-    "taeglich": true,
-    "umfrage": false,
-    "kalender": true,
-    "werbung": false
-   },
-   "id": "e657d78eefbe",
-   "neu_seit": "2026-12-11"
-  },
-  {
    "titel": "Gewinne mtl. einen 50 € Gutschein von Breuninger",
    "gewinn": "5x Breuninger Gutschein im Wert von 50 €",
    "wert": 250.0,
@@ -7664,54 +7712,6 @@
    },
    "id": "efaa2ba2c6bd",
    "neu_seit": "2026-12-10"
-  },
-  {
-   "titel": "*NEU* Jeden Tag ein Türchen öffnen und tolle Bücher von PIPER gewinnen",
-   "gewinn": "1x Bücherpaket von PIPER",
-   "wert": 182.0,
-   "ende": "2026-12-24",
-   "link": "https://www.piper.de/adventskalender",
-   "quelle": "myStipendium",
-   "anbieter": "",
-   "teilnahme": "Öffne ab dem 1. Dezember jeden Tag ein Türchen im Adventskalender und nimm am Gewinnspiel teil.",
-   "flags": {
-    "newsletter": false,
-    "registrierung": false,
-    "app": false,
-    "kauf": false,
-    "frage": false,
-    "social": false,
-    "taeglich": true,
-    "umfrage": false,
-    "kalender": true,
-    "werbung": false
-   },
-   "id": "802be58d80ed",
-   "neu_seit": "2026-12-11"
-  },
-  {
-   "titel": "*NEU* Tägliche Überraschungen im namensbaender.de Adventskalender: Anhänger, Namensbänder und mehr",
-   "gewinn": "1x Anhänger; 1x Namensbruder",
-   "wert": 150.0,
-   "ende": "2026-12-24",
-   "link": "https://www.namensbaender.de/anleitungen-info/adventskalender/",
-   "quelle": "myStipendium",
-   "anbieter": "",
-   "teilnahme": "Öffne das jeweilige Türchen im Adventskalender und nimm über das Gewinnspielformular teil.",
-   "flags": {
-    "newsletter": false,
-    "registrierung": false,
-    "app": false,
-    "kauf": false,
-    "frage": false,
-    "social": false,
-    "taeglich": true,
-    "umfrage": false,
-    "kalender": true,
-    "werbung": false
-   },
-   "id": "c5fb992d8eff",
-   "neu_seit": "2026-12-11"
   },
   {
    "titel": "Gewinne mtl. 1 von 5 Kölln Müsli-Paketen",
