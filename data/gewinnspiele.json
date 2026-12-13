@@ -1,11 +1,11 @@
 {
- "stand": "2026-12-13T15:39+01:00",
+ "stand": "2026-12-13T19:17+01:00",
  "quellen": {
   "https://www.sparwelt.de/gewinnspiele": 29,
   "https://www.mystipendium.de/geld/kostenlose-gewinnspiele": 318,
   "https://www.mystipendium.de/geld/adventskalender-gewinnspiele": 111,
   "https://www.mystipendium.de/geld/gewinnspiele-heute": 20,
-  "https://www.mystipendium.de/geld/reise-gewinnen": 171
+  "https://www.mystipendium.de/geld/reise-gewinnen": 172
  },
  "anzahl": 333,
  "gewinnspiele": [
@@ -1354,14 +1354,14 @@
    "neu_seit": "2026-12-10"
   },
   {
-   "titel": "*NEU* 24 Türchen voller Überraschungen: Gewinne ein CHIKE E-Dog E-Bike für Gassirunden auf drei Rädern, einen Traumurlaub mit Hund im Zillertal und viele weitere Preise!",
+   "titel": "*NEU* Gewinne ein Chike E-Dog E-Bike, einen Traumurlaub mit Hund im Zillertal und weitere Preise",
    "gewinn": "1x CHIKE E-Dog E-Bike; 1x Traumurlaub mit Hund im Zillertal (4 Nächte für 2 Personen & Vierbeiner in der Panoramasuite im Naturidyll Hotel Magdalena inkl. Dreiviertelpension); 1x Bosch Luftreiniger; 1x Samsung Galaxy S26+ (256 GB); 5x 500 € Gutschein für ein Reisemobil; 3x NINJA CRISPi Dual Zone Gla",
-   "wert": 17696.0,
+   "wert": 17000.0,
    "ende": "2026-12-24",
    "link": "https://www.fressnapf.de/aktionen-angebote/online-adventskalender/",
    "quelle": "myStipendium",
-   "anbieter": "",
-   "teilnahme": "Öffne vom 01. bis 24.12. täglich ein Türchen im Online-Adventskalender.",
+   "anbieter": "Fressnapf Adventskalender 2026 - Gewinnspiel",
+   "teilnahme": "Öffne vom 01. bis 24.12. täglich ein Türchen im Fressnapf Online-Adventskalender.",
    "flags": {
     "newsletter": false,
     "registrierung": false,
@@ -1808,6 +1808,30 @@
    },
    "id": "00cc221d9e12",
    "neu_seit": "2026-12-10"
+  },
+  {
+   "titel": "*NEU* Gewinne Golf-Equipment, Golfreisen, Greenfees und Outfits im Golf Post Adventskalender",
+   "gewinn": "24x Tagespreise (Golfausrüstung, Zubehör und Golfreisen)",
+   "wert": 12000.0,
+   "ende": "2026-12-24",
+   "link": "https://www.golfpost.de/adventskalender/",
+   "quelle": "myStipendium",
+   "anbieter": "Golf Post Adventskalender 2026 - Gewinnspiel",
+   "teilnahme": "Öffne das Türchen des Tages, schau Dir die kurze Fotostrecke an, beantworte die Gewinnfrage und trage Deine E-Mail-Adresse ein und bestätige sie. Jedes Türchen ist nur einen Tag lang geöffnet.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": true,
+    "social": false,
+    "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
+    "werbung": false
+   },
+   "id": "24c342441f6d",
+   "neu_seit": "2026-12-11"
   },
   {
    "titel": "Gewinne einen BMW M3 für 6 Monate",
@@ -2698,13 +2722,37 @@
    "neu_seit": "2026-12-10"
   },
   {
-   "titel": "*NEU* Traumurlaub im Hotel Milla Montis in Südtirol und 23 hochwertige Outdoor-Tagespreise",
+   "titel": "*NEU* Gewinne Camping- und Outdoor-Equipment im Fritz Berger-Adventskalender",
+   "gewinn": "1x Camping- und Outdoor-Equipment",
+   "wert": 6600.0,
+   "ende": "2026-12-24",
+   "link": "https://www.fritz-berger.de/adventskalender/",
+   "quelle": "myStipendium",
+   "anbieter": "Fritz Berger Adventskalender 2026 - Gewinnspiel",
+   "teilnahme": "Öffne täglich das aktuelle Türchen im Adventskalender und fülle das Teilnahmeformular aus.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": false,
+    "social": false,
+    "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
+    "werbung": false
+   },
+   "id": "e8cb69887827",
+   "neu_seit": "2026-12-11"
+  },
+  {
+   "titel": "*NEU* Gewinne einen Wellnessurlaub in Südtirol und 23 Outdoorprodukte",
    "gewinn": "1x Traumurlaub im Hotel Milla Montis in Südtirol (3 Nächte für 2 Personen); 1x Kompressionssocken von STOX (Wert 164,85 €); 1x Handy-Sicherungen von KOALA (Wert 149,95 €); 1x Daunenjacke von Mountain Hardwear (Wert 280 €); 1x Buchpaket aus dem Knesebeck Verlag (Wert 150 €); 1x Winterstiefel von Dolo",
    "wert": 6500.0,
    "ende": "2026-12-24",
    "link": "https://www.alpin.de/home/adventskalender/startseite.html",
    "quelle": "myStipendium",
-   "anbieter": "",
+   "anbieter": "Alpin Adventskalender 2026 - Gewinnspiel",
    "teilnahme": "Öffne ab dem 01. Dezember täglich das Türchen des Adventskalenders und fülle das Teilnahmeformular aus.",
    "flags": {
     "newsletter": false,
@@ -2794,30 +2842,6 @@
    "neu_seit": "2026-12-10"
   },
   {
-   "titel": "*NEU* 24 Türchen, 24 Gewinne: Golf-Equipment, Golfreisen, Greenfees und Outfits von Top-Partnern",
-   "gewinn": "Golf-Equipment, Golfreisen, Greenfees und Outfits von Top-Partnern; Gewinne :; 1x Tagespreis von Skechers; 1x Tagespreis von Motocaddy; 1x Tagespreis von Hamacher; 1x Tagespreis von der BMW International Open; 1x Tagespreis von Alphard; 1x Tagespreis von Decathlon; 1x Tagespreis von PING; 1x Tagespr",
-   "wert": 6388.0,
-   "ende": "2026-12-24",
-   "link": "https://www.golfpost.de/adventskalender/",
-   "quelle": "myStipendium",
-   "anbieter": "",
-   "teilnahme": "Öffne das Türchen des Tages, schau dir die kurze Fotostrecke an, beantworte die Gewinnfrage und trage deine E-Mail-Adresse ein und bestätige sie. Jedes Türchen ist nur einen Tag lang geöffnet.",
-   "flags": {
-    "newsletter": false,
-    "registrierung": false,
-    "app": false,
-    "kauf": false,
-    "frage": true,
-    "social": false,
-    "taeglich": true,
-    "umfrage": false,
-    "kalender": true,
-    "werbung": false
-   },
-   "id": "24c342441f6d",
-   "neu_seit": "2026-12-11"
-  },
-  {
    "titel": "Gewinne 24 Outdoor-Preise: Daunenjacken, Rucksäcke, Smartwatch und ein Dachzelt",
    "gewinn": "1x Dachzelt; 1x Smartwatch; 1x bresser Pirsch 9–27x56 kompaktes Spektiv; 1x Daunenjacken; 1x Wanderrucksäcke; 1x Ferngläser; 1x Handschuhe; 1x Trekkingstöcke; 1x Outdoor-Bekleidung; 1x Campingequipment",
    "wert": 6000.0,
@@ -2864,6 +2888,30 @@
    },
    "id": "144b25295a5d",
    "neu_seit": "2026-12-10"
+  },
+  {
+   "titel": "*NEU* Gewinne 2Elektrowerkzeuge, Arbeitskleidung, Wertgutscheine und VIP-Fußballtickets im Handwerksblatt-Adventskalender",
+   "gewinn": "24x Tagesgewinne (Elektrowerkzeuge, Arbeitskleidung, Wertgutscheine und VIP-Fußballtickets)",
+   "wert": 6000.0,
+   "ende": "2026-12-24",
+   "link": "https://www.handwerksblatt.de/panorama/gesellschaft/handwerksblatt-adventskalender-2026",
+   "quelle": "myStipendium",
+   "anbieter": "Handwerksblatt Adventskalender 2026 - Gewinnspiel",
+   "teilnahme": "Registriere dich einmal auf handwerksblatt.de und mache ab dem 1. Dezember täglich beim Adventskalender mit.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": true,
+    "app": false,
+    "kauf": false,
+    "frage": false,
+    "social": false,
+    "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
+    "werbung": false
+   },
+   "id": "34a9e390d85f",
+   "neu_seit": "2026-12-11"
   },
   {
    "titel": "Gewinne 8-tägige Flussreise für zwei Personen mit Thurgau Travel an Bord der Douro Spirit",
@@ -2984,6 +3032,30 @@
    },
    "id": "c3b618370ee3",
    "neu_seit": "2026-12-10"
+  },
+  {
+   "titel": "*NEU* Gewinne täglich Festool-Werkzeuggewinne im Festool Adventskalender",
+   "gewinn": "1x Gutschein im Wert von 500 € (Hauptgewinn ); 1x Nikolaus-Gewinn; 22x Festool-Werkzeug als Tagesgewinn pro Adventstag",
+   "wert": 5300.0,
+   "ende": "2026-12-24",
+   "link": "https://www.festool.de/kampagnen/adventskalender",
+   "quelle": "myStipendium",
+   "anbieter": "Festool Adventskalender 2026 - Gewinnspiel",
+   "teilnahme": "Öffne täglich das Türchen im Online-Adventskalender, beantworte die Quizfrage oder absolviere das Spiel und gib Deine Daten ein. Jede Teilnahme zählt automatisch auch für die Auslosung des Hauptgewinns am 24.12.2026.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": true,
+    "social": false,
+    "taeglich": true,
+    "umfrage": true,
+    "kalender": true,
+    "werbung": false
+   },
+   "id": "76d29387d179",
+   "neu_seit": "2026-12-11"
   },
   {
    "titel": "Gewinne einen VIP-Fußball-Trip nach Frankfurt",
@@ -3346,6 +3418,30 @@
    "neu_seit": "2026-12-10"
   },
   {
+   "titel": "*NEU* Gewinne täglich Tickets für Konzerte, Shows und mehr",
+   "gewinn": "24x Tagesverlosungen (Konzerttickets, Musicalbesuche, Comedy und weitere Live-Erlebnisse)",
+   "wert": 4800.0,
+   "ende": "2026-12-24",
+   "link": "https://www.eventim.de/campaign/eventim-adventskalender",
+   "quelle": "myStipendium",
+   "anbieter": "Eventim Adventskalender 2026 - Gewinnspiel",
+   "teilnahme": "Lade die Eventim App herunter, like den Adventskalender und setze ihn als Favoriten, aktiviere Push-Mitteilungen und öffne ab dem 1. Dezember täglich ein neues Türchen.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": true,
+    "kauf": false,
+    "frage": false,
+    "social": false,
+    "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
+    "werbung": false
+   },
+   "id": "7ad164d92d1d",
+   "neu_seit": "2026-12-11"
+  },
+  {
    "titel": "24 Adventsgewinne, unter anderem DFB-Pokal- und Fortuna-Düsseldorf-Preise",
    "gewinn": "1x exklusiver DFB-Pokal-Gewinn; 1x exklusiver Fortuna-Düsseldorf-Gewinn; 24x tägliche Sachpreise im Adventskalender",
    "wert": 4500.0,
@@ -3418,6 +3514,30 @@
    "neu_seit": "2026-12-10"
   },
   {
+   "titel": "*NEU* Gewinne vier Advents-Gewinnpakete mit Wohnaccessoires, Schmuck und Erlebnissen von Leonardo und Partnern",
+   "gewinn": "1x Gewinnpaket zum 1. Advent (ab 29.11.): Leonardo-Gewinn plus Partner-Highlight; 1x Gewinnpaket zum 2. Advent (ab 06.12.): Leonardo-Gewinn plus Partner-Highlight; 1x Gewinnpaket zum 3. Advent (ab 13.12.): Leonardo-Gewinn plus Partner-Highlight; 1x Gewinnpaket zum 4. Advent (ab 20.12.): Leonardo-Gew",
+   "wert": 4000.0,
+   "ende": "2026-12-27",
+   "link": "https://www.leonardo.de/pages/adventskalender",
+   "quelle": "myStipendium",
+   "anbieter": "Leonardo Adventskalender 2026 - Gewinnspiel",
+   "teilnahme": "Melde Dich über das Teilnahmeformular zum Leonardo-Newsletter an.",
+   "flags": {
+    "newsletter": true,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": false,
+    "social": false,
+    "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
+    "werbung": false
+   },
+   "id": "295553630144",
+   "neu_seit": "2026-12-11"
+  },
+  {
    "titel": "Gewinne einen Familienurlaub oder ein Kinderbuchpaket",
    "gewinn": "1x 7 Nächte mit der Familie in einem von über 60 Familotels; 5x ein Kinderbuchpaket mit 5 Wunschbüchern",
    "wert": 4000.0,
@@ -3488,30 +3608,6 @@
    },
    "id": "2ffb12f90812",
    "neu_seit": "2026-12-10"
-  },
-  {
-   "titel": "*NEU* Vier Advents-Gewinnpakete mit Wohnaccessoires, Schmuck und Erlebnissen von LEONARDO und Partnern",
-   "gewinn": "1x Gewinnpaket zum 1. Advent (ab 29.11.): LEONARDO-Gewinn plus Partner-Highlight; 1x Gewinnpaket zum 2. Advent (ab 06.12.): LEONARDO-Gewinn plus Partner-Highlight; 1x Gewinnpaket zum 3. Advent (ab 13.12.): LEONARDO-Gewinn plus Partner-Highlight; 1x Gewinnpaket zum 4. Advent (ab 20.12.): LEONARDO-Gew",
-   "wert": 3925.0,
-   "ende": "2026-12-27",
-   "link": "https://www.leonardo.de/pages/adventskalender",
-   "quelle": "myStipendium",
-   "anbieter": "",
-   "teilnahme": "Melde dich über das Teilnahmeformular zum LEONARDO-Newsletter an.",
-   "flags": {
-    "newsletter": true,
-    "registrierung": false,
-    "app": false,
-    "kauf": false,
-    "frage": false,
-    "social": false,
-    "taeglich": true,
-    "umfrage": false,
-    "kalender": true,
-    "werbung": false
-   },
-   "id": "295553630144",
-   "neu_seit": "2026-12-11"
   },
   {
    "titel": "Gewinne Sachpreise von Top-Marken wie Thule, Salomon, LifeStraw und Aclima im Gesamtwert von über 3.800 €",
@@ -4522,6 +4618,30 @@
    "neu_seit": "2026-12-11"
   },
   {
+   "titel": "*NEU* Gewinne Fährtickets, Gutscheine, Überraschungspakete und Minikreuzfahrten",
+   "gewinn": "Fährgutscheine und Minikreuzfahrten; Überraschungspakete und weitere Sachpreise",
+   "wert": 2000.0,
+   "ende": "2026-12-24",
+   "link": "https://faehren.net/adventskalender/",
+   "quelle": "myStipendium",
+   "anbieter": "Faehren.net Adventskalender 2026 - Gewinnspiel",
+   "teilnahme": "Öffne täglich vom 1. bis 24. Dezember das Türchen, beantworte die Quizfrage richtig und sende Deine Daten ab.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": true,
+    "social": false,
+    "taeglich": true,
+    "umfrage": true,
+    "kalender": true,
+    "werbung": false
+   },
+   "id": "6aac5e058586",
+   "neu_seit": "2026-12-11"
+  },
+  {
    "titel": "Gewinne eine Tennisreise für 2 Personen nach Kroatien",
    "gewinn": "1x 7 Übernachtungen für 2 Personen im Doppelzimmer im Bluesun Hotel Elaphusa inkl. 1 Stunde gratis Tennisplatznutzung pro Tag",
    "wert": 2000.0,
@@ -5314,6 +5434,30 @@
    "neu_seit": "2026-12-11"
   },
   {
+   "titel": "*NEU* Gewinne Ravensburger Puzzles, Brettspiele und mehr",
+   "gewinn": "1x Ravensburger-Preis pro Türchen (Puzzles, Brettspiele u. a.)",
+   "wert": 1200.0,
+   "ende": "2026-12-24",
+   "link": "https://www.ravensburger.de/de-DE/start/ravensburger-adventskalender",
+   "quelle": "myStipendium",
+   "anbieter": "Ravensburger Adventskalender 2026 - Gewinnspiel",
+   "teilnahme": "Klicke im Adventskalender auf das heutige Türchen und nimm teil.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": false,
+    "social": false,
+    "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
+    "werbung": false
+   },
+   "id": "4658d2a1bdc8",
+   "neu_seit": "2026-12-11"
+  },
+  {
    "titel": "Gewinne ein 300 € DanWest Ferienhausurlaub Gutschein",
    "gewinn": "4x DanWest Gutschein im Wert von 300 €",
    "wert": 1200.0,
@@ -5336,6 +5480,30 @@
    },
    "id": "1af58112c305",
    "neu_seit": "2026-12-10"
+  },
+  {
+   "titel": "*NEU* Gewinne magische Manga-Pakete für Manga-Fans",
+   "gewinn": "4x Manga-Fanpaket (Bücher, Plüschtiere, Manga-Figuren)",
+   "wert": 1200.0,
+   "ende": "2027-01-06",
+   "link": "https://www.carlsen.de/manga/adventsgewinnspiel",
+   "quelle": "myStipendium",
+   "anbieter": "Carlsen Manga-Adventsgewinnspiel 2026 - Gewinnspiel",
+   "teilnahme": "Schaue an jedem Adventssonntag sowie am 24. Dezember auf der Aktionsseite vorbei und trage Dich beim jeweils neuesten Gewinnspiel ins Teilnahmeformular ein.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": false,
+    "social": false,
+    "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
+    "werbung": false
+   },
+   "id": "826fee337981",
+   "neu_seit": "2026-12-11"
   },
   {
    "titel": "Gewinne eine Genuss-Auszeit im Sauerland",
@@ -5599,6 +5767,54 @@
     "werbung": false
    },
    "id": "1ec5bce5d7ab",
+   "neu_seit": "2026-12-11"
+  },
+  {
+   "titel": "*NEU* Gewinne Gutscheine, Eventtickets und Sachpreise aus Plauen",
+   "gewinn": "24x Gutscheine von Plauener Händlern und Unternehmen, Veranstaltungstickets und Sachpreise",
+   "wert": 1000.0,
+   "ende": "2026-12-24",
+   "link": "https://www.plauen.de/Tourismus-Kultur-und-Freizeit/Veranstaltungen/Weihnachten-in-Plauen/Online-Adventskalender/",
+   "quelle": "myStipendium",
+   "anbieter": "Stadt Plauen Online-Adventskalender 2026 - Gewinnspiel",
+   "teilnahme": "Melde dich an, löse vom 1. bis 24. Dezember täglich das Rätsel hinter dem Türchen und fülle das Teilnahmeformular mit deinen persönlichen Angaben aus.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": true,
+    "social": false,
+    "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
+    "werbung": false
+   },
+   "id": "dabe3b1f72f3",
+   "neu_seit": "2026-12-11"
+  },
+  {
+   "titel": "*NEU* Gewinne Sportbrillen, Caps und Eyewear von evil eye",
+   "gewinn": "1x Tagespreise für Hobbysportler und Spitzensportler",
+   "wert": 1000.0,
+   "ende": "2026-12-24",
+   "link": "https://cloud.my.silhouette-group.com/ee-Advent-Calendar",
+   "quelle": "myStipendium",
+   "anbieter": "evil eye Adventskalender Sportbrillen 2026 - Gewinnspiel",
+   "teilnahme": "Öffne das Türchen im Adventskalender und melde Dich mit Deiner E-Mail-Adresse für den Newsletter an.",
+   "flags": {
+    "newsletter": true,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": false,
+    "social": false,
+    "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
+    "werbung": false
+   },
+   "id": "aface746da0d",
    "neu_seit": "2026-12-11"
   },
   {
@@ -6298,13 +6514,13 @@
    "neu_seit": "2026-12-10"
   },
   {
-   "titel": "*NEU* Jeden Tag ein neues Brett- oder Gesellschaftsspiel hinter dem Türchen",
+   "titel": "*NEU* Gewinne jeden Tag ein neues Brett- oder Gesellschaftsspiel hinter dem Türchen",
    "gewinn": "24x Brett- oder Gesellschaftsspiel von asmodee (je ein Türchen pro Tag)",
    "wert": 720.0,
    "ende": "2026-12-24",
    "link": "https://www.asmodee.de/adventskalender-2026",
    "quelle": "myStipendium",
-   "anbieter": "",
+   "anbieter": "asmodee Adventskalender 2026 - Gewinnspiel",
    "teilnahme": "Abonniere den asmodee-Newsletter. Du erhältst dann täglich um 10 Uhr ein geheimes Losungswort, mit dem du am Gewinnspiel teilnimmst.",
    "flags": {
     "newsletter": true,
@@ -6490,14 +6706,14 @@
    "neu_seit": "2026-12-10"
   },
   {
-   "titel": "*NEU* 24 Türchen voller Brettspiel-Überraschungen von Pegasus Spiele",
+   "titel": "*NEU* Gewinne Brettspiele bzw. Brettspielpakete von Pegasus Spiele",
    "gewinn": "24x Brettspiele bzw. Brettspielpakete (täglich vom 1. bis 24. Dezember)",
    "wert": 600.0,
    "ende": "2026-12-24",
    "link": "https://pegasus.de/Community/Gewinnspiele/Adventskalender/",
    "quelle": "myStipendium",
-   "anbieter": "",
-   "teilnahme": "Öffne täglich das aktuelle Türchen, beantworte die Gewinnspielfrage und sende das Teilnahmeformular mit Vorname, Nachname und E-Mail-Adresse ab. Die Teilnahme ist jeweils nur am entsprechenden Tag von 0-24 Uhr möglich.",
+   "anbieter": "Pegasus Spiele Adventskalender 2026 - Gewinnspiel",
+   "teilnahme": "Öffne täglich das aktuelle Türchen, beantworte die Gewinnspielfrage und sende das Teilnahmeformular mit Vorname, Nachname und E-Mail-Adresse ab.",
    "flags": {
     "newsletter": false,
     "registrierung": false,
@@ -6559,30 +6775,6 @@
     "werbung": false
    },
    "id": "7149ff839dbc",
-   "neu_seit": "2026-12-11"
-  },
-  {
-   "titel": "*NEU* Fährtickets, Überraschungspakete & eine Viking Line Minikreuzfahrt für 2 Personen",
-   "gewinn": "1x Viking Line Minikreuzfahrt-Gutschein für 2 Personen inkl. PKW und Kabine (Hin- und Rückfahrt Stockholm-Helsinki, Stockholm-Turku oder Helsinki-Tallinn); 1x FRS Syltfähre Reisegutschein (Hin- und Rückfahrt Havneby – List auf Sylt); 3x Scandlines Überraschungspaket; 3x Faehren.net Überraschungspake",
-   "wert": 585.0,
-   "ende": "2026-12-24",
-   "link": "https://faehren.net/adventskalender/",
-   "quelle": "myStipendium",
-   "anbieter": "",
-   "teilnahme": "Öffne täglich vom 1. bis 24. Dezember das Türchen, beantworte die Quizfrage richtig und sende deine Daten ab.",
-   "flags": {
-    "newsletter": false,
-    "registrierung": false,
-    "app": false,
-    "kauf": false,
-    "frage": true,
-    "social": false,
-    "taeglich": true,
-    "umfrage": true,
-    "kalender": true,
-    "werbung": false
-   },
-   "id": "6aac5e058586",
    "neu_seit": "2026-12-11"
   },
   {
@@ -6680,54 +6872,6 @@
    },
    "id": "e2aa7a414946",
    "neu_seit": "2026-12-10"
-  },
-  {
-   "titel": "*NEU* Tägliche Festool-Werkzeuggewinne und ein Hauptgewinn an Heiligabend",
-   "gewinn": "1x Hauptgewinn (Auslosung am 24.12.2026); 1x Festool-Werkzeug als Tagesgewinn pro Adventstag",
-   "wert": 521.0,
-   "ende": "2026-12-24",
-   "link": "https://www.festool.de/kampagnen/adventskalender",
-   "quelle": "myStipendium",
-   "anbieter": "",
-   "teilnahme": "Öffne täglich das Türchen im Online-Adventskalender, beantworte die Quizfrage oder absolviere das Spiel und gib deine Daten ein. Jede Teilnahme zählt automatisch auch für die Auslosung des Hauptgewinns am 24.12.2026.",
-   "flags": {
-    "newsletter": false,
-    "registrierung": false,
-    "app": false,
-    "kauf": false,
-    "frage": true,
-    "social": false,
-    "taeglich": true,
-    "umfrage": true,
-    "kalender": true,
-    "werbung": false
-   },
-   "id": "76d29387d179",
-   "neu_seit": "2026-12-11"
-  },
-  {
-   "titel": "*NEU* 24 Türchen voller Live-Erlebnisse: Täglich Tickets für Konzerte, Shows und mehr in der EVENTIM App gewinnen",
-   "gewinn": "1x Live-Erlebnis Scorpions (Türchen 1); 1x Live-Erlebnis Andrea Berg (Türchen 3); 1x Live-Erlebnis Samra & Capital Bra (Türchen 4); 1x Live-Erlebnis Cavalluna (Türchen 5); 1x Live-Erlebnis Tokio Hotel (Türchen 6); 1x Live-Erlebnis Holiday on Ice (Türchen 7); 1x Live-Erlebnis Sido (Türchen 8); 1x Liv",
-   "wert": 510.0,
-   "ende": "2026-12-24",
-   "link": "https://www.eventim.de/campaign/eventim-adventskalender",
-   "quelle": "myStipendium",
-   "anbieter": "",
-   "teilnahme": "Lade die EVENTIM App in der aktuellsten Version herunter, like den Adventskalender und setze ihn als Favoriten, aktiviere Push-Mitteilungen und öffne ab dem 1. Dezember täglich ein neues Türchen.",
-   "flags": {
-    "newsletter": false,
-    "registrierung": false,
-    "app": true,
-    "kauf": false,
-    "frage": false,
-    "social": false,
-    "taeglich": true,
-    "umfrage": false,
-    "kalender": true,
-    "werbung": false
-   },
-   "id": "7ad164d92d1d",
-   "neu_seit": "2026-12-11"
   },
   {
    "titel": "*NEU* Gewinne Wert-Gutscheine im Diabetes-Quiz-Adventskalender",
@@ -6848,6 +6992,30 @@
    },
    "id": "21a7dcf322ba",
    "neu_seit": "2026-12-10"
+  },
+  {
+   "titel": "*NEU* Gewinne Garten- und Genusspreise im kraut&rüben-Adventskalender",
+   "gewinn": "1x Regenfass von Beckmann; 1x Genusspaket von Sonnentor; 1x Futterhäuschen von WARD Gartenbedarf; weitere Tagespreise",
+   "wert": 500.0,
+   "ende": "2026-12-31",
+   "link": "https://www.krautundrueben.de/adventskalender-2026",
+   "quelle": "myStipendium",
+   "anbieter": "kraut&rüben Adventskalender 2026 - Gewinnspiel",
+   "teilnahme": "Klicke auf das Türchen des jeweiligen Tages und beantworte die Quizfragen richtig. Klicke dann auf „Weiter“, trage Deine vollständigen Kontaktdaten ins Formular ein und klicke auf „Teilnehmen“. Bis zum 31.12.2026 sind alle Türchen rückwirkend bespielbar.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": true,
+    "social": false,
+    "taeglich": true,
+    "umfrage": true,
+    "kalender": true,
+    "werbung": false
+   },
+   "id": "eee1db548fbb",
+   "neu_seit": "2026-12-11"
   },
   {
    "titel": "Gewinne einen Urlaubsgutschein im Wert von 500 €",
@@ -7015,30 +7183,6 @@
     "werbung": false
    },
    "id": "59bcbb6b9617",
-   "neu_seit": "2026-12-11"
-  },
-  {
-   "titel": "*NEU* Magische Manga-Pakete an den Adventssonntagen und an Heiligabend: Ghibli-Fanpaket mit Nausicaä-Sammelschuber und Totoro-Plüschie sowie Twisted Wonderland-Fanpakete",
-   "gewinn": "1x GHIBLI-Fanpaket (Sammelschuber NAUSICAÄ AUS DEM TAL DER WINDE mit allen vier Bänden, je ein Band MEIN NACHBAR TOTORO und CHIHIROS REISE INS ZAUBERLAND aus der Studio Ghibli Anime-Comic-Bibliothek, 40 cm TOTORO-Plüschie); 3x TWISTED WONDERLAND-Fanpaket (Art Gallery-Artbook, Heartslabyul-Jutebeutel",
-   "wert": 420.0,
-   "ende": "2027-01-06",
-   "link": "https://www.carlsen.de/manga/adventsgewinnspiel",
-   "quelle": "myStipendium",
-   "anbieter": "",
-   "teilnahme": "Schaue an jedem Adventssonntag sowie am 24. Dezember auf der Aktionsseite vorbei und trage Dich beim jeweils neuesten Gewinnspiel ins Teilnahmeformular ein (E-Mail, Vor- und Nachname). Jede Verlosung läuft 6 Tage, die Gewinnspiele zum 4. Advent und zu Heiligabend laufen bis zum 06.01.2027. Teilnahme ab 16 Jahren, Jüngere benötigen die Einwilligung der Erziehungsberechtigten.",
-   "flags": {
-    "newsletter": false,
-    "registrierung": false,
-    "app": false,
-    "kauf": false,
-    "frage": false,
-    "social": false,
-    "taeglich": false,
-    "umfrage": false,
-    "kalender": false,
-    "werbung": false
-   },
-   "id": "826fee337981",
    "neu_seit": "2026-12-11"
   },
   {
@@ -7354,30 +7498,6 @@
    "neu_seit": "2026-12-11"
   },
   {
-   "titel": "*NEU* 24 Türchen voller Überraschungen: Sportbrillen und Eyewear von evil eye",
-   "gewinn": "1x Sportbrillen und Eyewear von evil eye",
-   "wert": 255.0,
-   "ende": "2026-12-24",
-   "link": "https://cloud.my.silhouette-group.com/ee-Advent-Calendar",
-   "quelle": "myStipendium",
-   "anbieter": "",
-   "teilnahme": "Öffne das Türchen im Adventskalender und melde dich mit deiner E-Mail-Adresse für den Newsletter an.",
-   "flags": {
-    "newsletter": true,
-    "registrierung": false,
-    "app": false,
-    "kauf": false,
-    "frage": false,
-    "social": false,
-    "taeglich": true,
-    "umfrage": false,
-    "kalender": true,
-    "werbung": false
-   },
-   "id": "aface746da0d",
-   "neu_seit": "2026-12-11"
-  },
-  {
    "titel": "Gewinne mtl. einen 50 € Gutschein von Breuninger",
    "gewinn": "5x Breuninger Gutschein im Wert von 50 €",
    "wert": 250.0,
@@ -7474,30 +7594,6 @@
    "neu_seit": "2026-12-10"
   },
   {
-   "titel": "*NEU* 24 hochwertige Garten- und Genusspreise im kraut&rüben-Adventskalender",
-   "gewinn": "1x Regenfass von Beckmann; 1x Genusspaket von Sonnentor; 1x Futterhäuschen von WARD Gartenbedarf",
-   "wert": 222.0,
-   "ende": "2026-12-31",
-   "link": "https://www.krautundrueben.de/adventskalender-2026",
-   "quelle": "myStipendium",
-   "anbieter": "",
-   "teilnahme": "Klicke auf das Türchen des jeweiligen Tages und beantworte die Quizfragen richtig. Klicke dann auf „Weiter“, trage deine vollständigen Kontaktdaten ins Formular ein und klicke auf „Teilnehmen“. Bis zum 31.12.2026 sind alle Türchen rückwirkend bespielbar.",
-   "flags": {
-    "newsletter": false,
-    "registrierung": false,
-    "app": false,
-    "kauf": false,
-    "frage": true,
-    "social": false,
-    "taeglich": true,
-    "umfrage": true,
-    "kalender": true,
-    "werbung": false
-   },
-   "id": "eee1db548fbb",
-   "neu_seit": "2026-12-11"
-  },
-  {
    "titel": "Gewinne eine von vier bellaflora Geschenkkarten im Wert von je 50 €",
    "gewinn": "4x bellaflora Geschenkkarte im Wert von 50 €",
    "wert": 200.0,
@@ -7570,30 +7666,6 @@
    "neu_seit": "2026-12-10"
   },
   {
-   "titel": "*NEU* 24 Überraschungen im Handwerksblatt-Adventskalender – darunter ein Akku-Multifunktionswerkzeug von Makita",
-   "gewinn": "1x Akku-Multifunktionswerkzeug von Makita; 23x weitere Adventskalender-Überraschung (je eine pro Kalendertag)",
-   "wert": 199.0,
-   "ende": "2026-12-24",
-   "link": "https://www.handwerksblatt.de/panorama/gesellschaft/handwerksblatt-adventskalender-2026",
-   "quelle": "myStipendium",
-   "anbieter": "",
-   "teilnahme": "Registriere dich einmal auf handwerksblatt.de und mache ab dem 1. Dezember täglich beim Adventskalender mit.",
-   "flags": {
-    "newsletter": false,
-    "registrierung": true,
-    "app": false,
-    "kauf": false,
-    "frage": false,
-    "social": false,
-    "taeglich": true,
-    "umfrage": false,
-    "kalender": true,
-    "werbung": false
-   },
-   "id": "34a9e390d85f",
-   "neu_seit": "2026-12-11"
-  },
-  {
    "titel": "*NEU* Jeden Tag ein Türchen öffnen und tolle Bücher von PIPER gewinnen",
    "gewinn": "1x Bücherpaket von PIPER",
    "wert": 182.0,
@@ -7639,30 +7711,6 @@
     "werbung": false
    },
    "id": "c5fb992d8eff",
-   "neu_seit": "2026-12-11"
-  },
-  {
-   "titel": "*NEU* 24 Türchen voller Überraschungen: Gutscheine, Eventtickets und Sachpreise aus Plauen",
-   "gewinn": "1x Gutscheine von Plauener Händlern und Unternehmen; 1x Veranstaltungstickets; 1x Sachpreise",
-   "wert": 148.0,
-   "ende": "2026-12-24",
-   "link": "https://www.plauen.de/Tourismus-Kultur-und-Freizeit/Veranstaltungen/Weihnachten-in-Plauen/Online-Adventskalender/",
-   "quelle": "myStipendium",
-   "anbieter": "",
-   "teilnahme": "Melde dich an, löse vom 1. bis 24. Dezember täglich das Rätsel hinter dem Türchen und fülle das Teilnahmeformular mit deinen persönlichen Angaben aus.",
-   "flags": {
-    "newsletter": false,
-    "registrierung": false,
-    "app": false,
-    "kauf": false,
-    "frage": true,
-    "social": false,
-    "taeglich": true,
-    "umfrage": false,
-    "kalender": true,
-    "werbung": false
-   },
-   "id": "dabe3b1f72f3",
    "neu_seit": "2026-12-11"
   },
   {
@@ -7762,30 +7810,6 @@
    "neu_seit": "2026-12-10"
   },
   {
-   "titel": "*NEU* Täglich neue Gewinnchancen auf Puzzles, Brettspiele und mehr von Ravensburger",
-   "gewinn": "1x Ravensburger-Preis pro Türchen (Puzzles, Brettspiele u. a.)",
-   "wert": 20.0,
-   "ende": "2026-12-24",
-   "link": "https://www.ravensburger.de/de-DE/start/ravensburger-adventskalender",
-   "quelle": "myStipendium",
-   "anbieter": "",
-   "teilnahme": "Klicke im Adventskalender auf das heutige Türchen und nimm teil.",
-   "flags": {
-    "newsletter": false,
-    "registrierung": false,
-    "app": false,
-    "kauf": false,
-    "frage": false,
-    "social": false,
-    "taeglich": true,
-    "umfrage": false,
-    "kalender": true,
-    "werbung": false
-   },
-   "id": "4658d2a1bdc8",
-   "neu_seit": "2026-12-11"
-  },
-  {
    "titel": "Gewinne täglich neue Preise - von Schlafsäcken über Bällebad und Tonies bis Trinkflaschen",
    "gewinn": "1x täglich neue Preise (Babykleidung, Schlafsäcke, Bällebad, Tonies, Trinkflaschen)",
    "wert": 15.0,
@@ -7880,30 +7904,6 @@
    },
    "id": "c5360d98a7c5",
    "neu_seit": "2026-12-10"
-  },
-  {
-   "titel": "*NEU* Camping- und Outdoor-Equipment im Fritz Berger-Adventskalender",
-   "gewinn": "1x Camping- und Outdoor-Equipment",
-   "wert": null,
-   "ende": "2026-12-24",
-   "link": "https://www.fritz-berger.de/adventskalender/",
-   "quelle": "myStipendium",
-   "anbieter": "",
-   "teilnahme": "Öffne täglich das aktuelle Türchen im Adventskalender und fülle das Teilnahmeformular aus.",
-   "flags": {
-    "newsletter": false,
-    "registrierung": false,
-    "app": false,
-    "kauf": false,
-    "frage": false,
-    "social": false,
-    "taeglich": true,
-    "umfrage": false,
-    "kalender": true,
-    "werbung": false
-   },
-   "id": "e8cb69887827",
-   "neu_seit": "2026-12-11"
   },
   {
    "titel": "Dein Sofortgewinn: Ein Treffen mit Helene Fischer",
