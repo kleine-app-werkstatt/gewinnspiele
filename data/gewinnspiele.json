@@ -1,13 +1,13 @@
 {
- "stand": "2026-12-12T23:32+01:00",
+ "stand": "2026-12-13T08:21+01:00",
  "quellen": {
-  "https://www.sparwelt.de/gewinnspiele": 30,
+  "https://www.sparwelt.de/gewinnspiele": 29,
   "https://www.mystipendium.de/geld/kostenlose-gewinnspiele": 318,
   "https://www.mystipendium.de/geld/adventskalender-gewinnspiele": 111,
-  "https://www.mystipendium.de/geld/gewinnspiele-heute": 15,
-  "https://www.mystipendium.de/geld/reise-gewinnen": 159
+  "https://www.mystipendium.de/geld/gewinnspiele-heute": 20,
+  "https://www.mystipendium.de/geld/reise-gewinnen": 169
  },
- "anzahl": 334,
+ "anzahl": 333,
  "gewinnspiele": [
   {
    "titel": "10.000x 50 € REWE Bonus-Guthaben im Adventskalender der REWE App",
@@ -106,7 +106,7 @@
    "neu_seit": "2026-12-10"
   },
   {
-   "titel": "*NEU* Gewinne ein E-Bike, Elektrowerkzeuge, Gartengeräte und täglich wechselnde Preise im toom Adventskalender",
+   "titel": "Gewinne ein E-Bike, Elektrowerkzeuge, Gartengeräte und täglich wechselnde Preise im toom Adventskalender",
    "gewinn": "1× E-Bike; 4× Balkonkraftwerk mit Stromspeicher; 10× Mähroboter; 10× Gasgrill; 1× Gewächshaus (13 m²); 10× Pools und Whirlpools; 2× 2 VIP-Tickets für den FC St. Pauli; 3× Tischkicker; 8× Philips-Hue-Beleuchtungssets; Zahlreiche Elektrowerkzeuge und Werkzeugkoffer; Diverse Gartengeräte und Rasenmäher",
    "wert": 180000.0,
    "ende": "2026-12-24",
@@ -296,6 +296,30 @@
    },
    "id": "7a2b0a9cd22a",
    "neu_seit": "2026-12-10"
+  },
+  {
+   "titel": "*NEU* Gewinne eine von 27 Reisen – von Zell am See über Kroatien bis Hurghada",
+   "gewinn": "24x Tagesgewinn (Reise, je ein Gewinn pro Türchen); HolidayCheck Club Punkte je nach erreichtem Level (100, 300 oder 500 Punkte)",
+   "wert": 70000.0,
+   "ende": "2026-12-26",
+   "link": "https://www.holidaycheck.de/adventskalender",
+   "quelle": "myStipendium",
+   "anbieter": "HolidayCheck Adventskalender Traumreisen 2026 - Gewinnspiel",
+   "teilnahme": "Öffne täglich ein Türchen, schau Dir das Video an, beantworte die Gewinnspielfrage und klicke nach Login bzw. Registrierung im MeinHolidayCheck-Konto auf „Jetzt mitmachen“. Verpasste Türchen können bis zum 26. Dezember nachgeholt werden.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": true,
+    "app": false,
+    "kauf": false,
+    "frage": true,
+    "social": false,
+    "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
+    "werbung": false
+   },
+   "id": "8c02dc606566",
+   "neu_seit": "2026-12-11"
   },
   {
    "titel": "*NEU* Gewinne einen Cupra Raval oder ein smart #2 im Gesamtwert von 70.000 €",
@@ -562,7 +586,7 @@
    "neu_seit": "2026-12-10"
   },
   {
-   "titel": "*NEU* Gewinne einen Renault 5 E-Tech Elektrisch, E-Bike, Reise nach Las Vegas u.v.m.",
+   "titel": "Gewinne einen Renault 5 E-Tech Elektrisch, E-Bike, Reise nach Las Vegas u.v.m.",
    "gewinn": "1x Renault 5 E-Tech Elektrisch Techno 120 Urban Range im Wert von 28.699 €; 1x Reise nach Las Vegas über America Unlimited im Wert von 5.000 €; 1x E-Bike KTM Macina style 720 im Wert von 4.599 €; weitere Preise (Produkte und Gutscheine)",
    "wert": 41115.0,
    "ende": "2026-12-24",
@@ -943,6 +967,30 @@
     "werbung": false
    },
    "id": "8cf717d6471a",
+   "neu_seit": "2026-12-11"
+  },
+  {
+   "titel": "*NEU* Gewinne einen Familienurlaub und Hotelgutscheine im Familotel-Adventskalender",
+   "gewinn": "1x Familienurlaub in einem Familotel; 17x Hotelgutscheine; Sachpreise und 10 Happy-Cards",
+   "wert": 25000.0,
+   "ende": "2026-12-24",
+   "link": "https://www.familotel.com/de/happy-box/gewinnspiele/adventskalender/",
+   "quelle": "myStipendium",
+   "anbieter": "Familotel Adventskalender Familienurlaub 2026 - Gewinnspiel",
+   "teilnahme": "Öffne vom 01. bis 24. Dezember täglich ein Türchen im Adventskalender und nimm am jeweiligen Tages-Gewinnspiel teil. Sammle durch tägliche Teilnahme Streaks für den zusätzlichen Lostopf mit dem Hauptpreis.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": false,
+    "social": false,
+    "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
+    "werbung": false
+   },
+   "id": "277f8fafa22f",
    "neu_seit": "2026-12-11"
   },
   {
@@ -1330,30 +1378,6 @@
    "neu_seit": "2026-12-11"
   },
   {
-   "titel": "*NEU* Traumreisen hinter 24 Türchen – von Zell am See über Kroatien bis Hurghada",
-   "gewinn": "24x Tagesgewinn (Reise, je ein Gewinn pro Türchen); 1x 7 Nächte für 2 Personen im Palm Beach Resort in Hurghada (Ägypten) mit All Inclusive, Meerblick-Upgrade und einem Ausflug (Level 3); 1x 5 Nächte für 2 Erwachsene und 2 Kinder im Arba Resort, Valamar Collection auf Rab (Kroatien) mit All Inclusiv",
-   "wert": 16825.0,
-   "ende": "2026-12-26",
-   "link": "https://www.holidaycheck.de/adventskalender",
-   "quelle": "myStipendium",
-   "anbieter": "",
-   "teilnahme": "Öffne täglich ein Türchen, schau Dir das Video an, beantworte die Gewinnspielfrage und klicke nach Login bzw. Registrierung im MeinHolidayCheck-Konto auf „Jetzt mitmachen“. Verpasste Türchen können bis zum 26. Dezember nachgeholt werden.",
-   "flags": {
-    "newsletter": false,
-    "registrierung": true,
-    "app": false,
-    "kauf": false,
-    "frage": true,
-    "social": false,
-    "taeglich": true,
-    "umfrage": false,
-    "kalender": true,
-    "werbung": false
-   },
-   "id": "8c02dc606566",
-   "neu_seit": "2026-12-11"
-  },
-  {
    "titel": "*NEU* Gewinne Preise aus der Welt von Beauty, Fashion, Schmuck, Uhren, Technik und Interior sowie luxuriöse Hotel-Auszeiten",
    "gewinn": "25x wechselnde Tagespreise (z.B. High-Tech-Gadgets, Beauty-Produkten, Accessoires, Fashion-Pieces, Interior-Highlights und Ferien-Weekends in Top-Hotels)",
    "wert": 16000.0,
@@ -1522,6 +1546,30 @@
    "neu_seit": "2026-12-11"
   },
   {
+   "titel": "*NEU* Gewinne Traumkreuzfahrten, Reisegutscheine und Sofortrabatte im nicko cruises Adventskalender",
+   "gewinn": "Traumkreuzfahrt mit nicko cruises; Reisegutschein im Wert von bis zu 1.000 €; Rabatt als Sofortgewinn",
+   "wert": 15000.0,
+   "ende": "2026-12-24",
+   "link": "https://www.nicko-cruises.de/adventskalender",
+   "quelle": "myStipendium",
+   "anbieter": "nicko cruises Adventskalender Traumkreuzfahrten 2026 - Gewinnspiel",
+   "teilnahme": "Öffne jeden Tag ein neues Türchen im Adventskalender und fülle das Teilnahmeformular aus.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": false,
+    "social": false,
+    "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
+    "werbung": false
+   },
+   "id": "25a5457ea74d",
+   "neu_seit": "2026-12-11"
+  },
+  {
    "titel": "Gewinne ein Scott Sweep E-Bike und täglich hochwertige Preise im GALA-Adventskalender",
    "gewinn": "1x Scott Sweep E-Bike im Wert von 2.599 €; Tagespreise hinter 24 Türchen, u. a. Hotelgutscheine, Genuss- und Fashionprodukte, Technik, Konzertkarten und Gutscheine",
    "wert": 15000.0,
@@ -1618,6 +1666,54 @@
    "neu_seit": "2026-12-11"
   },
   {
+   "titel": "*NEU* Gewinne Reisen & Hotelaufenthalte im Falstaff Travel Adventskalender",
+   "gewinn": "1x Aufenthalt im Hotel Viertler (Tag 1); 1x Aufenthalt bei Avelina (Tag 2); 1x Reise/Aufenthalt (Tag 3); 1x Aufenthalt bei EH (Tag 4); 1x Aufenthalt bei DKL (Tag 5); 1x Aufenthalt im The Green (Tag 6); 1x Aufenthalt bei Zeitwert (Tag 7); 1x Reise/Aufenthalt (Tag 8); 1x Aufenthalt im Posthotel (Tag 9",
+   "wert": 14400.0,
+   "ende": "2026-12-24",
+   "link": "https://www.falstaff-travel.com/adventskalender",
+   "quelle": "myStipendium",
+   "anbieter": "Falstaff Travel Adventskalender 24 Reisen 2026 - Gewinnspiel",
+   "teilnahme": "Öffne täglich das Türchen im Adventskalender und nimm am jeweiligen Tagesgewinnspiel über das Teilnahmeformular teil.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": false,
+    "social": false,
+    "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
+    "werbung": false
+   },
+   "id": "386309066dad",
+   "neu_seit": "2026-12-11"
+  },
+  {
+   "titel": "*NEU* Gewinne täglich im Advent einen Urlaub in Oberösterreich – vom Chalet-Winterurlaub bis zur Wellnessauszeit",
+   "gewinn": "1x Winterurlaub für 4 Personen im Chalet Jochwand in Bad Goisern; 1x Day SPAplus für 2 Personen im Spa Resort Geinberg; 1x Weihnachtsschmaus für 2 Personen samt Übernachtung im Gmundnerberghaus; 1x Zwei Nächte für 2 Personen im Hotel Ploberger inkl. Welser Weihnachtsfreude; 1x Wellnessauszeit für 2 ",
+   "wert": 14400.0,
+   "ende": "2026-12-24",
+   "link": "https://www.oberoesterreich.at/adventkalender.html",
+   "quelle": "myStipendium",
+   "anbieter": "Oberösterreich Tourismus Urlaubs-Adventkalender 2026 - Gewinnspiel",
+   "teilnahme": "Öffne täglich das aktuelle Türchen im Adventkalender, klicke auf „Zum Gewinnspiel“ und nimm über das Teilnahmeformular teil.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": false,
+    "social": false,
+    "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
+    "werbung": false
+   },
+   "id": "6957b305ec79",
+   "neu_seit": "2026-12-11"
+  },
+  {
    "titel": "Gewinne eine Traumreise nach Kanada",
    "gewinn": "1x eine Heliskiwoche für eine Person bei White Wilderness Heliskiing in British Columbia; 1x ein Economy-Flugticket von KLM von Deutschland nach Kanada; 1x 500 € Reisegutschein vom Heliskiing-Spezialisten Travelzone bei Reisebuchung ab 10.000 €",
    "wert": 13500.0,
@@ -1642,7 +1738,7 @@
    "neu_seit": "2026-12-10"
   },
   {
-   "titel": "*NEU* Gewinne ein Amflow PX Carbon PRO E-Bike und weitere Preise für Bike-Fans",
+   "titel": "Gewinne ein Amflow PX Carbon PRO E-Bike und weitere Preise für Bike-Fans",
    "gewinn": "1x Hauptgewinn: Amflow PX Carbon PRO im Wert von 9.999 €; 24x weitere Preise für Bike-Fans (z.B. Vaude CityGo Bike 23 II Rucksack, Rennradsattel, Smart Helm)",
    "wert": 12500.0,
    "ende": "2026-12-24",
@@ -1904,6 +2000,54 @@
    },
    "id": "35e3ecb79ca3",
    "neu_seit": "2026-12-10"
+  },
+  {
+   "titel": "*NEU* Gewinne Auszeiten in aja Resorts und Überraschungen von A-Rosa, Urban Nature und Henri",
+   "gewinn": "1x Urlaubsgutschein für aja Resorts; 1x Überraschung aus den Schwesterhotels A-Rosa, Urban Nature und Henri",
+   "wert": 10000.0,
+   "ende": "2026-12-24",
+   "link": "https://aja.de/gewinnspiele/adventskalender.html",
+   "quelle": "myStipendium",
+   "anbieter": "aja Hotels Urlaubs-Adventskalender 2026 - Gewinnspiel",
+   "teilnahme": "Öffne täglich das aktuelle Türchen im Adventskalender und nimm am jeweiligen Gewinnspiel teil.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": false,
+    "social": false,
+    "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
+    "werbung": false
+   },
+   "id": "34f85eb6ea3d",
+   "neu_seit": "2026-12-11"
+  },
+  {
+   "titel": "*NEU* Gewinne Hotelaufenthalte und Wellness-Auszeiten bei A-Rosa",
+   "gewinn": "1x Hotelaufenthalt in einem A-Rosa Hotel; 1x Wellness-Gewinn bei A-Rosa; 1x Überraschungsgewinn aus den Schwesterhotels aja, Urban Nature und Henri",
+   "wert": 10000.0,
+   "ende": "2026-12-24",
+   "link": "https://arosahotels.de/gewinnspiele/adventskalender.html",
+   "quelle": "myStipendium",
+   "anbieter": "A-Rosa Hotels Adventskalender Urlaub 2026 - Gewinnspiel",
+   "teilnahme": "Öffne täglich das aktuelle Türchen im Adventskalender und nimm über das Teilnahmeformular teil.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": false,
+    "social": false,
+    "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
+    "werbung": false
+   },
+   "id": "26ba70b42020",
+   "neu_seit": "2026-12-11"
   },
   {
    "titel": "Eine Malediven-Reise als Hauptgewinn",
@@ -2242,6 +2386,30 @@
    "neu_seit": "2026-12-11"
   },
   {
+   "titel": "*NEU* Gewinne Hotelaufenthalte, Gutscheine und regionale Genusspreise",
+   "gewinn": "2x DB-Reisegutschein von Bahnland Bayern im Wert von je 150 €; 4x Genuss-Gutschein von genießen macht glücklich à 50 €; 1x Jahresvorrat Meckatzer Bier (12 Kisten); 2x Tandemflug über Neuschwanstein von FLY ROYAL Paragliding; 1x Übernachtung für 2 Personen inkl. 3/4-Verwöhnpension im Hotel Prinz-Luit",
+   "wert": 8500.0,
+   "ende": "2026-12-24",
+   "link": "https://www.allgaeu.de/adventskalender",
+   "quelle": "myStipendium",
+   "anbieter": "Allgäu-Adventskalender Hotelaufenthalte 2026 - Gewinnspiel",
+   "teilnahme": "Öffne täglich das Türchen im Online-Adventskalender und nimm am jeweiligen Gewinnspiel teil.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": false,
+    "social": false,
+    "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
+    "werbung": false
+   },
+   "id": "adc35ffadbc5",
+   "neu_seit": "2026-12-11"
+  },
+  {
    "titel": "Gewinne eine Traumreise für 2 Personen",
    "gewinn": "1x ab 10. Oktober: eine Reise für zwei Personen auf die Azoren-Insel São Miguel; 1x ab 10. November: eine Reise für zwei Personen ins malerische Südengland; 1x ab 10. Dezember: eine Reise für zwei Personen nach Andalusien",
    "wert": 8334.0,
@@ -2530,30 +2698,6 @@
    "neu_seit": "2026-12-10"
   },
   {
-   "titel": "*NEU* Täglich im Advent einen Urlaub in Oberösterreich gewinnen – vom Chalet-Winterurlaub bis zur Wellnessauszeit",
-   "gewinn": "1x Winterurlaub für 4 Personen im Chalet Jochwand in Bad Goisern; 1x Day SPAplus für 2 Personen im Spa Resort Geinberg; 1x Weihnachtsschmaus für 2 Personen samt Übernachtung im Gmundnerberghaus; 1x Zwei Nächte für 2 Personen im Hotel Ploberger inkl. Welser Weihnachtsfreude; 1x Wellnessauszeit für 2 ",
-   "wert": 6609.0,
-   "ende": "2026-12-24",
-   "link": "https://www.oberoesterreich.at/adventkalender.html",
-   "quelle": "myStipendium",
-   "anbieter": "",
-   "teilnahme": "Öffne täglich das aktuelle Türchen im Adventkalender, klicke auf „Zum Gewinnspiel“ und nimm über das Teilnahmeformular teil.",
-   "flags": {
-    "newsletter": false,
-    "registrierung": false,
-    "app": false,
-    "kauf": false,
-    "frage": false,
-    "social": false,
-    "taeglich": true,
-    "umfrage": false,
-    "kalender": true,
-    "werbung": false
-   },
-   "id": "6957b305ec79",
-   "neu_seit": "2026-12-11"
-  },
-  {
    "titel": "*NEU* Traumurlaub im Hotel Milla Montis in Südtirol und 23 hochwertige Outdoor-Tagespreise",
    "gewinn": "1x Traumurlaub im Hotel Milla Montis in Südtirol (3 Nächte für 2 Personen); 1x Kompressionssocken von STOX (Wert 164,85 €); 1x Handy-Sicherungen von KOALA (Wert 149,95 €); 1x Daunenjacke von Mountain Hardwear (Wert 280 €); 1x Buchpaket aus dem Knesebeck Verlag (Wert 150 €); 1x Winterstiefel von Dolo",
    "wert": 6500.0,
@@ -2600,6 +2744,30 @@
    },
    "id": "1e22c0246d2c",
    "neu_seit": "2026-12-10"
+  },
+  {
+   "titel": "*NEU* 24 fantastische Preise im Tessin und ein Special Prize im Adventskalender von Ascona-Locarno",
+   "gewinn": "1x Special Prize; 24x Tagespreis aus dem Adventskalender von Ascona-Locarno und Partnern",
+   "wert": 6400.0,
+   "ende": "2026-12-24",
+   "link": "https://adventcalendar-ascona-locarno.com/",
+   "quelle": "myStipendium",
+   "anbieter": "Ascona-Locarno Adventskalender 2026 - Gewinnspiel",
+   "teilnahme": "Besuche die Aktionsseite vom 1. bis 24. Dezember täglich und klicke auf das entsprechende Türchen.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": false,
+    "social": false,
+    "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
+    "werbung": false
+   },
+   "id": "6a3e6bca3474",
+   "neu_seit": "2026-12-13"
   },
   {
    "titel": "Gewinne eine Schweiz-Reise für 2 Personen u.v.m.",
@@ -2720,30 +2888,6 @@
    },
    "id": "a12950f820c9",
    "neu_seit": "2026-12-10"
-  },
-  {
-   "titel": "*NEU* 24 Überraschungspreise aus dem Allgäu: Hotelaufenthalte, Gutscheine und regionale Genusspreise",
-   "gewinn": "2x DB-Reisegutschein von Bahnland Bayern im Wert von je 150 €; 4x Genuss-Gutschein von genießen macht glücklich à 50 €; 1x Jahresvorrat Meckatzer Bier (12 Kisten); 2x Tandemflug über Neuschwanstein von FLY ROYAL Paragliding; 1x Übernachtung für 2 Personen inkl. 3/4-Verwöhnpension im Hotel Prinz-Luit",
-   "wert": 5706.0,
-   "ende": "2026-12-24",
-   "link": "https://www.allgaeu.de/adventskalender",
-   "quelle": "myStipendium",
-   "anbieter": "",
-   "teilnahme": "Öffne täglich das Türchen im Online-Adventskalender und nimm am jeweiligen Gewinnspiel teil. Dafür müssen die Cookies der Website aktiviert sein.",
-   "flags": {
-    "newsletter": false,
-    "registrierung": false,
-    "app": false,
-    "kauf": false,
-    "frage": false,
-    "social": false,
-    "taeglich": true,
-    "umfrage": false,
-    "kalender": true,
-    "werbung": false
-   },
-   "id": "adc35ffadbc5",
-   "neu_seit": "2026-12-11"
   },
   {
    "titel": "Gewinne einen Hotel-Gutscheine im Wert von bis zu 1000 €",
@@ -2984,6 +3128,30 @@
    },
    "id": "01d59f0f2b8b",
    "neu_seit": "2026-12-10"
+  },
+  {
+   "titel": "*NEU* Gewinne Hotelaufenthalte bei Motel One oder The Cloud One",
+   "gewinn": "12x Gutschein für je 2 Übernachtungen im Doppelzimmer inkl. Frühstück im Motel One oder The Cloud One Hotel deiner Wahl (Hauptgewinn, insgesamt 1x verlost); 1x Tagesgewinn von Partnern hinter jedem der 24 Türchen",
+   "wert": 5000.0,
+   "ende": "2026-12-30",
+   "link": "https://www.motel-one.com/de/adventskalender/",
+   "quelle": "myStipendium",
+   "anbieter": "Motel One beOne Adventskalender 2026 - Gewinnspiel",
+   "teilnahme": "Registriere Dich als beOne Member oder logge Dich in dein Konto ein, öffne die Türchen des Adventskalenders (jedes Türchen ist sieben Tage lang verfügbar) und nimm an den täglichen Gewinnspielen teil. Je öfter Du teilnimmst, desto höher ist deine Chance auf den Hauptgewinn.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": true,
+    "app": false,
+    "kauf": false,
+    "frage": false,
+    "social": false,
+    "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
+    "werbung": false
+   },
+   "id": "d1ac2a6b79c4",
+   "neu_seit": "2026-12-11"
   },
   {
    "titel": "Gewinne einen Luxusurlaub in Spanien u.v.m.",
@@ -3538,6 +3706,30 @@
    "neu_seit": "2026-12-10"
   },
   {
+   "titel": "*NEU* Gewinne Urlaubspreise aus Ostfriesland hinter 24 Türchen",
+   "gewinn": "24x Urlaubspreis aus Ostfriesland (Kurzurlaube, Reisegutscheine, Eintrittskarten und Sachpreise)",
+   "wert": 3500.0,
+   "ende": "2026-12-24",
+   "link": "https://adventskalender.ostfriesland.travel/",
+   "quelle": "myStipendium",
+   "anbieter": "Ostfriesland Tourismus Adventskalender Urlaubspreise 2026 - Gewinnspiel",
+   "teilnahme": "Öffne täglich das aktuelle Türchen im Online-Adventskalender und nimm über das Teilnahmeformular teil.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": false,
+    "social": false,
+    "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
+    "werbung": false
+   },
+   "id": "06bcfebbe344",
+   "neu_seit": "2026-12-11"
+  },
+  {
    "titel": "Gewinne eine Reise ins Disneyland Paris im Wert von 3.000 €",
    "gewinn": "1x eine Reise ins Disneyland Paris im Wert von 3.000 €; 5x Disney Store e-Geschenkkarte im Wert von 100 €",
    "wert": 3500.0,
@@ -3560,30 +3752,6 @@
    },
    "id": "2399a2e6b0d7",
    "neu_seit": "2026-12-10"
-  },
-  {
-   "titel": "*NEU* Ein Jahresvorrat an Übernachtungen bei Motel One oder The Cloud One",
-   "gewinn": "12x Gutschein für je 2 Übernachtungen im Doppelzimmer inkl. Frühstück im Motel One oder The Cloud One Hotel deiner Wahl (Hauptgewinn, insgesamt 1x verlost); 1x Tagesgewinn von Partnern hinter jedem der 24 Türchen",
-   "wert": 3340.0,
-   "ende": "2026-12-30",
-   "link": "https://www.motel-one.com/de/adventskalender/",
-   "quelle": "myStipendium",
-   "anbieter": "",
-   "teilnahme": "Registriere dich als beOne Member oder logge dich in dein Konto ein, öffne die Türchen des Adventskalenders (jedes Türchen ist sieben Tage lang verfügbar) und nimm an den täglichen Gewinnspielen teil. Je öfter du teilnimmst, desto höher ist deine Chance auf den Hauptgewinn.",
-   "flags": {
-    "newsletter": false,
-    "registrierung": true,
-    "app": false,
-    "kauf": false,
-    "frage": false,
-    "social": false,
-    "taeglich": true,
-    "umfrage": false,
-    "kalender": true,
-    "werbung": false
-   },
-   "id": "d1ac2a6b79c4",
-   "neu_seit": "2026-12-11"
   },
   {
    "titel": "Gewinne ein BZEN E-Bike im Wert von 3.309 €",
@@ -3826,30 +3994,6 @@
    "neu_seit": "2026-12-10"
   },
   {
-   "titel": "*NEU* Familienurlaub und Hotelgutscheine im Familotel-Adventskalender",
-   "gewinn": "1x Familienurlaub in einem Familotel; 1x Hotelgutschein; 1x Hauptpreis aus dem Streak-Lostopf",
-   "wert": 2850.0,
-   "ende": "2026-12-24",
-   "link": "https://www.familotel.com/de/happy-box/gewinnspiele/adventskalender/",
-   "quelle": "myStipendium",
-   "anbieter": "",
-   "teilnahme": "Öffne vom 01. bis 24. Dezember täglich ein Türchen im Adventskalender und nimm am jeweiligen Tages-Gewinnspiel teil. Sammle durch tägliche Teilnahme Streaks für den zusätzlichen Lostopf mit dem Hauptpreis.",
-   "flags": {
-    "newsletter": false,
-    "registrierung": false,
-    "app": false,
-    "kauf": false,
-    "frage": false,
-    "social": false,
-    "taeglich": true,
-    "umfrage": false,
-    "kalender": true,
-    "werbung": false
-   },
-   "id": "277f8fafa22f",
-   "neu_seit": "2026-12-11"
-  },
-  {
    "titel": "Gewinne eine Woche Familienurlaub im Wohnmobil u.v.m.",
    "gewinn": "1x Woche Familienurlaub im Dinnebier-Wohnmobil zum Wunschtermin (bis Preisgruppe 3, inkl. Servicepauschale von 299 €, Abholung in Leipzig); 1x Erfüllung eines Weihnachtswunsches eines Kindes von 4 bis 12 Jahren; 1x Erfüllung eines Großeltern-Weihnachtswunsches (jeden Montag)",
    "wert": 2800.0,
@@ -3943,30 +4087,6 @@
     "werbung": false
    },
    "id": "98f64d54af65",
-   "neu_seit": "2026-12-11"
-  },
-  {
-   "titel": "*NEU* Traumkreuzfahrten, Reisegutscheine bis zu 1.000 € und Sofortrabatte im nicko cruises Adventskalender",
-   "gewinn": "1x Traumkreuzfahrt mit nicko cruises; 1x Reisegutschein im Wert von bis zu 1.000 €; 1x Rabatt als Sofortgewinn",
-   "wert": 2650.0,
-   "ende": "2026-12-24",
-   "link": "https://www.nicko-cruises.de/adventskalender",
-   "quelle": "myStipendium",
-   "anbieter": "",
-   "teilnahme": "Öffne jeden Tag ein neues Türchen im Adventskalender und fülle das Teilnahmeformular aus.",
-   "flags": {
-    "newsletter": false,
-    "registrierung": false,
-    "app": false,
-    "kauf": false,
-    "frage": false,
-    "social": false,
-    "taeglich": true,
-    "umfrage": false,
-    "kalender": true,
-    "werbung": false
-   },
-   "id": "25a5457ea74d",
    "neu_seit": "2026-12-11"
   },
   {
@@ -4258,30 +4378,6 @@
    "neu_seit": "2026-12-10"
   },
   {
-   "titel": "*NEU* Beherbergungsgutscheine bis 500 € für einen Urlaub in Ramsau bei Berchtesgaden",
-   "gewinn": "1x Beherbergungsgutschein über 500 €; 1x Beherbergungsgutschein über 300 €; 1x Beherbergungsgutschein über 200 €; 24x Tagespreis: Überraschungspreis der Marke Ramsau",
-   "wert": 2200.0,
-   "ende": "2026-12-24",
-   "link": "https://www.ramsau.de/advent",
-   "quelle": "myStipendium",
-   "anbieter": "",
-   "teilnahme": "Öffne das Türchen des Adventskalenders, beantworte die Tagesfrage richtig und sende deine Antwort ein. Pro Tag und Person ist eine Teilnahme möglich.",
-   "flags": {
-    "newsletter": false,
-    "registrierung": false,
-    "app": false,
-    "kauf": false,
-    "frage": true,
-    "social": false,
-    "taeglich": true,
-    "umfrage": false,
-    "kalender": true,
-    "werbung": false
-   },
-   "id": "71e5f7e33fbb",
-   "neu_seit": "2026-12-11"
-  },
-  {
    "titel": "Gewinne einen Skiurlaub im Mountain Luis Kaprun",
    "gewinn": "1x ein Winterurlaubspaket inkl. Skiurlaub (2 Nächte) für 2 Personen im Cozy Double Deluxe Zimmer inkl. Halbpension im Mountain Luis Kaprun in Österreich, 2-Tages-Skipass pro Person (Ski Alpin Card), 2 limitierte innocent Winter-Pulli-Sets mit Mütze; 8x 1 Set mit jeweils einem der limitierten innocen",
    "wert": 2170.0,
@@ -4352,6 +4448,30 @@
    },
    "id": "216e0904e300",
    "neu_seit": "2026-12-10"
+  },
+  {
+   "titel": "*NEU* Gewinne Beherbergungsgutscheine für einen Urlaub in Ramsau bei Berchtesgaden",
+   "gewinn": "1x Beherbergungsgutschein über 500 €; 1x Beherbergungsgutschein über 300 €; 1x Beherbergungsgutschein über 200 €; 24x Tagespreis: Überraschungspreis der Marke Ramsau",
+   "wert": 2000.0,
+   "ende": "2026-12-24",
+   "link": "https://www.ramsau.de/advent",
+   "quelle": "myStipendium",
+   "anbieter": "Ramsau Adventskalender Beherbergungsgutscheine 2026 - Gewinnspiel",
+   "teilnahme": "Öffne das Türchen des Adventskalenders, beantworte die Tagesfrage richtig und sende Deine Antwort ein. Pro Tag und Person ist eine Teilnahme möglich.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": true,
+    "social": false,
+    "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
+    "werbung": false
+   },
+   "id": "71e5f7e33fbb",
+   "neu_seit": "2026-12-11"
   },
   {
    "titel": "Gewinne eine Tennisreise für 2 Personen nach Kroatien",
@@ -4928,30 +5048,6 @@
    },
    "id": "2ab726b58a4c",
    "neu_seit": "2026-12-10"
-  },
-  {
-   "titel": "*NEU* 24 fantastische Reisen & Hotelaufenthalte im Falstaff Travel Adventskalender",
-   "gewinn": "1x Aufenthalt im Hotel Viertler (Tag 1); 1x Aufenthalt bei Avelina (Tag 2); 1x Reise/Aufenthalt (Tag 3); 1x Aufenthalt bei EH (Tag 4); 1x Aufenthalt bei DKL (Tag 5); 1x Aufenthalt im The Green (Tag 6); 1x Aufenthalt bei Zeitwert (Tag 7); 1x Reise/Aufenthalt (Tag 8); 1x Aufenthalt im Posthotel (Tag 9",
-   "wert": 1375.0,
-   "ende": "2026-12-24",
-   "link": "https://www.falstaff-travel.com/adventskalender",
-   "quelle": "myStipendium",
-   "anbieter": "",
-   "teilnahme": "Öffne täglich das Türchen im Adventskalender und nimm am jeweiligen Tagesgewinnspiel über das Teilnahmeformular teil.",
-   "flags": {
-    "newsletter": false,
-    "registrierung": false,
-    "app": false,
-    "kauf": false,
-    "frage": false,
-    "social": false,
-    "taeglich": true,
-    "umfrage": false,
-    "kalender": true,
-    "werbung": false
-   },
-   "id": "386309066dad",
-   "neu_seit": "2026-12-11"
   },
   {
    "titel": "Gewinne einen Langlaufurlaub in der Schweiz",
@@ -6418,30 +6514,6 @@
    "neu_seit": "2026-12-10"
   },
   {
-   "titel": "*NEU* 24 Tage Urlaubsglück: Auszeiten in aja Resorts und Überraschungen von A-ROSA, Urban Nature und HENRI",
-   "gewinn": "1x Urlaubsgutschein für aja Resorts; 1x Überraschung aus den Schwesterhotels A-ROSA, Urban Nature und HENRI",
-   "wert": 550.0,
-   "ende": "2026-12-24",
-   "link": "https://aja.de/gewinnspiele/adventskalender.html",
-   "quelle": "myStipendium",
-   "anbieter": "",
-   "teilnahme": "Öffne täglich das aktuelle Türchen im Adventskalender und nimm am jeweiligen Gewinnspiel teil.",
-   "flags": {
-    "newsletter": false,
-    "registrierung": false,
-    "app": false,
-    "kauf": false,
-    "frage": false,
-    "social": false,
-    "taeglich": true,
-    "umfrage": false,
-    "kalender": true,
-    "werbung": false
-   },
-   "id": "34f85eb6ea3d",
-   "neu_seit": "2026-12-11"
-  },
-  {
    "titel": "Gewinne drei Nächte in der Radio Bob! Butze",
    "gewinn": "1x 3 Übernachtungen für 2 Personen im Themenzimmer \"Radio Bob! Butze\" im Hotel Bretterbude in Büsum (SH)",
    "wert": 550.0,
@@ -6776,30 +6848,6 @@
    },
    "id": "f5a8dfcf9c54",
    "neu_seit": "2026-12-10"
-  },
-  {
-   "titel": "*NEU* 24 Tage Urlaubsglück: Hotelaufenthalte und Wellness-Auszeiten bei A-ROSA gewinnen",
-   "gewinn": "1x Hotelaufenthalt in einem A-ROSA Hotel; 1x Wellness-Gewinn bei A-ROSA; 1x Überraschungsgewinn aus den Schwesterhotels aja, Urban Nature und HENRI",
-   "wert": 445.0,
-   "ende": "2026-12-24",
-   "link": "https://arosahotels.de/gewinnspiele/adventskalender.html",
-   "quelle": "myStipendium",
-   "anbieter": "",
-   "teilnahme": "Öffne täglich das aktuelle Türchen im Adventskalender und nimm über das Teilnahmeformular teil.",
-   "flags": {
-    "newsletter": false,
-    "registrierung": false,
-    "app": false,
-    "kauf": false,
-    "frage": false,
-    "social": false,
-    "taeglich": true,
-    "umfrage": false,
-    "kalender": true,
-    "werbung": false
-   },
-   "id": "26ba70b42020",
-   "neu_seit": "2026-12-11"
   },
   {
    "titel": "*NEU* Täglich neue 96-Preise im Online-Adventskalender – heute 4 Tickets fürs Heimspiel gegen den 1. FC Magdeburg",
@@ -7714,30 +7762,6 @@
    "neu_seit": "2026-12-10"
   },
   {
-   "titel": "Gewinne einen Philips 55PUS8500/12 Fernseher",
-   "gewinn": "Ein Philips 55PUS8500/12 55\" 4K QLED Smart-TV",
-   "wert": null,
-   "ende": "2026-12-12",
-   "link": "https://www.medimax.de/adventsgewinnspiel",
-   "quelle": "Sparwelt",
-   "anbieter": "MEDIMAX Zentrale Electronic SE",
-   "teilnahme": ".",
-   "flags": {
-    "newsletter": false,
-    "registrierung": false,
-    "app": false,
-    "kauf": false,
-    "frage": false,
-    "social": false,
-    "taeglich": false,
-    "umfrage": false,
-    "kalender": false,
-    "werbung": false
-   },
-   "id": "b7a8ac50314b",
-   "neu_seit": "2026-12-11"
-  },
-  {
    "titel": "Krombacher Geschenkejagd - 500 spannende Gewinne warten auf dich",
    "gewinn": "5x Schlitten mit Krombacher Branding, 40x Weihnachtsgläser im 6er Pack, 155x Socken im Weihnachtsdesign, 100x Krombacher Frische-Fässchen, 200x Beanie mit Ex-Pokal Logo",
    "wert": null,
@@ -7808,54 +7832,6 @@
    },
    "id": "c5360d98a7c5",
    "neu_seit": "2026-12-10"
-  },
-  {
-   "titel": "*NEU* 24 fantastische Preise im Tessin und ein Special Prize im Adventskalender von Ascona-Locarno",
-   "gewinn": "1x Special Prize; 24x Tagespreis aus dem Adventskalender von Ascona-Locarno und Partnern",
-   "wert": null,
-   "ende": "2026-12-24",
-   "link": "https://www.ascona-locarno.com/de/campaigns/adventswettbewerb",
-   "quelle": "myStipendium",
-   "anbieter": "",
-   "teilnahme": "Besuche die Aktionsseite vom 1. bis 24. Dezember täglich und klicke auf das entsprechende Türchen.",
-   "flags": {
-    "newsletter": false,
-    "registrierung": false,
-    "app": false,
-    "kauf": false,
-    "frage": false,
-    "social": false,
-    "taeglich": true,
-    "umfrage": false,
-    "kalender": true,
-    "werbung": false
-   },
-   "id": "e68d688b1428",
-   "neu_seit": "2026-12-11"
-  },
-  {
-   "titel": "*NEU* Urlaubspreise aus Ostfriesland hinter 24 Türchen",
-   "gewinn": "1x Urlaubspreis aus Ostfriesland",
-   "wert": null,
-   "ende": "2026-12-24",
-   "link": "https://adventskalender.ostfriesland.travel/",
-   "quelle": "myStipendium",
-   "anbieter": "",
-   "teilnahme": "Öffne täglich das aktuelle Türchen im Online-Adventskalender und nimm über das Teilnahmeformular teil.",
-   "flags": {
-    "newsletter": false,
-    "registrierung": false,
-    "app": false,
-    "kauf": false,
-    "frage": false,
-    "social": false,
-    "taeglich": true,
-    "umfrage": false,
-    "kalender": true,
-    "werbung": false
-   },
-   "id": "06bcfebbe344",
-   "neu_seit": "2026-12-11"
   },
   {
    "titel": "*NEU* Täglich neue Überraschungen: Gewinne Produktpakete im Dr. Oetker-Adventskalender",
