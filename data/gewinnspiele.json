@@ -1,13 +1,13 @@
 {
- "stand": "2026-12-13T23:30+01:00",
+ "stand": "2026-12-14T08:22+01:00",
  "quellen": {
-  "https://www.sparwelt.de/gewinnspiele": 29,
-  "https://www.mystipendium.de/geld/kostenlose-gewinnspiele": 316,
+  "https://www.sparwelt.de/gewinnspiele": 28,
+  "https://www.mystipendium.de/geld/kostenlose-gewinnspiele": 310,
   "https://www.mystipendium.de/geld/adventskalender-gewinnspiele": 110,
-  "https://www.mystipendium.de/geld/gewinnspiele-heute": 20,
-  "https://www.mystipendium.de/geld/reise-gewinnen": 172
+  "https://www.mystipendium.de/geld/gewinnspiele-heute": 13,
+  "https://www.mystipendium.de/geld/reise-gewinnen": 171
  },
- "anzahl": 333,
+ "anzahl": 326,
  "gewinnspiele": [
   {
    "titel": "10.000x 50 € REWE Bonus-Guthaben im Adventskalender der REWE App",
@@ -202,7 +202,7 @@
    "neu_seit": "2026-12-10"
   },
   {
-   "titel": "*NEU* Gewinne ein E-Bike, iPhone Duo, Hotelaufenthalt, Tickets u.v.m.",
+   "titel": "Gewinne ein E-Bike, iPhone Duo, Hotelaufenthalt, Tickets u.v.m.",
    "gewinn": "1x E-Bike Viator 6.8i Ultimate von Fischer; 2x iPhone Duo 256 GB; 1x 9000X AbsoluteCare Pro Wäschetrockner; 5x Broil King Crown 420 Gasgrill; 1x Set aus zwei Uhren und Uhrenbewegern von Botta; 2x Weinkühlschrank von Amica; 6x 2 Tickets für das Erfolgsmusical Disneys Der König der Löwen am 03.04.2027",
    "wert": 100000.0,
    "ende": "2026-12-24",
@@ -322,7 +322,7 @@
    "neu_seit": "2026-12-11"
   },
   {
-   "titel": "*NEU* Gewinne einen Cupra Raval oder ein smart #2 im Gesamtwert von 70.000 €",
+   "titel": "Gewinne einen Cupra Raval oder ein smart #2 im Gesamtwert von 70.000 €",
    "gewinn": "1x Cupra Raval im Wert von 45.250 €; 1x smart #2 im Wert von 24.490 €",
    "wert": 70000.0,
    "ende": "2027-02-28",
@@ -512,30 +512,6 @@
    },
    "id": "436da6688ac2",
    "neu_seit": "2026-12-10"
-  },
-  {
-   "titel": "*NEU* Gewinne einen BMW iX1 eDrive20",
-   "gewinn": "1x BMW iX1 eDrive20",
-   "wert": 49000.0,
-   "ende": "2026-12-13",
-   "link": "https://www.aktion-mensch.de/lotterie/dein-gewinn",
-   "quelle": "myStipendium",
-   "anbieter": "Aktion Mensch Weihnachtsziehung 2026 - Gewinnspiel",
-   "teilnahme": "Kaufe ein Glückslos, um an einem Gewinnspiel teilzunehmen.",
-   "flags": {
-    "newsletter": false,
-    "registrierung": false,
-    "app": false,
-    "kauf": true,
-    "frage": false,
-    "social": false,
-    "taeglich": false,
-    "umfrage": false,
-    "kalender": false,
-    "werbung": false
-   },
-   "id": "a7bc415a66ba",
-   "neu_seit": "2026-12-12"
   },
   {
    "titel": "Gewinne 45.000 € Staffelpreis bei \"The Taste 2026\"",
@@ -1186,7 +1162,7 @@
    "neu_seit": "2026-12-10"
   },
   {
-   "titel": "*NEU* Gewinne Hotelübernachtungen, Genusstour, Dinner beim Koch des Jahres u.v.m. im GaultMillau Adventskalender",
+   "titel": "Gewinne Hotelübernachtungen, Genusstour, Dinner beim Koch des Jahres u.v.m. im GaultMillau Adventskalender",
    "gewinn": "25x wechselnde Preise (Luxushotelaufenthalte, Gourmet-Dinner und Gutscheine)",
    "wert": 20000.0,
    "ende": "2026-12-25",
@@ -1234,7 +1210,7 @@
    "neu_seit": "2026-12-10"
   },
   {
-   "titel": "*NEU* Gewinne ein Bike u.v.m. im Adventskalender von Rick Zabel",
+   "titel": "Gewinne ein Bike u.v.m. im Adventskalender von Rick Zabel",
    "gewinn": "24x wechselnde Preise (z.B. Fahrräder, Reisekoffer, Gutscheine)",
    "wert": 20000.0,
    "ende": "2026-12-31",
@@ -1279,30 +1255,6 @@
     "werbung": true
    },
    "id": "58d2316e35f9",
-   "neu_seit": "2026-12-10"
-  },
-  {
-   "titel": "Gewinne einen Fiat 500E",
-   "gewinn": "Ein Fiat 500E",
-   "wert": 19990.0,
-   "ende": "2026-12-13",
-   "link": "https://www.ferrero-handzettel.de/netto-mon-cheri",
-   "quelle": "Sparwelt",
-   "anbieter": "Ferrero Deutschland GmbH",
-   "teilnahme": "Fülle das Teilnahmeformular mit deinen Kontaktdaten (Name, E-Mail-Adresse, Geburtsdatum, Postleitzahl) aus und klicke auf \"Senden\".",
-   "flags": {
-    "newsletter": false,
-    "registrierung": false,
-    "app": false,
-    "kauf": false,
-    "frage": false,
-    "social": false,
-    "taeglich": false,
-    "umfrage": false,
-    "kalender": false,
-    "werbung": false
-   },
-   "id": "e412236f689e",
    "neu_seit": "2026-12-10"
   },
   {
@@ -1378,7 +1330,7 @@
    "neu_seit": "2026-12-11"
   },
   {
-   "titel": "*NEU* Gewinne Preise aus der Welt von Beauty, Fashion, Schmuck, Uhren, Technik und Interior sowie luxuriöse Hotel-Auszeiten",
+   "titel": "Gewinne Preise aus der Welt von Beauty, Fashion, Schmuck, Uhren, Technik und Interior sowie luxuriöse Hotel-Auszeiten",
    "gewinn": "25x wechselnde Tagespreise (z.B. High-Tech-Gadgets, Beauty-Produkten, Accessoires, Fashion-Pieces, Interior-Highlights und Ferien-Weekends in Top-Hotels)",
    "wert": 16000.0,
    "ende": "2026-12-25",
@@ -1424,30 +1376,6 @@
    },
    "id": "3600b1377aa8",
    "neu_seit": "2026-12-11"
-  },
-  {
-   "titel": "Gewinne exklusive Mittelmeer-Kreuzfahrt für zwei Personen",
-   "gewinn": "1x Mittelmeer-Kreuzfahrt mit Silversea für zwei Personen inkl. luxuriöser Suite",
-   "wert": 15000.0,
-   "ende": "2026-12-13",
-   "link": "https://www.klassikradio.de/gewinnspiele/silversea/",
-   "quelle": "myStipendium",
-   "anbieter": "Klassik Radio Silversea Mittelmeer-Kreuzfahrt 2026 - Gewinnspiel",
-   "teilnahme": "Fülle das Teilnahmeformular auf der Aktionsseite von Klassik Radio aus.",
-   "flags": {
-    "newsletter": false,
-    "registrierung": false,
-    "app": false,
-    "kauf": false,
-    "frage": false,
-    "social": false,
-    "taeglich": false,
-    "umfrage": false,
-    "kalender": false,
-    "werbung": false
-   },
-   "id": "f444c8e182bd",
-   "neu_seit": "2026-12-10"
   },
   {
    "titel": "Gewinne einen Xiaomi Instant Photo Printer, PlayStation 5 Slim Digital u.v.m.",
@@ -1498,7 +1426,7 @@
    "neu_seit": "2026-12-10"
   },
   {
-   "titel": "*NEU* Gewinne täglich eine kurze Reise im Reisen Aktuell Adventskalender",
+   "titel": "Gewinne täglich eine kurze Reise im Reisen Aktuell Adventskalender",
    "gewinn": "1x eine Flugreise Ischia und Amalfiküste 8 Tage für 2 Personen im Wert von 3.158 €; 23x eine Kurzreise für 2 Personen",
    "wert": 15000.0,
    "ende": "2026-12-24",
@@ -1522,7 +1450,7 @@
    "neu_seit": "2026-12-10"
   },
   {
-   "titel": "*NEU* Gewinne ein Scott Sweep E-Bike und täglich wechselnde Preise im Eltern Adventskalender",
+   "titel": "Gewinne ein Scott Sweep E-Bike und täglich wechselnde Preise im Eltern Adventskalender",
    "gewinn": "1x Scott Sweep E-Bike im Wert von 2.599 €; 24x wechselnder Tagespreis hinter den Türchen (z.B. Kurzaufenthalte, Konzertkarten, Gutscheine)",
    "wert": 15000.0,
    "ende": "2026-12-24",
@@ -1834,7 +1762,7 @@
    "neu_seit": "2026-12-10"
   },
   {
-   "titel": "*NEU* Gewinne ein E-Bike, Kaffeevollautomat, Tickets u.v.m.",
+   "titel": "Gewinne ein E-Bike, Kaffeevollautomat, Tickets u.v.m.",
    "gewinn": "1x E-Bike gesponsert von \"Deister Bike Stadthagen\" im Wert von 8.000 €; 1x Kaffeevollautomat im Wert von 1.000 €; 1x VIP-Tickets für ein Heimspiel Eintracht Frankfurt im Wert von 540 €; weitere Preise",
    "wert": 12000.0,
    "ende": "2026-12-24",
@@ -2650,30 +2578,6 @@
    "neu_seit": "2026-12-11"
   },
   {
-   "titel": "Gewinne einen VW ID.3 Neo",
-   "gewinn": "1x VW ID.3 Neo",
-   "wert": 7000.0,
-   "ende": "2026-12-13",
-   "link": "https://www.ferrero-handzettel.de/edeka-nordbayern-mon-cheri",
-   "quelle": "myStipendium",
-   "anbieter": "Ferrero VW ID.3 Neo 2026 - Gewinnspiel",
-   "teilnahme": "Fülle das Teilnahmeformular aus.",
-   "flags": {
-    "newsletter": false,
-    "registrierung": false,
-    "app": false,
-    "kauf": false,
-    "frage": false,
-    "social": false,
-    "taeglich": false,
-    "umfrage": false,
-    "kalender": false,
-    "werbung": false
-   },
-   "id": "9cc971959280",
-   "neu_seit": "2026-12-10"
-  },
-  {
    "titel": "Gewinne Outdoor-Preise: Ausrüstung, Gutscheine und Reisen in die Berge",
    "gewinn": "1x Reise in die Berge; 1x Outdoor-Ausrüstung für Winter und Sommer (vom Bergschuh bis zum Rucksack); 1x Gutscheine aus dem Bergsport-, Wander- und Outdoor-Bereich",
    "wert": 7000.0,
@@ -3226,7 +3130,7 @@
    "neu_seit": "2026-12-10"
   },
   {
-   "titel": "*NEU* Gewinne eine Wellness-Flusskreuzfahrt und andere Preise rund um das Thema Kreuzfahrten",
+   "titel": "Gewinne eine Wellness-Flusskreuzfahrt und andere Preise rund um das Thema Kreuzfahrten",
    "gewinn": "1x eine Wellness-Flusskreuzfahrt mit der VIVA ONE von VIVA Cruises ab/bis Frankfurt; 25x Preise rund um das Thema Kreuzfahrten (z.B. Fan-Sets von Holland America Line mit einem Schiffsmodell der Nieuw Statendam oder Wellness-Sets mit hochwertigen Pflegeprodukten)",
    "wert": 5000.0,
    "ende": "2026-12-24",
@@ -3250,7 +3154,7 @@
    "neu_seit": "2026-12-10"
   },
   {
-   "titel": "*NEU* Gewinne einen Wohlfühlurlaub und Preise aus dem Bereich Duft, Pflege oder Make-up im Alina Adventskalender",
+   "titel": "Gewinne einen Wohlfühlurlaub und Preise aus dem Bereich Duft, Pflege oder Make-up im Alina Adventskalender",
    "gewinn": "1x Wohlfühlurlaub für 2 Personen (3 Nächte) inkl. Halbpension im Thermenhotel PuchasPLUS Stegersbach oder im PuchasPLUS Resort Kukmirn – Adults Only; 23x tägliche Preise aus dem Bereich Duft, Pflege oder Make-up",
    "wert": 5000.0,
    "ende": "2026-12-24",
@@ -4042,7 +3946,7 @@
    "neu_seit": "2026-12-10"
   },
   {
-   "titel": "*NEU* Gewinne tägliche Preise rund um Wellness, Genuss und echte Auszeit-Momente",
+   "titel": "Gewinne tägliche Preise rund um Wellness, Genuss und echte Auszeit-Momente",
    "gewinn": "24x Preise rund um Wellness, Genuss und echte Auszeit",
    "wert": 3000.0,
    "ende": "2026-12-24",
@@ -4183,30 +4087,6 @@
     "werbung": true
    },
    "id": "3a08360660e2",
-   "neu_seit": "2026-12-10"
-  },
-  {
-   "titel": "Gewinne ein Coopop E-Bike im Wert von 2990 €",
-   "gewinn": "1x Coopop SG",
-   "wert": 2990.0,
-   "ende": "2026-12-13",
-   "link": "https://coopop.bike/en/pages/gewinnspiel",
-   "quelle": "myStipendium",
-   "anbieter": "Coopop Bike 2026 - Gewinnspiel",
-   "teilnahme": "Abonniere Newsletter für gratis Gewinnspiel-Teilnahme.",
-   "flags": {
-    "newsletter": true,
-    "registrierung": false,
-    "app": false,
-    "kauf": false,
-    "frage": false,
-    "social": false,
-    "taeglich": false,
-    "umfrage": false,
-    "kalender": false,
-    "werbung": false
-   },
-   "id": "2b30950b0b8a",
    "neu_seit": "2026-12-10"
   },
   {
@@ -5119,30 +4999,6 @@
     "werbung": false
    },
    "id": "5ba3128e5a88",
-   "neu_seit": "2026-12-10"
-  },
-  {
-   "titel": "Gewinne ein Apple iPhone 18 Pro",
-   "gewinn": "1x Apple iPhone 18 Pro; 1x Bosch IXO Akkuschrauber (monatlich)",
-   "wert": 1500.0,
-   "ende": "2026-12-13",
-   "link": "https://www.homeplaza.de/gewinnspiele/apple-iphone-18schwarz/mn_48889",
-   "quelle": "myStipendium",
-   "anbieter": "homeplaza Apple iPhone 18 Pro 09.2026 - Gewinnspiel",
-   "teilnahme": "Beantworte 6 Fragen und abonniere Newsletter. Zur Erhöhung Deiner Gewinnchancen kannst Du täglich erneut mitspielen.",
-   "flags": {
-    "newsletter": true,
-    "registrierung": false,
-    "app": false,
-    "kauf": false,
-    "frage": true,
-    "social": false,
-    "taeglich": true,
-    "umfrage": false,
-    "kalender": false,
-    "werbung": false
-   },
-   "id": "9632b36ebad0",
    "neu_seit": "2026-12-10"
   },
   {
@@ -6224,30 +6080,6 @@
    },
    "id": "ac71c165e321",
    "neu_seit": "2026-12-10"
-  },
-  {
-   "titel": "*NEU* Gewinne ein langes Wochenende im Premium‑E‑Auto",
-   "gewinn": "1x ein langes Wochenende hinter dem Steuer eines Premium-Elektroautos von Octopus Electric Vehicles",
-   "wert": 900.0,
-   "ende": "2026-12-13",
-   "link": "https://octopusenergy.de/octo-city",
-   "quelle": "myStipendium",
-   "anbieter": "Octopus Energy Wochenende im Premium‑E‑Auto 2026 - Gewinnspiel",
-   "teilnahme": "Fülle das Teilnahmeformular aus. Teilnahmeberechtigt sind alle natürlichen Personen, die mindestens 25 Jahre alt sind und seit 5 Jahren im Besitz eines gültigen deutschen Führerscheins Klasse B sind.",
-   "flags": {
-    "newsletter": false,
-    "registrierung": false,
-    "app": false,
-    "kauf": false,
-    "frage": false,
-    "social": false,
-    "taeglich": false,
-    "umfrage": false,
-    "kalender": false,
-    "werbung": false
-   },
-   "id": "4a192f4ca4b9",
-   "neu_seit": "2026-12-11"
   },
   {
    "titel": "Gewinne 7 Übernachtungen im Cocoon München Hotel Theresienwiese",
