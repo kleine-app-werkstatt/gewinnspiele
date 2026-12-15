@@ -1,7 +1,7 @@
 {
- "stand": "2026-12-15T12:01+01:00",
+ "stand": "2026-12-15T16:06+01:00",
  "quellen": {
-  "https://www.sparwelt.de/gewinnspiele": 27,
+  "https://www.sparwelt.de/gewinnspiele": 28,
   "https://www.mystipendium.de/geld/kostenlose-gewinnspiele": 301,
   "https://www.mystipendium.de/geld/adventskalender-gewinnspiele": 108,
   "https://www.mystipendium.de/geld/gewinnspiele-heute": 7,
@@ -394,14 +394,14 @@
    "neu_seit": "2026-12-10"
   },
   {
-   "titel": "Gewinne einen Mercedes-Benz CLA Shooting Brake u.v.m.",
-   "gewinn": "Mercedes-Benz CLA Shooting Brake; Apple iPhone 17 Pro; Sony PlayStation 5; Urlaub im Winterchalet; 24 Tage, 24 Preise: hinter jedem Türchen ein neuer Gewinn",
+   "titel": "Kaufland Adventskalender 2026 Gewinnspiel gratis",
+   "gewinn": "Hinter jedem Türchen verbirgt sich ein toller Sofortgewinn, u.a. ein Mercedes-Benz CLA Shooting Brake, Apple iPhones 17 Pro und Sony PlayStations 5",
    "wert": 50000.0,
    "ende": "2026-12-24",
    "link": "https://filiale.kaufland.de/highlights/adventskalender.html",
-   "quelle": "myStipendium",
-   "anbieter": "Kaufland Adventskalender Polarlicht-Reise 2026 - Gewinnspiel",
-   "teilnahme": "Öffne täglich das aktuelle Türchen im Kaufland-Adventskalender, fülle das Teilnahmeformular aus und schicke es ab. Mit der Nummer deiner Kaufland Card XTRA verdoppelst du deine Gewinnchance. Die Teilnahme ist kostenlos.",
+   "quelle": "Sparwelt",
+   "anbieter": "Kaufland Dienstleistung GmbH & Co. KG",
+   "teilnahme": "Und noch etwas: Nach einer Teilnahme erhältst du sofort einen Link zu 24 ausgefallenen Rezeptideen für Weihnachtsgebäck.",
    "flags": {
     "newsletter": false,
     "registrierung": false,
