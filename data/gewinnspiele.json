@@ -1,13 +1,13 @@
 {
- "stand": "2026-12-14T23:36+01:00",
+ "stand": "2026-12-15T08:02+01:00",
  "quellen": {
-  "https://www.sparwelt.de/gewinnspiele": 28,
-  "https://www.mystipendium.de/geld/kostenlose-gewinnspiele": 310,
-  "https://www.mystipendium.de/geld/adventskalender-gewinnspiele": 110,
+  "https://www.sparwelt.de/gewinnspiele": 27,
+  "https://www.mystipendium.de/geld/kostenlose-gewinnspiele": 308,
+  "https://www.mystipendium.de/geld/adventskalender-gewinnspiele": 108,
   "https://www.mystipendium.de/geld/gewinnspiele-heute": 15,
   "https://www.mystipendium.de/geld/reise-gewinnen": 171
  },
- "anzahl": 326,
+ "anzahl": 320,
  "gewinnspiele": [
   {
    "titel": "10.000x 50 € REWE Bonus-Guthaben im Adventskalender der REWE App",
@@ -343,30 +343,6 @@
     "werbung": false
    },
    "id": "05e007ca0258",
-   "neu_seit": "2026-12-10"
-  },
-  {
-   "titel": "Gewinne ein E-Auto und Reisegutscheine",
-   "gewinn": "1x ein elektrischer Mercedes im Wert von über 53.000 €; 12x ADAC Reisegutschein im Wert von 1000 €",
-   "wert": 65000.0,
-   "ende": "2026-12-14",
-   "link": "https://www.adac.de/der-adac/newsletter/abonnement/",
-   "quelle": "myStipendium",
-   "anbieter": "ADAC Newsletter 2026 - Gewinnspiel",
-   "teilnahme": "Abonniere Newsletter für gratis Gewinnspiel-Teilnahme.",
-   "flags": {
-    "newsletter": true,
-    "registrierung": false,
-    "app": false,
-    "kauf": false,
-    "frage": false,
-    "social": false,
-    "taeglich": false,
-    "umfrage": false,
-    "kalender": false,
-    "werbung": false
-   },
-   "id": "5af17960e860",
    "neu_seit": "2026-12-10"
   },
   {
@@ -751,30 +727,6 @@
     "werbung": false
    },
    "id": "918d17814cbc",
-   "neu_seit": "2026-12-10"
-  },
-  {
-   "titel": "Gewinne VW T-Roc",
-   "gewinn": "1x VW T-Roc (Neuwagen)",
-   "wert": 30995.0,
-   "ende": "2026-12-14",
-   "link": "https://www.mystipendium.de/goto/gewinnarena.de/sonderaktion-weihnachten-1412-2-hauptpreis-vw-troc-trend-11-26?sub1=kostenlose-gewinnspiele",
-   "quelle": "myStipendium",
-   "anbieter": "Gewinnarena Adventskalender VW T-Roc 2026 - Gewinnspiel",
-   "teilnahme": "Registriere Dich kostenlos online mit wenigen Klicks.",
-   "flags": {
-    "newsletter": false,
-    "registrierung": true,
-    "app": false,
-    "kauf": false,
-    "frage": false,
-    "social": false,
-    "taeglich": true,
-    "umfrage": false,
-    "kalender": true,
-    "werbung": true
-   },
-   "id": "3dbba87891cb",
    "neu_seit": "2026-12-10"
   },
   {
@@ -1712,30 +1664,6 @@
    },
    "id": "a93d6aa3a73f",
    "neu_seit": "2026-12-10"
-  },
-  {
-   "titel": "Gewinne ein Amflow PX Carbon PRO E-Bike und weitere Preise für Bike-Fans",
-   "gewinn": "1x Hauptgewinn: Amflow PX Carbon PRO im Wert von 9.999 €; 24x weitere Preise für Bike-Fans (z.B. Vaude CityGo Bike 23 II Rucksack, Rennradsattel, Smart Helm)",
-   "wert": 12500.0,
-   "ende": "2026-12-24",
-   "link": "https://ekone.de/adventskalender/",
-   "quelle": "myStipendium",
-   "anbieter": "ekone Adventskalender 2026 - Gewinnspiel",
-   "teilnahme": "Öffne das jeweilige Türchen und fülle das Gewinnspiel-Formular aus.",
-   "flags": {
-    "newsletter": false,
-    "registrierung": false,
-    "app": false,
-    "kauf": false,
-    "frage": false,
-    "social": false,
-    "taeglich": true,
-    "umfrage": false,
-    "kalender": true,
-    "werbung": false
-   },
-   "id": "38d6fac66826",
-   "neu_seit": "2026-12-11"
   },
   {
    "titel": "Gewinne eine Ducati Desmo450 MX im Wert von 12.490 €",
@@ -2815,30 +2743,6 @@
     "werbung": false
    },
    "id": "9b3ba363a6c7",
-   "neu_seit": "2026-12-10"
-  },
-  {
-   "titel": "Gewinne einen von 38 Preisen im Gesamtwert von rund 6.000 €",
-   "gewinn": "Reisen (u.a. eine Nacht im Blockhaushotel und eine Reise mit drei Übernachtungen); Technikpreise (u.a. Wasserkocher, Fensterreinigungsroboter,; andere Sachpreise (u.a. Feuerstelle für den Garten, SodaStream Ultimate Multi-Drink, Wäschekorb von Joseph Joseph, Pflanzgefäße von Scheurich)",
-   "wert": 6000.0,
-   "ende": "2026-12-24",
-   "link": "https://www.zuhause3.de/adventskalender",
-   "quelle": "myStipendium",
-   "anbieter": "mein schönes zuhause Adventskalender 2026 - Gewinnspiel",
-   "teilnahme": "Öffne täglich das Türchen des Tages im Adventskalender von mein schönes zuhause und fülle das Teilnahmeformular bis 23:59 Uhr desselben Tages aus. Die Teilnahme ist kostenlos.",
-   "flags": {
-    "newsletter": false,
-    "registrierung": false,
-    "app": false,
-    "kauf": false,
-    "frage": false,
-    "social": false,
-    "taeglich": true,
-    "umfrage": false,
-    "kalender": true,
-    "werbung": false
-   },
-   "id": "144b25295a5d",
    "neu_seit": "2026-12-10"
   },
   {
@@ -6706,30 +6610,6 @@
    "neu_seit": "2026-12-11"
   },
   {
-   "titel": "Gewinne 2 Übernachtungen im Sporthotel zum Hohen Eimberg in Willingen",
-   "gewinn": "2x 2 Übernachtungen im Doppelzimmer inkl. Verwöhn-Frühstücksbuffet, kalt-warmem Dinnerbuffet, Bademantel und Wellnessbereich",
-   "wert": 556.0,
-   "ende": "2026-12-14",
-   "link": "https://www.wir-leben-outdoor.de/gewinnspiele/eimberg-ubernachtungen/",
-   "quelle": "myStipendium",
-   "anbieter": "wir leben outdoor Wellness-Übernachtungen 2026 - Gewinnspiel",
-   "teilnahme": "Fülle Teilnahmeformular aus.",
-   "flags": {
-    "newsletter": false,
-    "registrierung": false,
-    "app": false,
-    "kauf": false,
-    "frage": false,
-    "social": false,
-    "taeglich": false,
-    "umfrage": false,
-    "kalender": false,
-    "werbung": false
-   },
-   "id": "c12a16eb1fd8",
-   "neu_seit": "2026-12-10"
-  },
-  {
    "titel": "Gewinne 24 kreative Tagespreise rund ums Nähen, Stricken, Häkeln und Basteln",
    "gewinn": "24x Tagesgewinn rund ums Nähen, Stricken, Häkeln und Basteln (Kreativsets, Material und Gutscheine)",
    "wert": 555.0,
@@ -7471,30 +7351,6 @@
     "werbung": false
    },
    "id": "4c0f4683811f",
-   "neu_seit": "2026-12-10"
-  },
-  {
-   "titel": "Gewinne eine von vier bellaflora Geschenkkarten im Wert von je 50 €",
-   "gewinn": "4x bellaflora Geschenkkarte im Wert von 50 €",
-   "wert": 200.0,
-   "ende": "2026-12-14",
-   "link": "https://www.woman.at/gewinnspiele/bellaflora-geschenkkarte-gewinnen",
-   "quelle": "myStipendium",
-   "anbieter": "Woman bellaflora Geschenkkarte 2026 - Gewinnspiel",
-   "teilnahme": "Fülle die Teilnahmeformular aus.",
-   "flags": {
-    "newsletter": false,
-    "registrierung": false,
-    "app": false,
-    "kauf": false,
-    "frage": false,
-    "social": false,
-    "taeglich": false,
-    "umfrage": false,
-    "kalender": false,
-    "werbung": false
-   },
-   "id": "6d5b89191320",
    "neu_seit": "2026-12-10"
   },
   {
