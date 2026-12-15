@@ -1,13 +1,13 @@
 {
- "stand": "2026-12-15T08:02+01:00",
+ "stand": "2026-12-15T12:01+01:00",
  "quellen": {
   "https://www.sparwelt.de/gewinnspiele": 27,
-  "https://www.mystipendium.de/geld/kostenlose-gewinnspiele": 308,
+  "https://www.mystipendium.de/geld/kostenlose-gewinnspiele": 301,
   "https://www.mystipendium.de/geld/adventskalender-gewinnspiele": 108,
-  "https://www.mystipendium.de/geld/gewinnspiele-heute": 15,
-  "https://www.mystipendium.de/geld/reise-gewinnen": 171
+  "https://www.mystipendium.de/geld/gewinnspiele-heute": 7,
+  "https://www.mystipendium.de/geld/reise-gewinnen": 169
  },
- "anzahl": 320,
+ "anzahl": 317,
  "gewinnspiele": [
   {
    "titel": "10.000x 50 € REWE Bonus-Guthaben im Adventskalender der REWE App",
@@ -466,30 +466,6 @@
    "neu_seit": "2026-12-10"
   },
   {
-   "titel": "Gewinne Citroen C3 Turbo 100 S&S You, Peugeot 208 Hybrid 110 e-DSC, E-SUV Bike u.v.m.",
-   "gewinn": "1x Citroen C3 Turbo 100 S&S You; 1x Peugeot 208 Hybrid 110 e-DSC; 1x Löckenhoff 1-Rad; 1x Menzel & Woelke OKA-EasyUP 160 x 80 cm; 1x V8 Fitness Jahres-Abo für 2 Personen; 1x Menzen & Woelke Swopper mit Gleitern im Wert von 689 Euro; 1x Oakley Meta Vanguard Prizm im Wert von 549 Euro; 1x Möbel Wiemer",
-   "wert": 49400.0,
-   "ende": null,
-   "link": "https://weihnachtsraetsel.soester-anzeiger.de/",
-   "quelle": "myStipendium",
-   "anbieter": "Soester-Anzeiger Weihnachtsrätsel 2026 - Gewinnspiel",
-   "teilnahme": "Löse vier Teile des Weihnachtsrätsels und fülle anschließend das Teilnahmeformular aus. Teil eins erscheint am 19.11.2026, Teil zwei erscheint am 26.11.2026, Teil drei am 03.12.2026 und Teil vier am 10.03.2026. Teilnahmeschluss ist jeweils der Montag nach Erscheinungstermin.",
-   "flags": {
-    "newsletter": false,
-    "registrierung": false,
-    "app": false,
-    "kauf": false,
-    "frage": true,
-    "social": false,
-    "taeglich": false,
-    "umfrage": false,
-    "kalender": false,
-    "werbung": false
-   },
-   "id": "436da6688ac2",
-   "neu_seit": "2026-12-10"
-  },
-  {
    "titel": "Gewinne 45.000 € Staffelpreis bei \"The Taste 2026\"",
    "gewinn": "1x 45.000 € (zur Verfügung gestellt von alltours)",
    "wert": 45000.0,
@@ -634,30 +610,6 @@
    "neu_seit": "2026-12-10"
   },
   {
-   "titel": "Gewinne Suzuki Swift, ein Wochenende mit Kia EV6,",
-   "gewinn": "1x Suzuki Swift 1.2 Duales Hybrid Comfort+ im Wert von 24.360 €; 1x Head Supershape Magnum Ski mit Bindung im Wert von 1.200 €; 1x Wochenende mit einem Kia EV6 inklusive Werkstattgutschein im Wert von 1.000 €; 1x Gasgrill Kansas II Pro 3 SIK Turbo im Wert von 659 €; 1x Kosmetikbehandlung für Gesicht",
-   "wert": 33000.0,
-   "ende": null,
-   "link": "https://weihnachtsraetsel.come-on.de/",
-   "quelle": "myStipendium",
-   "anbieter": "Come-on Weihnachtsrätsel 2026 - Gewinnspiel",
-   "teilnahme": "Löse vier Teile des Weihnachtsrätsels und fülle anschließend das Teilnahmeformular aus. Teil eins erscheint am 19.11.2026, Teil zwei erscheint am 26.11.2026, Teil drei am 03.12.2026 und Teil vier am 10.03.2026. Teilnahmeschluss ist jeweils der Montag nach Erscheinungstermin.",
-   "flags": {
-    "newsletter": false,
-    "registrierung": false,
-    "app": false,
-    "kauf": false,
-    "frage": true,
-    "social": false,
-    "taeglich": false,
-    "umfrage": false,
-    "kalender": false,
-    "werbung": false
-   },
-   "id": "f7d45ad284e5",
-   "neu_seit": "2026-12-10"
-  },
-  {
    "titel": "Adventskalender von bild.de: 10.000 € in bar von ATU gewinnen",
    "gewinn": "Hauptgewinn: 10.000 € in bar von ATU; Tagespreise: Segway, Nintendo, Teufel, Metz, Emirates Holidays, Jacob Jensen, ECOVACS, Sennheiser und vieles mehr; Garantiert: 20-€-Gutschein von Lidl Reisen & Experiences ab zehn Losen",
    "wert": 32500.0,
@@ -751,30 +703,6 @@
     "werbung": true
    },
    "id": "c71528764035",
-   "neu_seit": "2026-12-10"
-  },
-  {
-   "titel": "Gewinne Kia Picanto Vision 1.0 MT u.v.m.",
-   "gewinn": "1x Kia Picanto Vision 1.0 MT im Wert von 16.065 €; 1x Wertgutschein für eine Photovoltaikanlage im Wert von 1.000 €; 1x Original-Farbserigrafie von Otmar Alt im Wert von 980 €; 1x Vital Sports 12-Monats-Mitgliedschaft im Wert von 660 €; 1xFotoshooting inkl. Bilder im Wert von 550 €; 1x Startkapital ",
-   "wert": 30000.0,
-   "ende": null,
-   "link": "https://weihnachtsraetsel.wa.de/",
-   "quelle": "myStipendium",
-   "anbieter": "WA Weihnachtsrätsel 2026 - Gewinnspiel",
-   "teilnahme": "Löse vier Teile des Weihnachtsrätsels und fülle anschließend das Teilnahmeformular aus. Teil eins erscheint am 19.11.2026, Teil zwei erscheint am 26.11.2026, Teil drei am 03.12.2026 und Teil vier am 10.03.2026. Teilnahmeschluss ist jeweils der Montag nach Erscheinungstermin.",
-   "flags": {
-    "newsletter": false,
-    "registrierung": true,
-    "app": false,
-    "kauf": false,
-    "frage": true,
-    "social": false,
-    "taeglich": false,
-    "umfrage": false,
-    "kalender": false,
-    "werbung": false
-   },
-   "id": "050569dd6701",
    "neu_seit": "2026-12-10"
   },
   {
