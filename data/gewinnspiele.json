@@ -1,13 +1,13 @@
 {
- "stand": "2026-12-15T23:39+01:00",
+ "stand": "2026-12-16T06:57+01:00",
  "quellen": {
-  "https://www.sparwelt.de/gewinnspiele": 28,
+  "https://www.sparwelt.de/gewinnspiele": 27,
   "https://www.mystipendium.de/geld/kostenlose-gewinnspiele": 301,
   "https://www.mystipendium.de/geld/adventskalender-gewinnspiele": 108,
   "https://www.mystipendium.de/geld/gewinnspiele-heute": 8,
   "https://www.mystipendium.de/geld/reise-gewinnen": 169
  },
- "anzahl": 317,
+ "anzahl": 312,
  "gewinnspiele": [
   {
    "titel": "10.000x 50 € REWE Bonus-Guthaben im Adventskalender der REWE App",
@@ -895,30 +895,6 @@
     "werbung": false
    },
    "id": "b21651ddd7b4",
-   "neu_seit": "2026-12-10"
-  },
-  {
-   "titel": "Gewinne ein Super Bowl LXI-Erlebnis für zwei Personen",
-   "gewinn": "1x eine Übernachtung im Super Bowl LXI Stadium, umgestaltet zu einem Marriott Bonvoy Hotelzimmer (13. Februar 2027), 2 Tickets für den Super Bowl LXI; 4 Tage und 3 Nächte im Raum Los Angeles (12. Februar 2027 – 15. Februar 2027), Hin- und Rückflug für zwei Personen ab dem Heimatflughafen des Gewinne",
-   "wert": 24500.0,
-   "ende": "2026-12-15",
-   "link": "https://www.joinmarriottbonvoy.com/superbowlsleepoversuite/DE/",
-   "quelle": "myStipendium",
-   "anbieter": "Marriott Bonvoy Super Bowl LXI 2026 - Gewinnspiel",
-   "teilnahme": "Melde Dich für Marriott Bonvoy-Programm an und logge Dich mit Deinem Account ein, um am Gewinnspiel teilzunehmen.",
-   "flags": {
-    "newsletter": false,
-    "registrierung": true,
-    "app": false,
-    "kauf": false,
-    "frage": false,
-    "social": false,
-    "taeglich": false,
-    "umfrage": false,
-    "kalender": false,
-    "werbung": false
-   },
-   "id": "778e663fad29",
    "neu_seit": "2026-12-10"
   },
   {
@@ -2722,30 +2698,6 @@
    "neu_seit": "2026-12-10"
   },
   {
-   "titel": "Gewinne einen Hotel-Gutscheine im Wert von bis zu 1000 €",
-   "gewinn": "1x Mondi-Gutschein über 1000 €; 5x Mondi-Gutschein über 500 €; 10x Mondi-Gutschein über 200 €",
-   "wert": 5500.0,
-   "ende": "2026-12-15",
-   "link": "https://www.mondihotels.com/de/newsletter/",
-   "quelle": "myStipendium",
-   "anbieter": "Mondi Hotels und Resorts 2026 - Gewinnspiel",
-   "teilnahme": "Abonniere Mondi-Newsletter für gratis Gewinnspiel-Teilnahme.",
-   "flags": {
-    "newsletter": true,
-    "registrierung": false,
-    "app": false,
-    "kauf": false,
-    "frage": false,
-    "social": false,
-    "taeglich": false,
-    "umfrage": false,
-    "kalender": false,
-    "werbung": false
-   },
-   "id": "1ea880b481b0",
-   "neu_seit": "2026-12-10"
-  },
-  {
    "titel": "Gewinne eine exklusive AREA M Experience Snow Plus sowie LEGO Speed Champions Sets",
    "gewinn": "2x AREA M Experience Snow Plus (2 Tage & 2 Übernachtungen im 5-Sterne-Hotel \"Das Central Alpine. Luxury. Life.\", Fahraktive Winter-Basics, Drift-Basics, Drift-Gymkhana, Offroad-Parcours, Agentenwende, inkl. Versicherung & Verpflegung); 7x LEGO Speed Champions M3 (E30)",
    "wert": 5376.0,
@@ -4018,30 +3970,6 @@
    "neu_seit": "2026-12-10"
   },
   {
-   "titel": "Gewinne einen Luxus-Wellnessurlaub in Österreich",
-   "gewinn": "1x 5 Urlaubstage zu zweit in einer luxuriösen Spa-Suite im Gmachl Genussdorf bei Salzburg",
-   "wert": 2600.0,
-   "ende": "2026-12-15",
-   "link": "https://www.relax-guide.com/uber-uns/gewinnspiel/",
-   "quelle": "myStipendium",
-   "anbieter": "Relax Guide Luxus-Wellnessurlaub 2026 - Gewinnspiel",
-   "teilnahme": "Folge Relax Guide auf Instagram oder Facebook, like und kommentiere das Gewinnspiel-Posting.",
-   "flags": {
-    "newsletter": false,
-    "registrierung": false,
-    "app": false,
-    "kauf": false,
-    "frage": false,
-    "social": true,
-    "taeglich": false,
-    "umfrage": false,
-    "kalender": false,
-    "werbung": false
-   },
-   "id": "34f52fc26fb1",
-   "neu_seit": "2026-12-10"
-  },
-  {
    "titel": "*NEU* Gewinne alltours Reisegutschein im Wert von 2.500 €",
    "gewinn": "1x alltours Reisegutschein im Wert von 2.500 €",
    "wert": 2500.0,
@@ -5122,30 +5050,6 @@
    "neu_seit": "2026-12-10"
   },
   {
-   "titel": "Gewinne einen Wohlfühlurlaub in Bad Pyrmont",
-   "gewinn": "1x Gutschein: 7 Übernachtungen für zwei Personen in einem Superior Zimmer mit Kingsize Bett inkl. Frühstück sowie einer Flasche Wasser bei der Anreise",
-   "wert": 1200.0,
-   "ende": "2026-12-15",
-   "link": "https://cleverreisen.club/2026/09/22/reisegewinnen-wohlfuehlurlaub/",
-   "quelle": "myStipendium",
-   "anbieter": "Clever reisen! Wohlfühlurlaub Bad Pyrmont 2026 - Gewinnspiel",
-   "teilnahme": "Fülle das Teilnahmeformular mit Vorname, Nachname und E-Mail-Adresse aus.",
-   "flags": {
-    "newsletter": false,
-    "registrierung": false,
-    "app": false,
-    "kauf": false,
-    "frage": false,
-    "social": false,
-    "taeglich": false,
-    "umfrage": false,
-    "kalender": false,
-    "werbung": false
-   },
-   "id": "15f16067cd7b",
-   "neu_seit": "2026-12-10"
-  },
-  {
    "titel": "*NEU* Gewinne 24 einzigartige, von Autor:innen persönlich gestaltete Buch-Unikate",
    "gewinn": "24x von Hanser-Autor:innen (u.a. Douglas Stuart, Birgit Birnbacher, Elias Hirschl, Sophia Fritz, Rafik Schami) kreativ gestaltetes Buch-Unikat (je ein Exemplar pro Türchen)",
    "wert": 1200.0,
@@ -6031,30 +5935,6 @@
     "werbung": false
    },
    "id": "9054afb75635",
-   "neu_seit": "2026-12-10"
-  },
-  {
-   "titel": "Gewinne einen Urlaub in Südtirol",
-   "gewinn": "1x 4 Übernachtungen für 2 Personen inkl. Frühstück und zwei Abendessen mit Weinbegleitung im Hotel Campingpark Steiner",
-   "wert": 850.0,
-   "ende": "2026-12-15",
-   "link": "https://www.reise-preise.de/gewinnen/gewinnspiel-natur-und-genuss-bei-bozen.html",
-   "quelle": "myStipendium",
-   "anbieter": "reise-preise.de Hotel Campingpark Steiner Südtirol 2026 - Gewinnspiel",
-   "teilnahme": "Fülle das Formular aus und melde dich damit zum Newsletter und zur Gewinnspielteilnahme an.",
-   "flags": {
-    "newsletter": true,
-    "registrierung": false,
-    "app": false,
-    "kauf": false,
-    "frage": false,
-    "social": false,
-    "taeglich": false,
-    "umfrage": false,
-    "kalender": false,
-    "werbung": false
-   },
-   "id": "10cdc3ce98cc",
    "neu_seit": "2026-12-10"
   },
   {
