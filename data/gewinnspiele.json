@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-16T22:57+01:00",
+ "stand": "2026-12-17T06:58+01:00",
  "quellen": {
   "https://www.sparwelt.de/gewinnspiele": 27,
   "https://www.mystipendium.de/geld/kostenlose-gewinnspiele": 296,
@@ -7,7 +7,7 @@
   "https://www.mystipendium.de/geld/gewinnspiele-heute": 3,
   "https://www.mystipendium.de/geld/reise-gewinnen": 164
  },
- "anzahl": 312,
+ "anzahl": 310,
  "gewinnspiele": [
   {
    "titel": "10.000x 50 € REWE Bonus-Guthaben im Adventskalender der REWE App",
@@ -1783,30 +1783,6 @@
     "werbung": false
    },
    "id": "aba6260fe12b",
-   "neu_seit": "2026-12-10"
-  },
-  {
-   "titel": "Gewinne E-Bike-Gutschein, Wärmezuschüsse und Feuertonnen von den Stadtwerken Kiel",
-   "gewinn": "1x E-Bike-Gutschein von Küstenrad im Wert von 4.000 €; 3x Wärmezuschuss der Stadtwerke Kiel von maximal 1.500 € (Gutschrift auf die Energieabrechnung); 3x Feuertonne „Moin“; 1x Weitere Gutscheine und Wärmepakete",
-   "wert": 10000.0,
-   "ende": "2026-12-16",
-   "link": "https://www.stadtwaerme-kiel.de/",
-   "quelle": "myStipendium",
-   "anbieter": "Stadtwerke Kiel E-Bike-Gutschein 2026 - Gewinnspiel",
-   "teilnahme": "Finde die fünf auf der Aktionsseite versteckten Eiswürfel, schmelze sie, um die Buchstaben des Lösungsworts zu sammeln, und fülle anschließend das Teilnahmeformular aus.",
-   "flags": {
-    "newsletter": false,
-    "registrierung": false,
-    "app": false,
-    "kauf": false,
-    "frage": true,
-    "social": false,
-    "taeglich": false,
-    "umfrage": false,
-    "kalender": false,
-    "werbung": false
-   },
-   "id": "8d5341a799de",
    "neu_seit": "2026-12-10"
   },
   {
@@ -3968,30 +3944,6 @@
    },
    "id": "66a7889512ca",
    "neu_seit": "2026-12-10"
-  },
-  {
-   "titel": "*NEU* Gewinne alltours Reisegutschein im Wert von 2.500 €",
-   "gewinn": "1x alltours Reisegutschein im Wert von 2.500 €",
-   "wert": 2500.0,
-   "ende": "2026-12-16",
-   "link": "https://www.mystipendium.de/goto/gewinnarena.de/1-quiz-folge-5-alltours-reisegutschein-09-26?sub1=kostenlose-gewinnspiele",
-   "quelle": "myStipendium",
-   "anbieter": "Gewinnarena Das 1% Quiz alltours Reisegutschein 2026 - Gewinnspiel",
-   "teilnahme": "Registriere Dich kostenlos online mit wenigen Klicks.",
-   "flags": {
-    "newsletter": false,
-    "registrierung": true,
-    "app": false,
-    "kauf": false,
-    "frage": true,
-    "social": false,
-    "taeglich": false,
-    "umfrage": true,
-    "kalender": false,
-    "werbung": true
-   },
-   "id": "c4531e721074",
-   "neu_seit": "2026-12-11"
   },
   {
    "titel": "Gewinnen eine Traumreise nach Oman",
