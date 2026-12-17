@@ -1,13 +1,13 @@
 {
- "stand": "2026-12-17T06:58+01:00",
+ "stand": "2026-12-17T11:05+01:00",
  "quellen": {
   "https://www.sparwelt.de/gewinnspiele": 27,
-  "https://www.mystipendium.de/geld/kostenlose-gewinnspiele": 296,
+  "https://www.mystipendium.de/geld/kostenlose-gewinnspiele": 294,
   "https://www.mystipendium.de/geld/adventskalender-gewinnspiele": 108,
-  "https://www.mystipendium.de/geld/gewinnspiele-heute": 3,
-  "https://www.mystipendium.de/geld/reise-gewinnen": 164
+  "https://www.mystipendium.de/geld/gewinnspiele-heute": 4,
+  "https://www.mystipendium.de/geld/reise-gewinnen": 163
  },
- "anzahl": 310,
+ "anzahl": 312,
  "gewinnspiele": [
   {
    "titel": "10.000x 50 € REWE Bonus-Guthaben im Adventskalender der REWE App",
@@ -226,6 +226,30 @@
    "neu_seit": "2026-12-10"
   },
   {
+   "titel": "Gewinne einen Urlaub im Biohotel Rupertus, E-Bike u.v.m.",
+   "gewinn": "1x Gutschein für Urlaub im Biohotel Rupertus im Wert von 10.000 €; 11x E-Bike von Riese & Müller im Wert von je 4.500 €; 111x Blackroll Set im Wert von je 100 €; 1.111x SIGG- Trinkflasche im Wert von 20 €; Streugewinn: zwei Monate Gratis trainieren bei Fitnessraum",
+   "wert": 93000.0,
+   "ende": "2026-12-19",
+   "link": "https://andechser-gewinnspiel.de/",
+   "quelle": "myStipendium",
+   "anbieter": "Andechser Glückscode-Aktion 2026 - Gewinnspiel",
+   "teilnahme": "Kaufe mindestens ein Andechser Natur Bio-Aktionsprodukt und lade den Kassenbon auf der Aktionsseite hoch.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": true,
+    "frage": false,
+    "social": false,
+    "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
+    "werbung": false
+   },
+   "id": "bb6d092786cc",
+   "neu_seit": "2026-12-17"
+  },
+  {
    "titel": "Gewinne einen Camper für ein Jahr inkl. 5.000 € Tankguthaben",
    "gewinn": "1x 12 Monate Berghaus x Rocket Camper Van, 2.000 € für Berghaus-Gear & 5.000 € Tankkarte",
    "wert": 80000.0,
@@ -392,6 +416,30 @@
    },
    "id": "f279841c4b7f",
    "neu_seit": "2026-12-10"
+  },
+  {
+   "titel": "Gewinne ein Reisemobil im Wert von 50.000 €",
+   "gewinn": "1x Reisemobil",
+   "wert": 50000.0,
+   "ende": "2026-12-19",
+   "link": "https://www1.sportschau.de/tdm/tdm",
+   "quelle": "myStipendium",
+   "anbieter": "Sportschau Tor des Monats Gewinnspiel",
+   "teilnahme": "Stimme für Tor des Monats und fülle das Formular aus. Deine Wahl des Tors hat für Deine Gewinnchancen bei diesem Auto-Gewinnspiel keine Relevanz. Es wird jeden Monat ein Reisemobil verlost.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": false,
+    "social": false,
+    "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
+    "werbung": false
+   },
+   "id": "08e77e4453a8",
+   "neu_seit": "2026-12-17"
   },
   {
    "titel": "Kaufland Adventskalender 2026 Gewinnspiel gratis",
