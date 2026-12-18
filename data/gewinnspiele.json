@@ -1,13 +1,13 @@
 {
- "stand": "2026-12-18T15:06+01:00",
+ "stand": "2026-12-18T18:50+01:00",
  "quellen": {
   "https://www.sparwelt.de/gewinnspiele": 27,
-  "https://www.mystipendium.de/geld/kostenlose-gewinnspiele": 294,
-  "https://www.mystipendium.de/geld/adventskalender-gewinnspiele": 108,
+  "https://www.mystipendium.de/geld/kostenlose-gewinnspiele": 305,
+  "https://www.mystipendium.de/geld/adventskalender-gewinnspiele": 110,
   "https://www.mystipendium.de/geld/gewinnspiele-heute": 11,
-  "https://www.mystipendium.de/geld/reise-gewinnen": 162
+  "https://www.mystipendium.de/geld/reise-gewinnen": 165
  },
- "anzahl": 312,
+ "anzahl": 322,
  "gewinnspiele": [
   {
    "titel": "10.000x 50 € REWE Bonus-Guthaben im Adventskalender der REWE App",
@@ -250,6 +250,30 @@
    "neu_seit": "2026-12-18"
   },
   {
+   "titel": "*NEU* Gewinne einen BMW 330e xDrive Touring und tägliche Sofortpreise",
+   "gewinn": "1x BMW 330e xDrive Touring; 5x iPhone Air Lichtgold; 55x Stoov Wärmekissen; 555x ALDI Gutschein im Wert von 10 €; 1.555x Back-Set Herz-Springform und Timer",
+   "wert": 85767.0,
+   "ende": "2026-12-27",
+   "link": "https://www.ferrero-sternmomente.de/",
+   "quelle": "myStipendium",
+   "anbieter": "",
+   "teilnahme": "Gib deine E-Mail-Adresse ein, löse täglich ein Milky & Schoki Puzzle und sichere dir so die Chance auf einen Tagesgewinn sowie auf den BMW in der Hauptpreisverlosung.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": false,
+    "social": false,
+    "taeglich": true,
+    "umfrage": false,
+    "kalender": false,
+    "werbung": false
+   },
+   "id": "6c9eeeb708cc",
+   "neu_seit": "2026-12-18"
+  },
+  {
    "titel": "Gewinne einen Camper für ein Jahr inkl. 5.000 € Tankguthaben",
    "gewinn": "1x 12 Monate Berghaus x Rocket Camper Van, 2.000 € für Berghaus-Gear & 5.000 € Tankkarte",
    "wert": 80000.0,
@@ -464,6 +488,30 @@
    },
    "id": "4dd315c5a9dc",
    "neu_seit": "2026-12-10"
+  },
+  {
+   "titel": "*NEU* Gewinne einen VW T-Roc R-Line, iPhone 18 Pro, Apple Watch Ultra 4 u.v.m.",
+   "gewinn": "1x VW T-Roc R-Line im Wert von 38.000 €; 4x iPhone 18 Pro im Wert von 6.000 €; 4x Apple Watch Ultra 4 im Wert von 3.600 €; 4x Oura Ring 5 im Wert von 1.200 €; 11x weitere Preise",
+   "wert": 50000.0,
+   "ende": "2026-12-24",
+   "link": "https://funnel.doktorabc.com/advent/calendars",
+   "quelle": "myStipendium",
+   "anbieter": "DoktorABC Adventskalender 2026 - Gewinnspiel",
+   "teilnahme": "Kostenlos anmelden und ab 1. Dezember täglich ein Türchen öffnen. .",
+   "flags": {
+    "newsletter": false,
+    "registrierung": true,
+    "app": false,
+    "kauf": false,
+    "frage": false,
+    "social": false,
+    "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
+    "werbung": false
+   },
+   "id": "07aedd04864c",
+   "neu_seit": "2026-12-18"
   },
   {
    "titel": "Gewinne Hotelgutscheine, Flüge und Sachpreise im Gesamtwert von über 50.000 €",
@@ -727,6 +775,30 @@
     "werbung": true
    },
    "id": "c71528764035",
+   "neu_seit": "2026-12-18"
+  },
+  {
+   "titel": "*NEU* Gewinne 30.000 €",
+   "gewinn": "1x 30.000 € (zur Verfügung gestellt von alltours)",
+   "wert": 30000.0,
+   "ende": "2027-01-02",
+   "link": "https://www.mystipendium.de/goto/gewinnarena.de/joko-klaas-gegen-pro7-staffelpreis-30000-euro-alltours-11-26?sub1=kostenlose-gewinnspiele",
+   "quelle": "myStipendium",
+   "anbieter": "",
+   "teilnahme": "Registriere Dich kostenlos online mit wenigen Klicks.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": true,
+    "app": false,
+    "kauf": false,
+    "frage": false,
+    "social": false,
+    "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
+    "werbung": true
+   },
+   "id": "07461ebbffb8",
    "neu_seit": "2026-12-18"
   },
   {
@@ -1879,6 +1951,30 @@
     "werbung": false
    },
    "id": "26ba70b42020",
+   "neu_seit": "2026-12-18"
+  },
+  {
+   "titel": "*NEU* Täglich neue Technik-Highlights im Netzwelt-Adventskalender: Saugroboter, Smartwatch, 4K-Fernseher, Smartphone und vieles mehr",
+   "gewinn": "1x Philips 43PUS9080/12 4K-QLED-Fernseher; 1x Ecovacs DEEBOT T90 MAX Saug- und Wischroboter; 1x Ecovacs Saugroboter (Türchen 10); 1x Ecovacs Winbot W2S Pro Omni Fensterputzroboter; 1x Huawei Watch D3 Smartwatch; 1x Oukitel WP500 Ultra Smartphone mit Wärmebildkamera; 1x Merach Heimtrainer; 1x Reolink",
+   "wert": 10000.0,
+   "ende": "2026-12-24",
+   "link": "https://www.netzwelt.de/adventskalender-2026.html",
+   "quelle": "myStipendium",
+   "anbieter": "",
+   "teilnahme": "Beantworte täglich die Frage hinter dem Adventskalender-Türchen richtig und erhalte dafür acht Lose. Zusätzliche Chancen erhältst du, wenn du den Adventskalender weiterempfiehlst oder den Newsletter abonnierst.",
+   "flags": {
+    "newsletter": true,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": true,
+    "social": false,
+    "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
+    "werbung": false
+   },
+   "id": "507022813fc7",
    "neu_seit": "2026-12-18"
   },
   {
@@ -3226,6 +3322,30 @@
    "neu_seit": "2026-12-18"
   },
   {
+   "titel": "*NEU* Das große Weihnachts-Gewinnspiel: E-Bike Hercules Nos SUV 3.1, Event-Tickets und viele weitere Preise",
+   "gewinn": "1x E-Bike Hercules Nos SUV 3.1 (630 Wh, 29 Zoll, Rahmen Diamant, Modell 2026); 3x 2 VIP-Karten für ein Heimspiel der EPG Baskets Koblenz (Saison 2026/2027); 2x IKEA-Gutschein (im Wert von 50 € oder 100 €); 3x 2 Tickets für die ATP Challenger Koblenz Tennis Open (17.–24. Januar 2027); 1x Frühstücksgu",
+   "wert": 4687.0,
+   "ende": "2026-12-23",
+   "link": "https://rz-corporate.funnel.surf/weihnachtsgewinn/start",
+   "quelle": "myStipendium",
+   "anbieter": "",
+   "teilnahme": "Wähle deine Wunschpreise aus und fülle das Teilnahmeformular aus, um in den Lostopf zu kommen.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": false,
+    "social": false,
+    "taeglich": false,
+    "umfrage": true,
+    "kalender": false,
+    "werbung": false
+   },
+   "id": "1c56322def3c",
+   "neu_seit": "2026-12-18"
+  },
+  {
    "titel": "24 Adventsgewinne, unter anderem DFB-Pokal- und Fortuna-Düsseldorf-Preise",
    "gewinn": "1x exklusiver DFB-Pokal-Gewinn; 1x exklusiver Fortuna-Düsseldorf-Gewinn; 24x tägliche Sachpreise im Adventskalender",
    "wert": 4500.0,
@@ -3535,6 +3655,30 @@
     "werbung": false
    },
    "id": "ea1111541b8c",
+   "neu_seit": "2026-12-18"
+  },
+  {
+   "titel": "*NEU* Gewinne 6 Monate Fahrspaß mit dem Hyundai IONIQ 3",
+   "gewinn": "1x Hyundai IONIQ 3 für sechs Monate kostenlos zu fahren inkl. Versicherung, Wartung und Leasingschutz",
+   "wert": 3600.0,
+   "ende": "2027-01-11",
+   "link": "https://www.hyundai.com/de/de/hyundai-welt/sponsoring-und-events/fussball-sponsoring/ioniq-3-gewinnspiel.html",
+   "quelle": "myStipendium",
+   "anbieter": "Hyundai IONIQ 3 6 Monate 2026 - Gewinnspiel",
+   "teilnahme": "Fülle das Kontaktformular aus.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": false,
+    "social": false,
+    "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
+    "werbung": false
+   },
+   "id": "c3ab788a8b8e",
    "neu_seit": "2026-12-18"
   },
   {
@@ -3991,6 +4135,30 @@
     "werbung": true
    },
    "id": "66a7889512ca",
+   "neu_seit": "2026-12-18"
+  },
+  {
+   "titel": "*NEU* Gewinne alltours-Reisegutschein im Wert von 2.500 €",
+   "gewinn": "1x alltours-Reisegutschein im Wert von 2.500 €",
+   "wert": 2500.0,
+   "ende": "2026-12-22",
+   "link": "https://www.mystipendium.de/goto/gewinnarena.de/joko-klaas-gegen-pro7-folge-5-reisegutschein-2500-euro-alltours-11-26?sub1=kostenlose-gewinnspiele",
+   "quelle": "myStipendium",
+   "anbieter": "",
+   "teilnahme": "Registriere Dich kostenlos online mit wenigen Klicks.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": true,
+    "app": false,
+    "kauf": false,
+    "frage": false,
+    "social": false,
+    "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
+    "werbung": true
+   },
+   "id": "dce68ba9d35f",
    "neu_seit": "2026-12-18"
   },
   {
@@ -5746,6 +5914,30 @@
    "neu_seit": "2026-12-18"
   },
   {
+   "titel": "*NEU* Genussreise ins fränkische Weinland mit Dinner, Weinbegleitung und zwei Übernachtungen",
+   "gewinn": "1x Reise ins Weinbaugebiet Franken inkl. Dinner und Weinbegleitung mit zwei Übernachtungen (eigene Anreise); 1x Gusseisenbräter von Staub in Grün und ein Weinpaket mit drei fränkischen Weinen; 2x Sechs Weingläser UNOPlus und ein Weinpaket mit drei fränkischen Weinen; 6x Weinpaket mit drei fränkische",
+   "wert": 980.0,
+   "ende": "2027-02-16",
+   "link": "https://www.silvaner-heimat.de/frankensekt",
+   "quelle": "myStipendium",
+   "anbieter": "",
+   "teilnahme": "Fülle das Teilnahmeformular mit Name, E-Mail, Adresse und Geburtsdatum aus, stimme den Datenschutz- und Teilnahmebedingungen zu und sende es ab.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": false,
+    "social": false,
+    "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
+    "werbung": false
+   },
+   "id": "c8347c863652",
+   "neu_seit": "2026-12-18"
+  },
+  {
    "titel": "Gewinne Traumnächte über den Dächern Berlins im neuen Estrel Tower inkl. Dinner im Sky Restaurant und Showabend",
    "gewinn": "1x 2 Übernachtungen für zwei Personen im Estrel Tower Berlin; 1x exklusives Dinner für zwei Personen im Sky Restaurant (43. Etage); 1x 3-Gänge-Menü für zwei Personen im Restaurant „Portofino“; 1x 2 Tickets für „Stars in Concert“ oder eine aktuelle Tribute-Show im Estrel Showtheater",
    "wert": 970.0,
@@ -7186,6 +7378,30 @@
    "neu_seit": "2026-12-10"
   },
   {
+   "titel": "Gewinne eine von vier bellaflora Geschenkkarten im Wert von je 50 €",
+   "gewinn": "4x bellaflora Geschenkkarte im Wert von 50 €",
+   "wert": 200.0,
+   "ende": "2026-12-20",
+   "link": "https://www.woman.at/gewinnspiele/bellaflora-geschenkkarte-gewinnen",
+   "quelle": "myStipendium",
+   "anbieter": "Woman bellaflora Geschenkkarte 2026 - Gewinnspiel",
+   "teilnahme": "Fülle die Teilnahmeformular aus.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": false,
+    "social": false,
+    "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
+    "werbung": false
+   },
+   "id": "6d5b89191320",
+   "neu_seit": "2026-12-18"
+  },
+  {
    "titel": "24 Türchen voller fairer Gewinne – von Fairtrade-Schokolade und Nüssen bis zu Textilartikeln",
    "gewinn": "24x Tagesgewinn (hinter jedem Türchen), z. B. Fairtrade-Schokolade, Nüsse oder Textilartikel",
    "wert": 200.0,
@@ -7207,6 +7423,30 @@
     "werbung": false
    },
    "id": "efaa2ba2c6bd",
+   "neu_seit": "2026-12-18"
+  },
+  {
+   "titel": "*NEU* Gewinne 2 Kinogutscheine für \"Carrie\"",
+   "gewinn": "5x 2 Kinogutscheine für \"Carrie\" (Kinovorstellung am 05.01.2027)",
+   "wert": 100.0,
+   "ende": "2026-12-23",
+   "link": "https://www.mystipendium.de/goto/gewinnarena.de/best-of-cinema-5x2-kinogutscheine-fr-carrie-12-26?sub1=kostenlose-gewinnspiele",
+   "quelle": "myStipendium",
+   "anbieter": "",
+   "teilnahme": "Beantworte die Gewinnspielfrage (Lösungsvorschlag: Schweineblut). Du hast die Möglichkeit täglich kostenlos teilzunehmen.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": true,
+    "social": false,
+    "taeglich": true,
+    "umfrage": false,
+    "kalender": false,
+    "werbung": true
+   },
+   "id": "bb7c317e9033",
    "neu_seit": "2026-12-18"
   },
   {
