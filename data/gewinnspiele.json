@@ -1,13 +1,13 @@
 {
- "stand": "2026-12-18T11:04+01:00",
+ "stand": "2026-12-18T15:06+01:00",
  "quellen": {
   "https://www.sparwelt.de/gewinnspiele": 27,
-  "https://www.mystipendium.de/geld/kostenlose-gewinnspiele": 293,
+  "https://www.mystipendium.de/geld/kostenlose-gewinnspiele": 294,
   "https://www.mystipendium.de/geld/adventskalender-gewinnspiele": 108,
-  "https://www.mystipendium.de/geld/gewinnspiele-heute": 3,
+  "https://www.mystipendium.de/geld/gewinnspiele-heute": 11,
   "https://www.mystipendium.de/geld/reise-gewinnen": 162
  },
- "anzahl": 311,
+ "anzahl": 312,
  "gewinnspiele": [
   {
    "titel": "10.000x 50 € REWE Bonus-Guthaben im Adventskalender der REWE App",
@@ -3655,6 +3655,30 @@
     "werbung": false
    },
    "id": "2399a2e6b0d7",
+   "neu_seit": "2026-12-18"
+  },
+  {
+   "titel": "*NEU* Gewinne ein E-Mountainbike im Wert von 3.499 €",
+   "gewinn": "1x Aventon Current REC E-Mountainbike im Wert von 3499 €",
+   "wert": 3499.0,
+   "ende": "2027-01-05",
+   "link": "https://www.instagram.com/p/Dgc8FarKBhX/",
+   "quelle": "myStipendium",
+   "anbieter": "Alenton REC E-MTB 2026 - Gewinnspiel",
+   "teilnahme": "Die Teilnahme am Gewinnspiel erfolgt über Instagram.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": false,
+    "social": true,
+    "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
+    "werbung": false
+   },
+   "id": "7cbc1c4054b8",
    "neu_seit": "2026-12-18"
   },
   {
