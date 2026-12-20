@@ -1,13 +1,13 @@
 {
- "stand": "2026-12-20T19:00+01:00",
+ "stand": "2026-12-20T23:01+01:00",
  "quellen": {
   "https://www.sparwelt.de/gewinnspiele": 27,
-  "https://www.mystipendium.de/geld/kostenlose-gewinnspiele": 303,
+  "https://www.mystipendium.de/geld/kostenlose-gewinnspiele": 307,
   "https://www.mystipendium.de/geld/adventskalender-gewinnspiele": 110,
   "https://www.mystipendium.de/geld/gewinnspiele-heute": "Fehler: HTTP Error 500: Service unavailable (with message)",
-  "https://www.mystipendium.de/geld/reise-gewinnen": 164
+  "https://www.mystipendium.de/geld/reise-gewinnen": 167
  },
- "anzahl": 319,
+ "anzahl": 323,
  "gewinnspiele": [
   {
    "titel": "10.000x 50 € REWE Bonus-Guthaben im Adventskalender der REWE App",
@@ -1594,6 +1594,30 @@
    "neu_seit": "2026-12-18"
   },
   {
+   "titel": "*NEU* Gewinne ein Zeitfahrrad im Wert von 14.000 €",
+   "gewinn": "1x Merida Time Warp Triathlonrad mit Vision Laufrädern & Lenkeraufsatz im Wert von über 14.000 €",
+   "wert": 14000.0,
+   "ende": "2026-12-27",
+   "link": "https://www.bike24.de/kampagnen/newsletter-gewinnspiel",
+   "quelle": "myStipendium",
+   "anbieter": "Bike24 Zeitfahrrad 2026 - Gewinnspiel",
+   "teilnahme": "Abonniere Newsletter für gratis Gewinnspiel-Teilnahme.",
+   "flags": {
+    "newsletter": true,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": false,
+    "social": false,
+    "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
+    "werbung": false
+   },
+   "id": "4cad91c0eedf",
+   "neu_seit": "2026-12-20"
+  },
+  {
    "titel": "Gewinne eine Traumreise nach Kanada",
    "gewinn": "1x eine Heliskiwoche für eine Person bei White Wilderness Heliskiing in British Columbia; 1x ein Economy-Flugticket von KLM von Deutschland nach Kanada; 1x 500 € Reisegutschein vom Heliskiing-Spezialisten Travelzone bei Reisebuchung ab 10.000 €",
    "wert": 13500.0,
@@ -2888,6 +2912,30 @@
    },
    "id": "dab043765034",
    "neu_seit": "2026-12-18"
+  },
+  {
+   "titel": "*NEU* Gewinne eine Traumreise nach Sri Lanka",
+   "gewinn": "1x 15 Tage Rundreise & Baden Sri Lanka an der Westküste– Flug inklusive",
+   "wert": 5199.0,
+   "ende": "2027-04-30",
+   "link": "https://www.rundreisen.de/de/rundreisen/gewinnspiel.html",
+   "quelle": "myStipendium",
+   "anbieter": "Rundreisen.de Sri Lanka 2026 - Gewinnspiel",
+   "teilnahme": "Fülle das Teilnahmeformular aus.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": false,
+    "social": false,
+    "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
+    "werbung": false
+   },
+   "id": "cfa6d31f3333",
+   "neu_seit": "2026-12-20"
   },
   {
    "titel": "Gewinne 1 von 3 Familien-Auszeiten in der Schweiz",
@@ -4882,6 +4930,30 @@
    "neu_seit": "2026-12-18"
   },
   {
+   "titel": "*NEU* Gewinne einen Campingurlaub inkl. 300 € Taschengeld u.v.m.",
+   "gewinn": "1x Napoleon TravelQ 240 im Wert von 199 €; 1x Teufel Rockster GO 2; 1x 1 Woche Urlaub im Caravan auf dem Campingplatz mit bis zu 4 Personen plus 300 Euro Taschengeld",
+   "wert": 1600.0,
+   "ende": "2026-12-26",
+   "link": "https://www.caravaning.info/advent",
+   "quelle": "myStipendium",
+   "anbieter": "Caravaning Adventsgewinnspiel 2026 - Gewinnspiel",
+   "teilnahme": "Beantworte Adventsfrage und fülle das Formular aus.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": true,
+    "social": false,
+    "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
+    "werbung": false
+   },
+   "id": "c7fc64841001",
+   "neu_seit": "2026-12-20"
+  },
+  {
    "titel": "Gewinne einen Hotelaufenthalt für 2 Personen im Vienna Marriott Hotel u.v.m.",
    "gewinn": "1x 3 Übernachtungen für 2 Personen im Kofortzimmer Waldluft inkl. Verwöhnpension im Hotel Guglwald****; 1x Resch&Frisch Backofen; 3x Superfood Mix",
    "wert": 1500.0,
@@ -6776,6 +6848,30 @@
    },
    "id": "b0280a96202e",
    "neu_seit": "2026-12-18"
+  },
+  {
+   "titel": "*NEU* Gewinne einen Kraushaar Ferienwohnungen Gutschein im Wert von 500 €",
+   "gewinn": "1x Gutschein von Kraushaar Ferienwohnungen über 500 €",
+   "wert": 500.0,
+   "ende": "2027-02-28",
+   "link": "https://wintermagazin.ostsee-sh.de/de/2026-2027/gewinnspiel",
+   "quelle": "myStipendium",
+   "anbieter": "Wintermagazin Ostsee Gutschein Kraushaar Ferienwohnungen ",
+   "teilnahme": "Fülle das Teilnahmeformular aus.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": false,
+    "social": false,
+    "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
+    "werbung": false
+   },
+   "id": "825846e1cbe7",
+   "neu_seit": "2026-12-20"
   },
   {
    "titel": "Gewinne jede Woche 1 von 5 Einkaufsgutscheinen für Globus-SB-Warenhäuser im Wert von je 100€",
