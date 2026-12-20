@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-19T22:49+01:00",
+ "stand": "2026-12-20T06:53+01:00",
  "quellen": {
   "https://www.sparwelt.de/gewinnspiele": 27,
   "https://www.mystipendium.de/geld/kostenlose-gewinnspiele": 303,
@@ -226,13 +226,13 @@
    "neu_seit": "2026-12-18"
   },
   {
-   "titel": "*NEU* Gewinne einen BMW 330e xDrive Touring und tägliche Sofortpreise",
+   "titel": "*NEU* Gewinne einen BMW 330e xDrive Touring, iPhone Air und tägliche Sofortpreise",
    "gewinn": "1x BMW 330e xDrive Touring; 5x iPhone Air Lichtgold; 55x Stoov Wärmekissen; 555x ALDI Gutschein im Wert von 10 €; 1.555x Back-Set Herz-Springform und Timer",
-   "wert": 85767.0,
+   "wert": 86000.0,
    "ende": "2026-12-27",
    "link": "https://www.ferrero-sternmomente.de/",
    "quelle": "myStipendium",
-   "anbieter": "",
+   "anbieter": "ALDI SÜD und Ferrero Sternmomente BMW 330e xDrive Touring 2026 - Gewinnspiel",
    "teilnahme": "Gib deine E-Mail-Adresse ein, löse täglich ein Milky & Schoki Puzzle und sichere dir so die Chance auf einen Tagesgewinn sowie auf den BMW in der Hauptpreisverlosung.",
    "flags": {
     "newsletter": false,
@@ -736,7 +736,7 @@
    "ende": "2027-01-02",
    "link": "https://www.mystipendium.de/goto/gewinnarena.de/joko-klaas-gegen-pro7-staffelpreis-30000-euro-alltours-11-26?sub1=kostenlose-gewinnspiele",
    "quelle": "myStipendium",
-   "anbieter": "",
+   "anbieter": "Gewinnarena Joko & Klaas gegen ProSieben 30.000 Euro 2027 - Gewinnspiel",
    "teilnahme": "Registriere Dich kostenlos online mit wenigen Klicks.",
    "flags": {
     "newsletter": false,
@@ -1907,13 +1907,13 @@
   },
   {
    "titel": "*NEU* Täglich neue Technik-Highlights im Netzwelt-Adventskalender: Saugroboter, Smartwatch, 4K-Fernseher, Smartphone und vieles mehr",
-   "gewinn": "1x Philips 43PUS9080/12 4K-QLED-Fernseher; 1x Ecovacs DEEBOT T90 MAX Saug- und Wischroboter; 1x Ecovacs Saugroboter (Türchen 10); 1x Ecovacs Winbot W2S Pro Omni Fensterputzroboter; 1x Huawei Watch D3 Smartwatch; 1x Oukitel WP500 Ultra Smartphone mit Wärmebildkamera; 1x Merach Heimtrainer; 1x Reolink",
+   "gewinn": "1x Philips 43PUS9080/12 4K-QLED-Fernseher; 1x Ecovacs DEEBOT T90 MAX Saug- und Wischroboter; 1x Ecovacs Saugroboter; 1x Ecovacs Winbot W2S Pro Omni Fensterputzroboter; 1x Huawei Watch D3 Smartwatch; 1x Oukitel WP500 Ultra Smartphone mit Wärmebildkamera; 1x Merach Heimtrainer; 1x Reolink-Überwachungs",
    "wert": 10000.0,
    "ende": "2026-12-24",
    "link": "https://www.netzwelt.de/adventskalender-2026.html",
    "quelle": "myStipendium",
-   "anbieter": "",
-   "teilnahme": "Beantworte täglich die Frage hinter dem Adventskalender-Türchen richtig und erhalte dafür acht Lose. Zusätzliche Chancen erhältst du, wenn du den Adventskalender weiterempfiehlst oder den Newsletter abonnierst.",
+   "anbieter": "Netzwelt Adventskalender Technik-Preise 2026 - Gewinnspiel",
+   "teilnahme": "Beantworte täglich die Frage hinter dem Adventskalender-Türchen richtig und erhalte dafür acht Lose. Zusätzliche Chancen erhältst Du, wenn du den Adventskalender weiterempfiehlst oder den Newsletter abonnierst.",
    "flags": {
     "newsletter": true,
     "registrierung": false,
@@ -2914,6 +2914,30 @@
    "neu_seit": "2026-12-18"
   },
   {
+   "titel": "*NEU* Gewinne ein E-Bike, Event-Tickets und viele weitere Preise",
+   "gewinn": "1x E-Bike Hercules Nos SUV 3.1 (630 Wh, 29 Zoll, Rahmen Diamant, Modell 2026); 3x 2 VIP-Karten für ein Heimspiel der EPG Baskets Koblenz (Saison 2026/2027); 2x IKEA-Gutschein (im Wert von 50 € oder 100 €); 3x 2 Tickets für die ATP Challenger Koblenz Tennis Open (17.–24. Januar 2027); 1x Frühstücksgu",
+   "wert": 5000.0,
+   "ende": "2026-12-23",
+   "link": "https://rz-corporate.funnel.surf/weihnachtsgewinn/start",
+   "quelle": "myStipendium",
+   "anbieter": "Lokalanzeiger Weihnachts-Gewinnspiel E-Bike 2026 - Gewinnspiel",
+   "teilnahme": "Wähle deine Wunschpreise aus und fülle das Teilnahmeformular aus, um in den Lostopf zu kommen.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": false,
+    "social": false,
+    "taeglich": false,
+    "umfrage": true,
+    "kalender": false,
+    "werbung": false
+   },
+   "id": "1c56322def3c",
+   "neu_seit": "2026-12-18"
+  },
+  {
    "titel": "Täglich Sachpreise, Produktpakete, Gutscheine und exklusive Sets im dm Online-Adventskalender",
    "gewinn": "24x Tagespreis (hochwertige Sachpreise, Produktpakete aus dem dm-Sortiment, Gutscheine oder exklusive Sets)",
    "wert": 5000.0,
@@ -3106,7 +3130,7 @@
    "neu_seit": "2026-12-18"
   },
   {
-   "titel": "*NEU* Gewinne ein iPhone 18 und weitere Preise im tesa Adventskalender",
+   "titel": "Gewinne ein iPhone 18 und weitere Preise im tesa Adventskalender",
    "gewinn": "1x Hauptgewinn: iPhone 18; 24x weitere Preise",
    "wert": 5000.0,
    "ende": "2026-12-31",
@@ -3271,30 +3295,6 @@
     "werbung": false
    },
    "id": "e657d78eefbe",
-   "neu_seit": "2026-12-18"
-  },
-  {
-   "titel": "*NEU* Das große Weihnachts-Gewinnspiel: E-Bike Hercules Nos SUV 3.1, Event-Tickets und viele weitere Preise",
-   "gewinn": "1x E-Bike Hercules Nos SUV 3.1 (630 Wh, 29 Zoll, Rahmen Diamant, Modell 2026); 3x 2 VIP-Karten für ein Heimspiel der EPG Baskets Koblenz (Saison 2026/2027); 2x IKEA-Gutschein (im Wert von 50 € oder 100 €); 3x 2 Tickets für die ATP Challenger Koblenz Tennis Open (17.–24. Januar 2027); 1x Frühstücksgu",
-   "wert": 4687.0,
-   "ende": "2026-12-23",
-   "link": "https://rz-corporate.funnel.surf/weihnachtsgewinn/start",
-   "quelle": "myStipendium",
-   "anbieter": "",
-   "teilnahme": "Wähle deine Wunschpreise aus und fülle das Teilnahmeformular aus, um in den Lostopf zu kommen.",
-   "flags": {
-    "newsletter": false,
-    "registrierung": false,
-    "app": false,
-    "kauf": false,
-    "frage": false,
-    "social": false,
-    "taeglich": false,
-    "umfrage": true,
-    "kalender": false,
-    "werbung": false
-   },
-   "id": "1c56322def3c",
    "neu_seit": "2026-12-18"
   },
   {
@@ -4096,7 +4096,7 @@
    "ende": "2026-12-22",
    "link": "https://www.mystipendium.de/goto/gewinnarena.de/joko-klaas-gegen-pro7-folge-5-reisegutschein-2500-euro-alltours-11-26?sub1=kostenlose-gewinnspiele",
    "quelle": "myStipendium",
-   "anbieter": "",
+   "anbieter": "Gewinnarena Joko & Klaas gegen ProSieben alltours Reisegutschein 2026 - Gewinnspiel",
    "teilnahme": "Registriere Dich kostenlos online mit wenigen Klicks.",
    "flags": {
     "newsletter": false,
@@ -5122,6 +5122,30 @@
    "neu_seit": "2026-12-18"
   },
   {
+   "titel": "*NEU* Gewinne eine Genussreise ins fränkische Weinland mit Dinner, Weinbegleitung und 2 Übernachtungen",
+   "gewinn": "1x Reise ins Weinbaugebiet Franken inkl. Dinner und Weinbegleitung mit zwei Übernachtungen (eigene Anreise); 1x Gusseisenbräter von Staub in Grün und ein Weinpaket mit drei fränkischen Weinen; 2x Sechs Weingläser UNOPlus und ein Weinpaket mit drei fränkischen Weinen; 6x Weinpaket mit drei fränkische",
+   "wert": 1260.0,
+   "ende": "2027-02-16",
+   "link": "https://www.silvaner-heimat.de/frankensekt",
+   "quelle": "myStipendium",
+   "anbieter": "Frankenwein Genussreise Franken 2026 - Gewinnspiel",
+   "teilnahme": "Fülle das Teilnahmeformular mit Name, E-Mail, Adresse und Geburtsdatum aus, stimme den Datenschutz- und Teilnahmebedingungen zu und sende es ab.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": false,
+    "social": false,
+    "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
+    "werbung": false
+   },
+   "id": "c8347c863652",
+   "neu_seit": "2026-12-18"
+  },
+  {
    "titel": "Gewinne einen Familienurlaub im Familien Wellness Hotel Seeklause an der Ostsee und täglich neue Preise im Trassenheider Adventskalender",
    "gewinn": "1x Familienurlaub: 2 Übernachtungen im Familien Wellness Hotel Seeklause – Familotel Ostsee (Wert: 1.250 €); 1x Fahrrad von Fahrrad Kruggel (Wert: 800 €); 1x 2 Übernachtungen zum Valentinstagsspecial in der Pension Fischerhaus (Wert: 184 €); 1x Reisegutschein für das GEW Ferienzentrum Trassenmoor (W",
    "wert": 1250.0,
@@ -5839,30 +5863,6 @@
     "werbung": false
    },
    "id": "f43b31fbde4a",
-   "neu_seit": "2026-12-18"
-  },
-  {
-   "titel": "*NEU* Genussreise ins fränkische Weinland mit Dinner, Weinbegleitung und zwei Übernachtungen",
-   "gewinn": "1x Reise ins Weinbaugebiet Franken inkl. Dinner und Weinbegleitung mit zwei Übernachtungen (eigene Anreise); 1x Gusseisenbräter von Staub in Grün und ein Weinpaket mit drei fränkischen Weinen; 2x Sechs Weingläser UNOPlus und ein Weinpaket mit drei fränkischen Weinen; 6x Weinpaket mit drei fränkische",
-   "wert": 980.0,
-   "ende": "2027-02-16",
-   "link": "https://www.silvaner-heimat.de/frankensekt",
-   "quelle": "myStipendium",
-   "anbieter": "",
-   "teilnahme": "Fülle das Teilnahmeformular mit Name, E-Mail, Adresse und Geburtsdatum aus, stimme den Datenschutz- und Teilnahmebedingungen zu und sende es ab.",
-   "flags": {
-    "newsletter": false,
-    "registrierung": false,
-    "app": false,
-    "kauf": false,
-    "frage": false,
-    "social": false,
-    "taeglich": false,
-    "umfrage": false,
-    "kalender": false,
-    "werbung": false
-   },
-   "id": "c8347c863652",
    "neu_seit": "2026-12-18"
   },
   {
@@ -7360,7 +7360,7 @@
    "ende": "2026-12-23",
    "link": "https://www.mystipendium.de/goto/gewinnarena.de/best-of-cinema-5x2-kinogutscheine-fr-carrie-12-26?sub1=kostenlose-gewinnspiele",
    "quelle": "myStipendium",
-   "anbieter": "",
+   "anbieter": "Gewinnarena Best of Cinema Kinogutscheine für ",
    "teilnahme": "Beantworte die Gewinnspielfrage (Lösungsvorschlag: Schweineblut). Du hast die Möglichkeit täglich kostenlos teilzunehmen.",
    "flags": {
     "newsletter": false,
