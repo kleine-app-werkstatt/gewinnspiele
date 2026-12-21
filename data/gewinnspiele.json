@@ -1,7 +1,7 @@
 {
- "stand": "2026-12-21T11:18+01:00",
+ "stand": "2026-12-21T15:18+01:00",
  "quellen": {
-  "https://www.sparwelt.de/gewinnspiele": 25,
+  "https://www.sparwelt.de/gewinnspiele": 26,
   "https://www.mystipendium.de/geld/kostenlose-gewinnspiele": 304,
   "https://www.mystipendium.de/geld/adventskalender-gewinnspiele": 109,
   "https://www.mystipendium.de/geld/gewinnspiele-heute": 14,
@@ -82,13 +82,13 @@
    "neu_seit": "2026-12-18"
   },
   {
-   "titel": "toom Adventskalender 2026 - Gewinne im Gesamtwert von 180.000€",
-   "gewinn": "Jeden Tag neue Produkte aus Kategorien Zuhause, Heimwerk und Freizeit von Top-Marken wie BOSCH, Anker, Navimow, Gardena, Villeroy & Boch und Philips Hue.",
+   "titel": "Jack Wolfskin Adventskalender 2026 - jeden Tag ein Gewinn",
+   "gewinn": "Jack Wolfskin Outdoor-Ausrüstung sowie Gutscheine, Bücher und Tickets für Wolf Trail-Events",
    "wert": 180000.0,
    "ende": "2026-12-24",
-   "link": "https://www.awin1.com/cread.php?awinmid=16017&awinaffid=320207&ued=https%3A%2F%2Ftoom.de%2Fangebote-aktionen%2Fadventskalender%2F",
+   "link": "https://www.awin1.com/cread.php?awinmid=14858&awinaffid=320207&ued=https%3A%2F%2Fwww.jack-wolfskin.com%2Fde-de%2Fpages%2Fadventskalender",
    "quelle": "Sparwelt",
-   "anbieter": "toom Baumarkt GmbH",
+   "anbieter": "JACK WOLFSKIN Retail GmbH",
    "teilnahme": ".",
    "flags": {
     "newsletter": false,
@@ -7307,7 +7307,7 @@
   },
   {
    "titel": "24 Türchen voller fairer Gewinne – von Fairtrade-Schokolade und Nüssen bis zu Textilartikeln",
-   "gewinn": "24x Tagesgewinn (hinter jedem Türchen), z. B. Fairtrade-Schokolade, Nüsse oder Textilartikel",
+   "gewinn": "Letztes Türchen am 24.12.: personalisierbarer Goldanhänger von Jan Spille aus der Signs-Collection mit farbvergoldeter Silberkette; 24x Tagesgewinn (hinter jedem Türchen), z. B. Fairtrade-Schokolade, Nüsse oder Textilartikel",
    "wert": 200.0,
    "ende": "2026-12-24",
    "link": "https://fairtrade-advent.org/de",
