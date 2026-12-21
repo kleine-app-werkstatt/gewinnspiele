@@ -1,13 +1,13 @@
 {
- "stand": "2026-12-20T23:01+01:00",
+ "stand": "2026-12-21T07:17+01:00",
  "quellen": {
-  "https://www.sparwelt.de/gewinnspiele": 27,
+  "https://www.sparwelt.de/gewinnspiele": 25,
   "https://www.mystipendium.de/geld/kostenlose-gewinnspiele": 307,
   "https://www.mystipendium.de/geld/adventskalender-gewinnspiele": 110,
   "https://www.mystipendium.de/geld/gewinnspiele-heute": "Fehler: HTTP Error 500: Service unavailable (with message)",
   "https://www.mystipendium.de/geld/reise-gewinnen": 167
  },
- "anzahl": 323,
+ "anzahl": 318,
  "gewinnspiele": [
   {
    "titel": "10.000x 50 € REWE Bonus-Guthaben im Adventskalender der REWE App",
@@ -1016,30 +1016,6 @@
    },
    "id": "809e9c3cfee5",
    "neu_seit": "2026-12-18"
-  },
-  {
-   "titel": "Dein Sofortgewinn: 20.000€ Bargeld",
-   "gewinn": "20.000€ in bar.",
-   "wert": 20000.0,
-   "ende": "2026-12-20",
-   "link": "https://netzwerk.adsplash.de/modules/affili/frontend/campaign/gewinnarena,20,000,eur,gewinnspiel_464.html?idPartner=578&idCampaignAd=0&subId=&subIdentifier=&",
-   "quelle": "Sparwelt",
-   "anbieter": "Seven.One Entertainment Group GmbH",
-   "teilnahme": "",
-   "flags": {
-    "newsletter": false,
-    "registrierung": false,
-    "app": false,
-    "kauf": false,
-    "frage": false,
-    "social": false,
-    "taeglich": false,
-    "umfrage": false,
-    "kalender": false,
-    "werbung": true
-   },
-   "id": "891580408fb6",
-   "neu_seit": "2026-12-10"
   },
   {
    "titel": "Condor Adventskalender 2026 Gewinnspiel",
@@ -3271,30 +3247,6 @@
     "werbung": false
    },
    "id": "e6ca65574039",
-   "neu_seit": "2026-12-18"
-  },
-  {
-   "titel": "Gewinne ein individuelles Dankeschön-Geschenk im Wert 200 € für einen besonderen Menschen in Niedersachsen",
-   "gewinn": "24x Individuelles Geschenk nach Wahl im Wert von bis zu 200 € (z. B. Zoo-Familienausflug, Kopfhörer, Yogakurs) für eine andere Person",
-   "wert": 4800.0,
-   "ende": "2026-12-20",
-   "link": "https://www.ndr.de/ndr1niedersachsen/niedersachsen-sagt-danke-der-ndr-adventskalender,adventskalender-858.html",
-   "quelle": "myStipendium",
-   "anbieter": "NDR Niedersachsen Adventskalender Dankeschön-Geschenk 2026 - Gewinnspiel",
-   "teilnahme": "Nenne einen besonderen Menschen, der ein Dankeschön verdient hat, und das gewünschte Geschenk. Fülle dazu das Online-Formular aus oder rufe kostenlos unter 0 8000 300 300 an. Die Redaktion wählt aus.",
-   "flags": {
-    "newsletter": false,
-    "registrierung": false,
-    "app": false,
-    "kauf": false,
-    "frage": false,
-    "social": false,
-    "taeglich": true,
-    "umfrage": false,
-    "kalender": true,
-    "werbung": false
-   },
-   "id": "c198859ae806",
    "neu_seit": "2026-12-18"
   },
   {
@@ -6514,30 +6466,6 @@
    "neu_seit": "2026-12-18"
   },
   {
-   "titel": "Gewinne einen Wunschgutschein im Wert von 200 €",
-   "gewinn": "3x Wunschgutschein im Wert von 200 €",
-   "wert": 600.0,
-   "ende": "2026-12-20",
-   "link": "https://www.mystipendium.de/goto/aktion-mensch-newsletter.de/wunschgutschein?sub1=kostenlose-gewinnspiele",
-   "quelle": "myStipendium",
-   "anbieter": "Aktion Mensch Wunschgutscheine 2026 - Gewinnspiel",
-   "teilnahme": "Abonniere Newsletter für gratis Gewinnspiel-Teilnahme.",
-   "flags": {
-    "newsletter": true,
-    "registrierung": false,
-    "app": false,
-    "kauf": false,
-    "frage": false,
-    "social": false,
-    "taeglich": false,
-    "umfrage": false,
-    "kalender": false,
-    "werbung": false
-   },
-   "id": "62d1384f3dec",
-   "neu_seit": "2026-12-18"
-  },
-  {
    "titel": "Gewinne Brettspiele bzw. Brettspielpakete von Pegasus Spiele",
    "gewinn": "24x Brettspiele bzw. Brettspielpakete (täglich vom 1. bis 24. Dezember)",
    "wert": 600.0,
@@ -7375,54 +7303,6 @@
     "werbung": false
    },
    "id": "4c0f4683811f",
-   "neu_seit": "2026-12-18"
-  },
-  {
-   "titel": "Gewinne einen 200€ Wunschgutschein",
-   "gewinn": "3x Wunschgutschein im Wert von je 200€",
-   "wert": 200.0,
-   "ende": "2026-12-20",
-   "link": "https://netzwerk.adsplash.de/modules/affili/frontend/campaign/aktion,mensch,wunschgustchein,gewinnspiel,_478.html?idPartner=578&idCampaignAd=0&subId=&subIdentifier=&",
-   "quelle": "Sparwelt",
-   "anbieter": "Aktion Mensch e.V.",
-   "teilnahme": ".",
-   "flags": {
-    "newsletter": true,
-    "registrierung": false,
-    "app": false,
-    "kauf": false,
-    "frage": false,
-    "social": false,
-    "taeglich": false,
-    "umfrage": false,
-    "kalender": false,
-    "werbung": false
-   },
-   "id": "fa4a2a5af4d8",
-   "neu_seit": "2026-12-10"
-  },
-  {
-   "titel": "Gewinne eine von vier bellaflora Geschenkkarten im Wert von je 50 €",
-   "gewinn": "4x bellaflora Geschenkkarte im Wert von 50 €",
-   "wert": 200.0,
-   "ende": "2026-12-20",
-   "link": "https://www.woman.at/gewinnspiele/bellaflora-geschenkkarte-gewinnen",
-   "quelle": "myStipendium",
-   "anbieter": "Woman bellaflora Geschenkkarte 2026 - Gewinnspiel",
-   "teilnahme": "Fülle die Teilnahmeformular aus.",
-   "flags": {
-    "newsletter": false,
-    "registrierung": false,
-    "app": false,
-    "kauf": false,
-    "frage": false,
-    "social": false,
-    "taeglich": false,
-    "umfrage": false,
-    "kalender": false,
-    "werbung": false
-   },
-   "id": "6d5b89191320",
    "neu_seit": "2026-12-18"
   },
   {
