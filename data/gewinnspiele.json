@@ -1,10 +1,10 @@
 {
- "stand": "2026-12-21T07:17+01:00",
+ "stand": "2026-12-21T11:18+01:00",
  "quellen": {
   "https://www.sparwelt.de/gewinnspiele": 25,
-  "https://www.mystipendium.de/geld/kostenlose-gewinnspiele": 307,
-  "https://www.mystipendium.de/geld/adventskalender-gewinnspiele": 110,
-  "https://www.mystipendium.de/geld/gewinnspiele-heute": "Fehler: HTTP Error 500: Service unavailable (with message)",
+  "https://www.mystipendium.de/geld/kostenlose-gewinnspiele": 304,
+  "https://www.mystipendium.de/geld/adventskalender-gewinnspiele": 109,
+  "https://www.mystipendium.de/geld/gewinnspiele-heute": 14,
   "https://www.mystipendium.de/geld/reise-gewinnen": 167
  },
  "anzahl": 318,
