@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-21T22:56+01:00",
+ "stand": "2026-12-22T07:05+01:00",
  "quellen": {
   "https://www.sparwelt.de/gewinnspiele": 26,
   "https://www.mystipendium.de/geld/kostenlose-gewinnspiele": 304,
@@ -7,7 +7,7 @@
   "https://www.mystipendium.de/geld/gewinnspiele-heute": 14,
   "https://www.mystipendium.de/geld/reise-gewinnen": 167
  },
- "anzahl": 318,
+ "anzahl": 317,
  "gewinnspiele": [
   {
    "titel": "10.000x 50 € REWE Bonus-Guthaben im Adventskalender der REWE App",
@@ -7087,30 +7087,6 @@
     "werbung": true
    },
    "id": "0f6e8e8ef11c",
-   "neu_seit": "2026-12-18"
-  },
-  {
-   "titel": "Gewinne einen Kurzurlaub für 2 Personen",
-   "gewinn": "1x 2 Übernachtungen für 2 Personen in einem von 100 ausgewählten Hotels inkl. Frühstück und Abendessen",
-   "wert": 350.0,
-   "ende": "2026-12-21",
-   "link": "https://www.idingshof-hotel-bramsche.de/newsletter-hotel-idingshof-bramsche",
-   "quelle": "myStipendium",
-   "anbieter": "Idingshof Hotel Osnabrück 2026 - Gewinnspiel",
-   "teilnahme": "Abonniere Newsletter für gratis Gewinnspiel-Teilnahme.",
-   "flags": {
-    "newsletter": true,
-    "registrierung": false,
-    "app": false,
-    "kauf": false,
-    "frage": false,
-    "social": false,
-    "taeglich": false,
-    "umfrage": false,
-    "kalender": false,
-    "werbung": false
-   },
-   "id": "750ae6965408",
    "neu_seit": "2026-12-18"
   },
   {
