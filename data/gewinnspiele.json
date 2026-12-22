@@ -1,13 +1,13 @@
 {
- "stand": "2026-12-22T07:05+01:00",
+ "stand": "2026-12-22T11:07+01:00",
  "quellen": {
   "https://www.sparwelt.de/gewinnspiele": 26,
-  "https://www.mystipendium.de/geld/kostenlose-gewinnspiele": 304,
+  "https://www.mystipendium.de/geld/kostenlose-gewinnspiele": 301,
   "https://www.mystipendium.de/geld/adventskalender-gewinnspiele": 109,
-  "https://www.mystipendium.de/geld/gewinnspiele-heute": 14,
-  "https://www.mystipendium.de/geld/reise-gewinnen": 167
+  "https://www.mystipendium.de/geld/gewinnspiele-heute": 100,
+  "https://www.mystipendium.de/geld/reise-gewinnen": 165
  },
- "anzahl": 317,
+ "anzahl": 315,
  "gewinnspiele": [
   {
    "titel": "10.000x 50 € REWE Bonus-Guthaben im Adventskalender der REWE App",
@@ -449,7 +449,7 @@
    "link": "https://funnel.doktorabc.com/advent/calendars",
    "quelle": "myStipendium",
    "anbieter": "DoktorABC Adventskalender 2026 - Gewinnspiel",
-   "teilnahme": "Kostenlos anmelden und ab 1. Dezember täglich ein Türchen öffnen. .",
+   "teilnahme": "Kostenlos anmelden und ab 1. Dezember täglich ein Türchen öffnen.",
    "flags": {
     "newsletter": false,
     "registrierung": true,
@@ -559,30 +559,6 @@
     "werbung": false
    },
    "id": "ee1b449e6983",
-   "neu_seit": "2026-12-18"
-  },
-  {
-   "titel": "Gewinne ein Auto",
-   "gewinn": "2x ein Auto z.B. VW Taigo (zweimal jährlich)",
-   "wert": 40000.0,
-   "ende": null,
-   "link": "https://www.mystipendium.de/goto/nielseniq.com/auto-gewinnen?sub1=kostenlose-gewinnspiele",
-   "quelle": "myStipendium",
-   "anbieter": "NIQ Auto 2025 - Gewinnspiel",
-   "teilnahme": "Registriere Dich kostenlos online mit wenigen Klicks. Alle Panelnehmer, die seit mindestens einem Jahr im Panel vertreten sind, machen zweimal im Jahr bei einem Gewinnspiel mit.",
-   "flags": {
-    "newsletter": false,
-    "registrierung": true,
-    "app": false,
-    "kauf": false,
-    "frage": false,
-    "social": false,
-    "taeglich": false,
-    "umfrage": false,
-    "kalender": false,
-    "werbung": true
-   },
-   "id": "fa9a20fd39cd",
    "neu_seit": "2026-12-18"
   },
   {
@@ -2890,30 +2866,6 @@
    "neu_seit": "2026-12-18"
   },
   {
-   "titel": "*NEU* Gewinne eine Traumreise nach Sri Lanka",
-   "gewinn": "1x 15 Tage Rundreise & Baden Sri Lanka an der Westküste– Flug inklusive",
-   "wert": 5199.0,
-   "ende": "2027-04-30",
-   "link": "https://www.rundreisen.de/de/rundreisen/gewinnspiel.html",
-   "quelle": "myStipendium",
-   "anbieter": "Rundreisen.de Sri Lanka 2026 - Gewinnspiel",
-   "teilnahme": "Fülle das Teilnahmeformular aus.",
-   "flags": {
-    "newsletter": false,
-    "registrierung": false,
-    "app": false,
-    "kauf": false,
-    "frage": false,
-    "social": false,
-    "taeglich": false,
-    "umfrage": false,
-    "kalender": false,
-    "werbung": false
-   },
-   "id": "cfa6d31f3333",
-   "neu_seit": "2026-12-20"
-  },
-  {
    "titel": "Gewinne 1 von 3 Familien-Auszeiten in der Schweiz",
    "gewinn": "3x 3-Tages-Matterhorn Gotthard Pass für 2 Erwachsene und 2 Kinder inkl. 2 Übernachtungen mit Halbpension im Golfhotel Riederhof auf der Riederalp",
    "wert": 5100.0,
@@ -3538,6 +3490,30 @@
    "neu_seit": "2026-12-18"
   },
   {
+   "titel": "Gewinne Schmuckstücke und Uhren im Magic Moments Adventskalender",
+   "gewinn": "24x Schmuckstück oder Uhr (je ein Preis pro Türchen)",
+   "wert": 3600.0,
+   "ende": "2026-12-24",
+   "link": "https://mymagicmoments.de/adventskalender-2026/",
+   "quelle": "myStipendium",
+   "anbieter": "Magic Moments Adventskalender 2026 - Gewinnspiel",
+   "teilnahme": "Öffne täglich das jeweilige Türchen des Adventskalenders und fülle das Teilnahmeformular mit dem Lösungsvorschlag aus. Mitmachen kannst Du jeweils bis 23:59 Uhr.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": true,
+    "social": false,
+    "taeglich": true,
+    "umfrage": false,
+    "kalender": true,
+    "werbung": false
+   },
+   "id": "2dc2887c828f",
+   "neu_seit": "2026-12-18"
+  },
+  {
    "titel": "Gewinne täglich 96-Fanartikel, Trikots, Eintrittskarten und Erlebnispreise",
    "gewinn": "24x Tagesgewinne (Fanartikel, Trikots, Eintrittskarten und Erlebnispreise)",
    "wert": 3600.0,
@@ -3655,30 +3631,6 @@
     "werbung": false
    },
    "id": "9f14643bd3d6",
-   "neu_seit": "2026-12-18"
-  },
-  {
-   "titel": "Gewinne Schmuckstücke und Uhren im Magic Moments Adventskalender",
-   "gewinn": "24x Schmuckstück oder Uhr (je ein Preis pro Türchen)",
-   "wert": 3600.0,
-   "ende": null,
-   "link": "https://mymagicmoments.de/adventskalender-2026/",
-   "quelle": "myStipendium",
-   "anbieter": "Magic Moments Adventskalender 2026 - Gewinnspiel",
-   "teilnahme": "Öffne täglich das jeweilige Türchen des Adventskalenders und fülle das Teilnahmeformular mit dem Lösungsvorschlag aus. Teilnahmeschluss ist jeweils um 23:59 Uhr.",
-   "flags": {
-    "newsletter": false,
-    "registrierung": false,
-    "app": false,
-    "kauf": false,
-    "frage": true,
-    "social": false,
-    "taeglich": true,
-    "umfrage": false,
-    "kalender": true,
-    "werbung": false
-   },
-   "id": "2dc2887c828f",
    "neu_seit": "2026-12-18"
   },
   {
