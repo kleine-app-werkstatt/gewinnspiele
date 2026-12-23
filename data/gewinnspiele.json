@@ -1,13 +1,13 @@
 {
- "stand": "2026-12-22T22:55+01:00",
+ "stand": "2026-12-23T07:04+01:00",
  "quellen": {
   "https://www.sparwelt.de/gewinnspiele": 26,
   "https://www.mystipendium.de/geld/kostenlose-gewinnspiele": 301,
   "https://www.mystipendium.de/geld/adventskalender-gewinnspiele": 109,
-  "https://www.mystipendium.de/geld/gewinnspiele-heute": 100,
+  "https://www.mystipendium.de/geld/gewinnspiele-heute": 99,
   "https://www.mystipendium.de/geld/reise-gewinnen": 165
  },
- "anzahl": 315,
+ "anzahl": 314,
  "gewinnspiele": [
   {
    "titel": "10.000x 50 € REWE Bonus-Guthaben im Adventskalender der REWE App",
@@ -4039,30 +4039,6 @@
     "werbung": true
    },
    "id": "66a7889512ca",
-   "neu_seit": "2026-12-18"
-  },
-  {
-   "titel": "*NEU* Gewinne alltours-Reisegutschein im Wert von 2.500 €",
-   "gewinn": "1x alltours-Reisegutschein im Wert von 2.500 €",
-   "wert": 2500.0,
-   "ende": "2026-12-22",
-   "link": "https://www.mystipendium.de/goto/gewinnarena.de/joko-klaas-gegen-pro7-folge-5-reisegutschein-2500-euro-alltours-11-26?sub1=kostenlose-gewinnspiele",
-   "quelle": "myStipendium",
-   "anbieter": "Gewinnarena Joko & Klaas gegen ProSieben alltours Reisegutschein 2026 - Gewinnspiel",
-   "teilnahme": "Registriere Dich kostenlos online mit wenigen Klicks.",
-   "flags": {
-    "newsletter": false,
-    "registrierung": true,
-    "app": false,
-    "kauf": false,
-    "frage": false,
-    "social": false,
-    "taeglich": false,
-    "umfrage": false,
-    "kalender": false,
-    "werbung": true
-   },
-   "id": "dce68ba9d35f",
    "neu_seit": "2026-12-18"
   },
   {
