@@ -1,11 +1,11 @@
 {
- "stand": "2026-12-25T07:09+01:00",
+ "stand": "2026-12-25T11:04+01:00",
  "quellen": {
   "https://www.sparwelt.de/gewinnspiele": 18,
-  "https://www.mystipendium.de/geld/kostenlose-gewinnspiele": 290,
-  "https://www.mystipendium.de/geld/adventskalender-gewinnspiele": 108,
+  "https://www.mystipendium.de/geld/kostenlose-gewinnspiele": 204,
+  "https://www.mystipendium.de/geld/adventskalender-gewinnspiele": 27,
   "https://www.mystipendium.de/geld/gewinnspiele-heute": 102,
-  "https://www.mystipendium.de/geld/reise-gewinnen": 161
+  "https://www.mystipendium.de/geld/reise-gewinnen": 138
  },
  "anzahl": 224,
  "gewinnspiele": [
