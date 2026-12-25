@@ -1,13 +1,13 @@
 {
- "stand": "2026-12-25T11:04+01:00",
+ "stand": "2026-12-25T20:22+01:00",
  "quellen": {
   "https://www.sparwelt.de/gewinnspiele": 18,
-  "https://www.mystipendium.de/geld/kostenlose-gewinnspiele": 204,
+  "https://www.mystipendium.de/geld/kostenlose-gewinnspiele": 208,
   "https://www.mystipendium.de/geld/adventskalender-gewinnspiele": 27,
   "https://www.mystipendium.de/geld/gewinnspiele-heute": 102,
-  "https://www.mystipendium.de/geld/reise-gewinnen": 138
+  "https://www.mystipendium.de/geld/reise-gewinnen": 139
  },
- "anzahl": 224,
+ "anzahl": 228,
  "gewinnspiele": [
   {
    "titel": "Gewinne einen BMW i4 Gran Coupe, Genussreise oder Ferrero Pralinen",
@@ -706,6 +706,30 @@
    "neu_seit": "2026-12-18"
   },
   {
+   "titel": "*NEU* Gewinne einen Wohnwagen im Wert von über 20.000 €",
+   "gewinn": "1x Dethleffs c’joy Active 480 QLK im Wert von 24.877 €",
+   "wert": 24877.0,
+   "ende": "2027-02-28",
+   "link": "https://www.instagram.com/reel/DhSnWTLxrM8/",
+   "quelle": "myStipendium",
+   "anbieter": "Güma Reisemobile Wohnwagen 2026 - Gewinnspiel",
+   "teilnahme": "Fülle das Teilnahmeformular aus.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": false,
+    "social": true,
+    "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
+    "werbung": false
+   },
+   "id": "95a397bff8ef",
+   "neu_seit": "2026-12-25"
+  },
+  {
    "titel": "Gewinne ein Opel Corsa",
    "gewinn": "1x Opel Corsa Edition, 1,2 Direct Injection Turbo in Voltaik Blau (Metallic)",
    "wert": 22890.0,
@@ -1040,6 +1064,30 @@
    },
    "id": "ee69ca2bcdec",
    "neu_seit": "2026-12-18"
+  },
+  {
+   "titel": "*NEU* Gewinne einen BMW M5 Touring oder BMW M4 Coupé für 6 Monate",
+   "gewinn": "1x BMW M5 Touring oder BMW M4 Coupé für Nutzungszeitraum sechs Monate inkl. 12.000 Freikilometer",
+   "wert": 15000.0,
+   "ende": "2027-01-20",
+   "link": "https://www.bmw.de/de/mehr-bmw/landingpage/bmw-Winter-Special-2026.html",
+   "quelle": "myStipendium",
+   "anbieter": "BMW Winter Special 2026 - Gewinnspiel",
+   "teilnahme": "Fülle das Gewinnspielformular aus.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": false,
+    "social": false,
+    "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
+    "werbung": false
+   },
+   "id": "a48e7860a209",
+   "neu_seit": "2026-12-25"
   },
   {
    "titel": "Gewinne eine Städtereise nach Sevilla für zwei Personen im Wert von 4.000 €",
@@ -2000,6 +2048,30 @@
    },
    "id": "7bbd29f3a149",
    "neu_seit": "2026-12-18"
+  },
+  {
+   "titel": "*NEU* Gewinne ein Santa Cruz Vala AL im Wert von 5.000 €",
+   "gewinn": "1x Santa Cruz Vala AL Deore 6200",
+   "wert": 5000.0,
+   "ende": "2027-01-18",
+   "link": "https://velomotion.de/2026/12/santa-cruz-vala-al-deore/",
+   "quelle": "myStipendium",
+   "anbieter": "velomotion Santa Cruz Vala AL 2026 - Gewinnspiel",
+   "teilnahme": "Fülle das Teilnahmeformular aus.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": false,
+    "social": false,
+    "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
+    "werbung": false
+   },
+   "id": "e7472b1203ea",
+   "neu_seit": "2026-12-25"
   },
   {
    "titel": "Gewinne einen Reisegutschein im Wert von 5.000 €",
@@ -4256,6 +4328,30 @@
    },
    "id": "2a12da1f3919",
    "neu_seit": "2026-12-18"
+  },
+  {
+   "titel": "*NEU* Gewinne VIP-Fußballtickets inkl. Anreise",
+   "gewinn": "1x 2 Hospitality-Tickets für ausgewählte Spiele der UEFA Europa League oder der UEFA Conference League inkl. kostenlose FlixBus/FlixTrain Fahrten zum Spiel und zurück",
+   "wert": 800.0,
+   "ende": "2027-04-30",
+   "link": "https://www.flixbus.de/fussball-tickets-gewinnspiel",
+   "quelle": "myStipendium",
+   "anbieter": "Flixbus UEFA Europa League Tickets 2026 - Gewinnspiel",
+   "teilnahme": "Fülle das Teilnahmeformular aus.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": false,
+    "social": false,
+    "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
+    "werbung": false
+   },
+   "id": "e92510bd36c1",
+   "neu_seit": "2026-12-25"
   },
   {
    "titel": "Gewinne einen Aufenthalt im 4 Sterne Superior Hotel Rösslhof im steirischen Ramsau am Dachstein",
