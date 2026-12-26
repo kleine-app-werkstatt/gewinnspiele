@@ -1,13 +1,13 @@
 {
- "stand": "2026-12-25T20:22+01:00",
+ "stand": "2026-12-26T02:19+01:00",
  "quellen": {
   "https://www.sparwelt.de/gewinnspiele": 18,
   "https://www.mystipendium.de/geld/kostenlose-gewinnspiele": 208,
   "https://www.mystipendium.de/geld/adventskalender-gewinnspiele": 27,
-  "https://www.mystipendium.de/geld/gewinnspiele-heute": 102,
+  "https://www.mystipendium.de/geld/gewinnspiele-heute": 100,
   "https://www.mystipendium.de/geld/reise-gewinnen": 139
  },
- "anzahl": 228,
+ "anzahl": 225,
  "gewinnspiele": [
   {
    "titel": "Gewinne einen BMW i4 Gran Coupe, Genussreise oder Ferrero Pralinen",
@@ -202,7 +202,7 @@
    "neu_seit": "2026-12-24"
   },
   {
-   "titel": "*NEU* Gewinne einen BMW 330e xDrive Touring, iPhone Air und tägliche Sofortpreise",
+   "titel": "Gewinne einen BMW 330e xDrive Touring, iPhone Air und tägliche Sofortpreise",
    "gewinn": "1x BMW 330e xDrive Touring; 5x iPhone Air Lichtgold; 55x Stoov Wärmekissen; 555x ALDI Gutschein im Wert von 10 €; 1.555x Back-Set Herz-Springform und Timer",
    "wert": 86000.0,
    "ende": "2026-12-27",
@@ -586,7 +586,7 @@
    "neu_seit": "2026-12-18"
   },
   {
-   "titel": "*NEU* Gewinne 30.000 €",
+   "titel": "Gewinne 30.000 €",
    "gewinn": "1x 30.000 € (zur Verfügung gestellt von alltours)",
    "wert": 30000.0,
    "ende": "2027-01-02",
@@ -802,30 +802,6 @@
    "neu_seit": "2026-12-18"
   },
   {
-   "titel": "Gewinne Hotelübernachtungen, Genusstour, Dinner beim Koch des Jahres u.v.m. im GaultMillau Adventskalender",
-   "gewinn": "25x wechselnde Preise (Luxushotelaufenthalte, Gourmet-Dinner und Gutscheine)",
-   "wert": 20000.0,
-   "ende": "2026-12-25",
-   "link": "https://www.gaultmillau.ch/adventskalender-2026",
-   "quelle": "myStipendium",
-   "anbieter": "GaultMillau Adventskalender 2026 - Gewinnspiel",
-   "teilnahme": "Fülle das Teilnahmeformular aus.",
-   "flags": {
-    "newsletter": false,
-    "registrierung": false,
-    "app": false,
-    "kauf": false,
-    "frage": false,
-    "social": false,
-    "taeglich": true,
-    "umfrage": false,
-    "kalender": true,
-    "werbung": false
-   },
-   "id": "8dc9bc41b906",
-   "neu_seit": "2026-12-18"
-  },
-  {
    "titel": "Gewinne ein Bike u.v.m. im Adventskalender von Rick Zabel",
    "gewinn": "24x wechselnde Preise (z.B. Fahrräder, Reisekoffer, Gutscheine)",
    "wert": 20000.0,
@@ -919,30 +895,6 @@
     "werbung": false
    },
    "id": "b7f4d7fe68a5",
-   "neu_seit": "2026-12-18"
-  },
-  {
-   "titel": "Gewinne Preise aus der Welt von Beauty, Fashion, Schmuck, Uhren, Technik und Interior sowie luxuriöse Hotel-Auszeiten",
-   "gewinn": "25x wechselnde Tagespreise (z.B. High-Tech-Gadgets, Beauty-Produkten, Accessoires, Fashion-Pieces, Interior-Highlights und Ferien-Weekends in Top-Hotels)",
-   "wert": 16000.0,
-   "ende": "2026-12-25",
-   "link": "https://www.stilpalast.ch/calendar/adventskalender-2026/",
-   "quelle": "myStipendium",
-   "anbieter": "Stilpalast Adventskalender 2026 - Gewinnspiel",
-   "teilnahme": "Öffne das jeweilige Türchen und fülle das Gewinnspiel-Formular aus.",
-   "flags": {
-    "newsletter": false,
-    "registrierung": false,
-    "app": false,
-    "kauf": false,
-    "frage": false,
-    "social": false,
-    "taeglich": true,
-    "umfrage": false,
-    "kalender": true,
-    "werbung": false
-   },
-   "id": "3b065c5adeee",
    "neu_seit": "2026-12-18"
   },
   {
@@ -1066,7 +1018,7 @@
    "neu_seit": "2026-12-18"
   },
   {
-   "titel": "*NEU* Gewinne einen BMW M5 Touring oder BMW M4 Coupé für 6 Monate",
+   "titel": "Gewinne einen BMW M5 Touring oder BMW M4 Coupé für 6 Monate",
    "gewinn": "1x BMW M5 Touring oder BMW M4 Coupé für Nutzungszeitraum sechs Monate inkl. 12.000 Freikilometer",
    "wert": 15000.0,
    "ende": "2027-01-20",
@@ -2362,7 +2314,7 @@
    "neu_seit": "2026-12-18"
   },
   {
-   "titel": "*NEU* Gewinne 6 Monate Fahrspaß mit dem Hyundai IONIQ 3",
+   "titel": "Gewinne 6 Monate Fahrspaß mit dem Hyundai IONIQ 3",
    "gewinn": "1x Hyundai IONIQ 3 für sechs Monate kostenlos zu fahren inkl. Versicherung, Wartung und Leasingschutz",
    "wert": 3600.0,
    "ende": "2027-01-11",
@@ -2434,7 +2386,7 @@
    "neu_seit": "2026-12-18"
   },
   {
-   "titel": "*NEU* Gewinne ein E-Mountainbike im Wert von 3.499 €",
+   "titel": "Gewinne ein E-Mountainbike im Wert von 3.499 €",
    "gewinn": "1x Aventon Current REC E-Mountainbike im Wert von 3499 €",
    "wert": 3499.0,
    "ende": "2027-01-05",
@@ -2503,30 +2455,6 @@
     "werbung": false
    },
    "id": "b4b922425801",
-   "neu_seit": "2026-12-18"
-  },
-  {
-   "titel": "24 Türchen mit über 50 veganen Preisen im Iss Happy Adventskalender",
-   "gewinn": "1x Entsafter; 1x Geschenkpaket mit pflanzlichen Leckereien; 1x Nahrungsergänzung; 1x Naturkosmetik; 1x nachhaltige Mode; 1x Küchenhelfer",
-   "wert": 3000.0,
-   "ende": "2026-12-25",
-   "link": "https://www.isshappy.de/veganer-adventskalender/",
-   "quelle": "myStipendium",
-   "anbieter": "IssHappy Veganer Adventskalender 2026 - Gewinnspiel",
-   "teilnahme": "Öffne das jeweilige Kalendertürchen und hinterlasse innerhalb von 24 Stunden einen Kommentar unter dem Blogbeitrag. Gib dabei eine gültige E-Mail-Adresse an.",
-   "flags": {
-    "newsletter": false,
-    "registrierung": false,
-    "app": false,
-    "kauf": false,
-    "frage": false,
-    "social": false,
-    "taeglich": true,
-    "umfrage": false,
-    "kalender": true,
-    "werbung": false
-   },
-   "id": "cdb7beacabde",
    "neu_seit": "2026-12-18"
   },
   {
@@ -3562,7 +3490,7 @@
    "neu_seit": "2026-12-18"
   },
   {
-   "titel": "*NEU* Gewinne eine Genussreise ins fränkische Weinland mit Dinner, Weinbegleitung und 2 Übernachtungen",
+   "titel": "Gewinne eine Genussreise ins fränkische Weinland mit Dinner, Weinbegleitung und 2 Übernachtungen",
    "gewinn": "1x Reise ins Weinbaugebiet Franken inkl. Dinner und Weinbegleitung mit zwei Übernachtungen (eigene Anreise); 1x Gusseisenbräter von Staub in Grün und ein Weinpaket mit drei fränkischen Weinen; 2x Sechs Weingläser UNOPlus und ein Weinpaket mit drei fränkischen Weinen; 6x Weinpaket mit drei fränkische",
    "wert": 1260.0,
    "ende": "2027-02-16",
