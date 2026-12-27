@@ -1,13 +1,13 @@
 {
- "stand": "2026-12-26T19:12+01:00",
+ "stand": "2026-12-27T01:57+01:00",
  "quellen": {
-  "https://www.sparwelt.de/gewinnspiele": 18,
+  "https://www.sparwelt.de/gewinnspiele": 16,
   "https://www.mystipendium.de/geld/kostenlose-gewinnspiele": 205,
   "https://www.mystipendium.de/geld/adventskalender-gewinnspiele": 25,
   "https://www.mystipendium.de/geld/gewinnspiele-heute": 100,
   "https://www.mystipendium.de/geld/reise-gewinnen": 137
  },
- "anzahl": 225,
+ "anzahl": 215,
  "gewinnspiele": [
   {
    "titel": "Gewinne einen BMW i4 Gran Coupe, Genussreise oder Ferrero Pralinen",
@@ -250,54 +250,6 @@
    "neu_seit": "2026-12-18"
   },
   {
-   "titel": "Gewinne einen BMW X3 20 xDrive",
-   "gewinn": "1x BMW X3 20 xDrive in Dune Grey metallic",
-   "wert": 75740.0,
-   "ende": "2026-12-26",
-   "link": "https://www.lidl.de/c/lidl-gewinnspiele/s10019702",
-   "quelle": "myStipendium",
-   "anbieter": "Lidl BMW X3 20 xDrive 2026 - Gewinnspiel",
-   "teilnahme": "Gib auf der Aktionsseite deine E-Mail-Adresse an, willige in den Erhalt des Lidl-Newsletters ein und klicke auf „Jetzt teilnehmen“.",
-   "flags": {
-    "newsletter": true,
-    "registrierung": false,
-    "app": false,
-    "kauf": false,
-    "frage": false,
-    "social": false,
-    "taeglich": false,
-    "umfrage": false,
-    "kalender": false,
-    "werbung": false
-   },
-   "id": "78939ce5b441",
-   "neu_seit": "2026-12-18"
-  },
-  {
-   "titel": "Gewinne eine von 27 Reisen – von Zell am See über Kroatien bis Hurghada",
-   "gewinn": "24x Tagesgewinn (Reise, je ein Gewinn pro Türchen); HolidayCheck Club Punkte je nach erreichtem Level (100, 300 oder 500 Punkte)",
-   "wert": 70000.0,
-   "ende": "2026-12-26",
-   "link": "https://www.holidaycheck.de/adventskalender",
-   "quelle": "myStipendium",
-   "anbieter": "HolidayCheck Adventskalender Traumreisen 2026 - Gewinnspiel",
-   "teilnahme": "Öffne täglich ein Türchen, schau Dir das Video an, beantworte die Gewinnspielfrage und klicke nach Login bzw. Registrierung im MeinHolidayCheck-Konto auf „Jetzt mitmachen“. Verpasste Türchen können bis zum 26. Dezember nachgeholt werden.",
-   "flags": {
-    "newsletter": false,
-    "registrierung": true,
-    "app": false,
-    "kauf": false,
-    "frage": true,
-    "social": false,
-    "taeglich": true,
-    "umfrage": false,
-    "kalender": true,
-    "werbung": false
-   },
-   "id": "8c02dc606566",
-   "neu_seit": "2026-12-18"
-  },
-  {
    "titel": "Gewinne einen Cupra Raval oder ein smart #2 im Gesamtwert von 70.000 €",
    "gewinn": "1x Cupra Raval im Wert von 45.250 €; 1x smart #2 im Wert von 24.490 €",
    "wert": 70000.0,
@@ -370,30 +322,6 @@
    "neu_seit": "2026-12-18"
   },
   {
-   "titel": "Gewinne Hotelgutscheine, Flüge und Sachpreise im Gesamtwert von über 50.000 €",
-   "gewinn": "26x Hotelgutschein (täglicher Hauptgewinn, z.B. 7 Nächte All Inclusive plus im Lindos Imperial Resort & Spa auf Rhodos); 5x passende Flüge zum Hotelgutschein (an den Adventssonntagen und am 26.12.2026); 1x Reisegepäck; 1x Fototechnik; 1x Gutscheine und Rabatt-Codes für Foto-Produkte; 20 % Rabatt-Cod",
-   "wert": 50000.0,
-   "ende": "2026-12-26",
-   "link": "https://www.schauinsland-reisen.de/gewinnspiele/adventskalender",
-   "quelle": "myStipendium",
-   "anbieter": "schauinsland-reisen Adventskalender 2026 - Gewinnspiel",
-   "teilnahme": "Öffne täglich ein Türchen im Online-Adventskalender und fülle das Teilnahmeformular per E-Mail-Registrierung aus.",
-   "flags": {
-    "newsletter": false,
-    "registrierung": true,
-    "app": false,
-    "kauf": false,
-    "frage": false,
-    "social": false,
-    "taeglich": true,
-    "umfrage": false,
-    "kalender": true,
-    "werbung": false
-   },
-   "id": "3fc4871699e3",
-   "neu_seit": "2026-12-18"
-  },
-  {
    "titel": "Gewinne 50.000 € Bargeld oder ein neues VW Tiguan-Auto",
    "gewinn": "1x 50.000 € Bargeld gewinnen; 1x VW Tiguan-Auto gewinnen im Wert von 50.000 €",
    "wert": 50000.0,
@@ -463,78 +391,6 @@
     "werbung": true
    },
    "id": "c71528764035",
-   "neu_seit": "2026-12-18"
-  },
-  {
-   "titel": "t-online Adventskalender: Malediven-Reise für zwei gewinnen",
-   "gewinn": "Hauptgewinn: Reise auf die Malediven für zwei Personen von Emirates Holidays im Wert von 10.000 €; Tagespreise von Segway, ECOVACS, Nintendo, Liebherr und vieles mehr",
-   "wert": 37000.0,
-   "ende": "2026-12-26",
-   "link": "https://www.t-online.de/adventskalender/?utm_source=mystipendium_de&utm_medium=list_item&utm_campaign=adventskalender_toplistpages",
-   "quelle": "myStipendium",
-   "anbieter": "",
-   "teilnahme": "Gratis registrieren, Türchen öffnen, Daumen drücken. Mitmachen geht bis 26.12.",
-   "flags": {
-    "newsletter": false,
-    "registrierung": true,
-    "app": false,
-    "kauf": false,
-    "frage": false,
-    "social": false,
-    "taeglich": true,
-    "umfrage": false,
-    "kalender": true,
-    "werbung": false
-   },
-   "id": "72e67083aada",
-   "neu_seit": "2026-12-18"
-  },
-  {
-   "titel": "FOCUS online Adventskalender: 10.000 € Cash gewinnen",
-   "gewinn": "Hauptgewinn: 10.000 € Cash von der Deutschen Fernsehlotterie; Reisen: Thailand-Urlaub für zwei mit Emirates Holidays, A-ROSA, nicko cruises; Technik und Haushalt: Segway, ECOVACS, Nintendo, Jacob Jensen, Russell Hobbs, TITAN, Teufel und vieles mehr",
-   "wert": 33000.0,
-   "ende": "2026-12-26",
-   "link": "https://games.focus.de/adventskalender/?utm_source=mystipendium_de&utm_medium=list_item&utm_campaign=adventskalender_toplistpages",
-   "quelle": "myStipendium",
-   "anbieter": "",
-   "teilnahme": "Ohne Kosten registrieren und bis 26.12. Türchen öffnen.",
-   "flags": {
-    "newsletter": false,
-    "registrierung": true,
-    "app": false,
-    "kauf": false,
-    "frage": false,
-    "social": false,
-    "taeglich": true,
-    "umfrage": false,
-    "kalender": true,
-    "werbung": false
-   },
-   "id": "c0b56f8d1b05",
-   "neu_seit": "2026-12-18"
-  },
-  {
-   "titel": "Adventskalender von bild.de: 10.000 € in bar von ATU gewinnen",
-   "gewinn": "Hauptgewinn: 10.000 € in bar von ATU; Tagespreise: Segway, Nintendo, Teufel, Metz, Emirates Holidays, Jacob Jensen, ECOVACS, Sennheiser und vieles mehr; Garantiert: 20-€-Gutschein von Lidl Reisen & Experiences ab zehn Losen",
-   "wert": 32500.0,
-   "ende": "2026-12-26",
-   "link": "https://spiele.bild.de/adventskalender/?utm_source=mystipendium_de&utm_medium=list_item&utm_campaign=adventskalender_toplistpages",
-   "quelle": "myStipendium",
-   "anbieter": "",
-   "teilnahme": "Gratis anmelden und täglich spielen, möglich bis 26.12.",
-   "flags": {
-    "newsletter": false,
-    "registrierung": true,
-    "app": false,
-    "kauf": false,
-    "frage": false,
-    "social": false,
-    "taeglich": true,
-    "umfrage": false,
-    "kalender": true,
-    "werbung": false
-   },
-   "id": "aff9fd5f26ab",
    "neu_seit": "2026-12-18"
   },
   {
@@ -658,30 +514,6 @@
    "neu_seit": "2026-12-18"
   },
   {
-   "titel": "connect Adventskalender: Kreuzfahrt mit TUI Cruises gewinnen",
-   "gewinn": "Hauptgewinn: zehntägige Kreuzfahrt für zwei auf der Mein Schiff Flow im April 2027, Wert 5.000 €, von TUI Cruises; Technik: Segway, Metz, EIZO, Liebherr, Nintendo, ECOVACS; Gutscheine: Aldiana, Lotterie Günther und vieles mehr",
-   "wert": 27250.0,
-   "ende": "2026-12-26",
-   "link": "https://spiele.connect.de/adventskalender/?utm_source=mystipendium_de&utm_medium=list_item&utm_campaign=adventskalender_toplistpages",
-   "quelle": "myStipendium",
-   "anbieter": "",
-   "teilnahme": "Kostenlos, jeden Tag eine kurze Quizrunde. Wer bis 26.12. dabei ist, hat die Chance auf die Kreuzfahrt.",
-   "flags": {
-    "newsletter": false,
-    "registrierung": false,
-    "app": false,
-    "kauf": false,
-    "frage": true,
-    "social": false,
-    "taeglich": true,
-    "umfrage": true,
-    "kalender": true,
-    "werbung": false
-   },
-   "id": "b7ea93842890",
-   "neu_seit": "2026-12-18"
-  },
-  {
    "titel": "Gewinne eines von zehn Clayton E-Bikes",
    "gewinn": "10x Clayton E-Bike",
    "wert": 24990.0,
@@ -775,30 +607,6 @@
     "werbung": false
    },
    "id": "ea1d58e409cc",
-   "neu_seit": "2026-12-18"
-  },
-  {
-   "titel": "Zaphira Games Adventskalender: 5.000 € Cash gewinnen",
-   "gewinn": "Hauptgewinn: 5.000 € Cash von ATU; Technik und Haushalt: Segway, Russell Hobbs, iRobot Roomba, Nintendo, sonoro, Tineco, Severin, JBL; Reisen: Auszeit in Wien mit Ameropa und vieles mehr",
-   "wert": 21000.0,
-   "ende": "2026-12-26",
-   "link": "https://zaphira.games/adventskalender/?utm_source=mystipendium_de&utm_medium=list_item&utm_campaign=adventskalender_toplistpages",
-   "quelle": "myStipendium",
-   "anbieter": "",
-   "teilnahme": "Kostenlos anmelden und ab 1. Dezember täglich ein Türchen öffnen. Für den Hauptgewinn kannst Du bis 26.12. mitspielen.",
-   "flags": {
-    "newsletter": false,
-    "registrierung": true,
-    "app": false,
-    "kauf": false,
-    "frage": false,
-    "social": false,
-    "taeglich": true,
-    "umfrage": false,
-    "kalender": true,
-    "werbung": false
-   },
-   "id": "809e9c3cfee5",
    "neu_seit": "2026-12-18"
   },
   {
@@ -1256,30 +1064,6 @@
    },
    "id": "aba6260fe12b",
    "neu_seit": "2026-12-18"
-  },
-  {
-   "titel": "Eine Malediven-Reise als Hauptgewinn",
-   "gewinn": "24 Tagespreise im Gesamtwert von 27.000€ aus den Kategorien Reisen, Technik und Freizeit von Berge & Meer, Segway, Samsung, PLAYMOBIL, Philips, Nintendo und vieles mehr.",
-   "wert": 10000.0,
-   "ende": "2026-12-26",
-   "link": "https://www.t-online.de/spiele/online-adventskalender/id_101395860/adventskalender-gewinnspiel-2026-jetzt-mitmachen-kostenlos-online.html",
-   "quelle": "Sparwelt",
-   "anbieter": "Ströer Digital Publishing GmbH",
-   "teilnahme": ".",
-   "flags": {
-    "newsletter": false,
-    "registrierung": false,
-    "app": false,
-    "kauf": false,
-    "frage": true,
-    "social": false,
-    "taeglich": true,
-    "umfrage": true,
-    "kalender": true,
-    "werbung": false
-   },
-   "id": "48473d092fe9",
-   "neu_seit": "2026-12-10"
   },
   {
    "titel": "Gewinne täglich miBaby Babykleidung und Babyartikel",
@@ -3226,30 +3010,6 @@
    "neu_seit": "2026-12-18"
   },
   {
-   "titel": "*NEU* Gewinne einen Campingurlaub inkl. 300 € Taschengeld u.v.m.",
-   "gewinn": "1x Napoleon TravelQ 240 im Wert von 199 €; 1x Teufel Rockster GO 2; 1x 1 Woche Urlaub im Caravan auf dem Campingplatz mit bis zu 4 Personen plus 300 Euro Taschengeld",
-   "wert": 1600.0,
-   "ende": "2026-12-26",
-   "link": "https://www.caravaning.info/advent",
-   "quelle": "myStipendium",
-   "anbieter": "Caravaning Adventsgewinnspiel 2026 - Gewinnspiel",
-   "teilnahme": "Beantworte Adventsfrage und fülle das Formular aus.",
-   "flags": {
-    "newsletter": false,
-    "registrierung": false,
-    "app": false,
-    "kauf": false,
-    "frage": true,
-    "social": false,
-    "taeglich": false,
-    "umfrage": false,
-    "kalender": false,
-    "werbung": false
-   },
-   "id": "c7fc64841001",
-   "neu_seit": "2026-12-20"
-  },
-  {
    "titel": "Gewinne einen Hotelaufenthalt für 2 Personen im Vienna Marriott Hotel u.v.m.",
    "gewinn": "1x 3 Übernachtungen für 2 Personen im Kofortzimmer Waldluft inkl. Verwöhnpension im Hotel Guglwald****; 1x Resch&Frisch Backofen; 3x Superfood Mix",
    "wert": 1500.0,
@@ -5074,19 +4834,19 @@
    "neu_seit": "2026-12-18"
   },
   {
-   "titel": "Gewinne einen BMW X3 20 xDrive",
-   "gewinn": "Ein BMW X3 20 xDrive in Dune Grey metallic",
+   "titel": "Gewinne eine Norwegen-Kreuzfahrt mit Mein Schiff",
+   "gewinn": "Eine Kreuzfahrt „7 Nächte - Vielfalt Norwegens - ab/bis Hamburg“ auf der Mein Schiff Relax, eine Balkonkabine für 2 Personen",
    "wert": 250.0,
-   "ende": "2026-12-26",
-   "link": "https://www.awin1.com/cread.php?awinmid=13936&awinaffid=320207&ued=https%3A%2F%2Fwww.lidl.de%2Fc%2Flidl-gewinnspiele%2Fs10019702",
+   "ende": "2027-01-31",
+   "link": "https://www.awin1.com/cread.php?awinmid=9127&awinaffid=320207&ued=https%3A%2F%2Fwww.meinschiff.com%2Fde%2Fgewinnspiel-galeria",
    "quelle": "Sparwelt",
-   "anbieter": "Lidl Digital Deutschland GmbH & Co. KG",
+   "anbieter": "TUI Cruises GmbH",
    "teilnahme": ".",
    "flags": {
     "newsletter": true,
     "registrierung": false,
     "app": false,
-    "kauf": true,
+    "kauf": false,
     "frage": false,
     "social": false,
     "taeglich": false,
