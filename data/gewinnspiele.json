@@ -1,13 +1,13 @@
 {
- "stand": "2026-12-27T01:57+01:00",
+ "stand": "2026-12-27T12:54+01:00",
  "quellen": {
   "https://www.sparwelt.de/gewinnspiele": 16,
-  "https://www.mystipendium.de/geld/kostenlose-gewinnspiele": 205,
-  "https://www.mystipendium.de/geld/adventskalender-gewinnspiele": 25,
-  "https://www.mystipendium.de/geld/gewinnspiele-heute": 100,
-  "https://www.mystipendium.de/geld/reise-gewinnen": 137
+  "https://www.mystipendium.de/geld/kostenlose-gewinnspiele": 201,
+  "https://www.mystipendium.de/geld/adventskalender-gewinnspiele": 23,
+  "https://www.mystipendium.de/geld/gewinnspiele-heute": 101,
+  "https://www.mystipendium.de/geld/reise-gewinnen": 136
  },
- "anzahl": 215,
+ "anzahl": 216,
  "gewinnspiele": [
   {
    "titel": "Gewinne einen BMW i4 Gran Coupe, Genussreise oder Ferrero Pralinen",
@@ -440,6 +440,30 @@
    },
    "id": "918d17814cbc",
    "neu_seit": "2026-12-18"
+  },
+  {
+   "titel": "Gewinne ein Micro E-Bike 16, Nintendo Switch 2-Konsole, DeLonghi Siebträgermaschine u.v.m.",
+   "gewinn": "10x Micro E-Bike 16“ inkl. Fahrradlicht-Set & 2 Akkus; 10x Nintendo Switch 2-Konsole; 10x DeLonghi Siebträgermaschine „La Specialista Arte White“; 15x höfats Feuerkorb „MOON 45“; 20x JBL Authentics 200 WLAN- & Bluetooth-Lautsprecher; 50x Fujifilm instax mini 13TM (Farbe: Lagoon Green); und 4 weitere",
+   "wert": 32000.0,
+   "ende": "2027-01-03",
+   "link": "https://www.ruegenwalder.de/de/marke/werbung-aktionen/gewinne-nach-deinem-geschmack",
+   "quelle": "myStipendium",
+   "anbieter": "Ruegenwalder Feierabend 2026 - Gewinnspiel",
+   "teilnahme": "Kaufe ein Rügenwalder Mühle Veggie Produkt, lade Deinen Kassenbon in dem Gewinnspielformular hoch und fülle das Formular aus.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": true,
+    "frage": false,
+    "social": false,
+    "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
+    "werbung": false
+   },
+   "id": "8058478af233",
+   "neu_seit": "2026-12-27"
   },
   {
    "titel": "Gewinne 30.000 €",
