@@ -1,13 +1,13 @@
 {
- "stand": "2026-12-28T02:21+01:00",
+ "stand": "2026-12-28T15:32+01:00",
  "quellen": {
   "https://www.sparwelt.de/gewinnspiele": 15,
-  "https://www.mystipendium.de/geld/kostenlose-gewinnspiele": 201,
-  "https://www.mystipendium.de/geld/adventskalender-gewinnspiele": 23,
-  "https://www.mystipendium.de/geld/gewinnspiele-heute": 93,
-  "https://www.mystipendium.de/geld/reise-gewinnen": 136
+  "https://www.mystipendium.de/geld/kostenlose-gewinnspiele": 192,
+  "https://www.mystipendium.de/geld/adventskalender-gewinnspiele": 19,
+  "https://www.mystipendium.de/geld/gewinnspiele-heute": 92,
+  "https://www.mystipendium.de/geld/reise-gewinnen": 134
  },
- "anzahl": 207,
+ "anzahl": 206,
  "gewinnspiele": [
   {
    "titel": "Gewinne einen BMW i4 Gran Coupe, Genussreise oder Ferrero Pralinen",
@@ -4087,30 +4087,6 @@
     "werbung": false
    },
    "id": "7149ff839dbc",
-   "neu_seit": "2026-12-18"
-  },
-  {
-   "titel": "Gewinne drei Nächte in der Radio Bob! Butze",
-   "gewinn": "1x 3 Übernachtungen für 2 Personen im Themenzimmer \"Radio Bob! Butze\" im Hotel Bretterbude in Büsum (SH)",
-   "wert": 550.0,
-   "ende": "2026-12-31",
-   "link": "https://www.radiobob.de/gewinne-drei-naechte-in-der-radio-bob-butze",
-   "quelle": "myStipendium",
-   "anbieter": "Radio Bob! Butze 2026 - Gewinnspiel",
-   "teilnahme": "Fülle das Formular aus. Wenn Du möchtest, kannst Du auch ein selbst gemaltes Bild mitschicken.",
-   "flags": {
-    "newsletter": false,
-    "registrierung": false,
-    "app": false,
-    "kauf": false,
-    "frage": false,
-    "social": false,
-    "taeglich": false,
-    "umfrage": false,
-    "kalender": false,
-    "werbung": false
-   },
-   "id": "7c8a2349f634",
    "neu_seit": "2026-12-18"
   },
   {
