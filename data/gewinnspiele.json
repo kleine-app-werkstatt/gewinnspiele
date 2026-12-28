@@ -1,13 +1,13 @@
 {
- "stand": "2026-12-27T19:31+01:00",
+ "stand": "2026-12-28T02:21+01:00",
  "quellen": {
-  "https://www.sparwelt.de/gewinnspiele": 16,
+  "https://www.sparwelt.de/gewinnspiele": 15,
   "https://www.mystipendium.de/geld/kostenlose-gewinnspiele": 201,
   "https://www.mystipendium.de/geld/adventskalender-gewinnspiele": 23,
-  "https://www.mystipendium.de/geld/gewinnspiele-heute": 101,
+  "https://www.mystipendium.de/geld/gewinnspiele-heute": 93,
   "https://www.mystipendium.de/geld/reise-gewinnen": 136
  },
- "anzahl": 216,
+ "anzahl": 207,
  "gewinnspiele": [
   {
    "titel": "Gewinne einen BMW i4 Gran Coupe, Genussreise oder Ferrero Pralinen",
@@ -154,30 +154,6 @@
    "neu_seit": "2026-12-24"
   },
   {
-   "titel": "Gewinne VW T-Roc R-Line 1.5 und einen von 6.500 Sofortgewinnen",
-   "gewinn": "1x VW T-Roc R-Line 1.5; 6.500x (Sofortgewinn) Schokopaket mit einer Baumwolltasche im kinder Riegel Design",
-   "wert": 103000.0,
-   "ende": "2026-12-27",
-   "link": "https://www.doppelte-freude-rewe.de/#teilnehmen",
-   "quelle": "myStipendium",
-   "anbieter": "Rewe Ferrero Doppelte Freude 2026 - Gewinnspiel",
-   "teilnahme": "Fülle das Teilnahmeformular aus. Jede Teilnahme erhöht die Chance auf den Hauptgewinn. 1 Teilnahme pro Person und Tag. Maximal 1 Sofortgewinn pro Person. Rewe spendet für jede Teilnahme 20 Cent an die Tafel Deutschland.",
-   "flags": {
-    "newsletter": false,
-    "registrierung": false,
-    "app": false,
-    "kauf": false,
-    "frage": false,
-    "social": false,
-    "taeglich": false,
-    "umfrage": false,
-    "kalender": false,
-    "werbung": false
-   },
-   "id": "9c46823e55e2",
-   "neu_seit": "2026-12-18"
-  },
-  {
    "titel": "Gewinne 100.000 €",
    "gewinn": "1x 100.000 €",
    "wert": 100000.0,
@@ -200,30 +176,6 @@
    },
    "id": "e0a52c416eca",
    "neu_seit": "2026-12-24"
-  },
-  {
-   "titel": "Gewinne einen BMW 330e xDrive Touring, iPhone Air und tägliche Sofortpreise",
-   "gewinn": "1x BMW 330e xDrive Touring; 5x iPhone Air Lichtgold; 55x Stoov Wärmekissen; 555x ALDI Gutschein im Wert von 10 €; 1.555x Back-Set Herz-Springform und Timer",
-   "wert": 86000.0,
-   "ende": "2026-12-27",
-   "link": "https://www.ferrero-sternmomente.de/",
-   "quelle": "myStipendium",
-   "anbieter": "ALDI SÜD und Ferrero Sternmomente BMW 330e xDrive Touring 2026 - Gewinnspiel",
-   "teilnahme": "Gib deine E-Mail-Adresse ein, löse täglich ein Milky & Schoki Puzzle und sichere dir so die Chance auf einen Tagesgewinn sowie auf den BMW in der Hauptpreisverlosung.",
-   "flags": {
-    "newsletter": false,
-    "registrierung": false,
-    "app": false,
-    "kauf": false,
-    "frage": false,
-    "social": false,
-    "taeglich": true,
-    "umfrage": false,
-    "kalender": false,
-    "werbung": false
-   },
-   "id": "6c9eeeb708cc",
-   "neu_seit": "2026-12-18"
   },
   {
    "titel": "Gewinne einen Camper für ein Jahr inkl. 5.000 € Tankguthaben",
@@ -394,30 +346,6 @@
    "neu_seit": "2026-12-18"
   },
   {
-   "titel": "Gewinne exklusive Reisen, hochwertige Technik und tägliche Adventspreise beim SZ-Adventsquiz",
-   "gewinn": "1x 7 Nächte für 2 Personen im Alpine Hideaway Post Post Hotel inkl. Halbpension im Gesamtwert von 3.700 €; 1x Over-Ear-Kopfhörer Px8 S2 von Bowers & Wilkins im Wert von 1.000 €; 1x Ikea-Einkaufsgutschein im Wert von 1.300 €; 4x waipu.tv Box inkl. Jahrespaket im Wert von 71 €; 1x 3 Übernachtungen für",
-   "wert": 32500.0,
-   "ende": "2026-12-27",
-   "link": "https://adventskalender.sueddeutsche.de/",
-   "quelle": "myStipendium",
-   "anbieter": "Süddeutsche Zeitung Adventskalender 2026 - Gewinnspiel",
-   "teilnahme": "Registriere dich einmal auf SZ.de, öffne täglich das jeweilige Türchen, beantworte alle drei Quizfragen richtig und trage dich als Teilnehmer ein. Wer alle 24 Tagesquizze richtig löst (Nachspielen bis 27.12., 10 Uhr möglich), nimmt zusätzlich an der Hauptpreis-Verlosung teil.",
-   "flags": {
-    "newsletter": false,
-    "registrierung": true,
-    "app": false,
-    "kauf": true,
-    "frage": true,
-    "social": false,
-    "taeglich": true,
-    "umfrage": true,
-    "kalender": true,
-    "werbung": false
-   },
-   "id": "d556dcf1920f",
-   "neu_seit": "2026-12-18"
-  },
-  {
    "titel": "Gewinne Hotel-Gutscheine im Gesamtwert von 32.300 €",
    "gewinn": "1x 3 Übernachtungen für 2 Personen im Riml – DAS RESORT in Hochgurgl im Wert von 6.000 €; 1x 4 Übernachtungen für 2 Personen im Wellness- & Sporthotel Jagdhof 5* im Bayerischen Wald im Wert von 5.410 €; 1x 4 Übernachtungen für 2 Personen im Majestic - Unique Spa Resort im Wert von 3.000 €; 1x 3 Über",
    "wert": 32300.0,
@@ -511,30 +439,6 @@
     "werbung": false
    },
    "id": "dada8f2eb9c9",
-   "neu_seit": "2026-12-18"
-  },
-  {
-   "titel": "Gewinne eine Reise nach New York, Reise nach Japan, Skiabenteuer u.v.m.",
-   "gewinn": "1x Japan Reise; 1x New York Reise; 1x Skiabenteuer in den Alpen; 21x weitere Tagespreise hinter den Adventskalender-Türchen",
-   "wert": 28000.0,
-   "ende": "2026-12-27",
-   "link": "https://highlights.urlaubspiraten.de/adventskalender-2026",
-   "quelle": "myStipendium",
-   "anbieter": "Urlaubspiraten Adventskalender Reisen 2026 - Gewinnspiel",
-   "teilnahme": "Öffne das heutige Türchen, trage deine E-Mail-Adresse ein und bestätige deine Teilnahme über die E-Mail, die dir zugeschickt wird.",
-   "flags": {
-    "newsletter": false,
-    "registrierung": false,
-    "app": false,
-    "kauf": false,
-    "frage": false,
-    "social": false,
-    "taeglich": true,
-    "umfrage": false,
-    "kalender": true,
-    "werbung": false
-   },
-   "id": "a68a276ad798",
    "neu_seit": "2026-12-18"
   },
   {
@@ -922,30 +826,6 @@
    "neu_seit": "2026-12-18"
   },
   {
-   "titel": "*NEU* Gewinne ein Zeitfahrrad im Wert von 14.000 €",
-   "gewinn": "1x Merida Time Warp Triathlonrad mit Vision Laufrädern & Lenkeraufsatz im Wert von über 14.000 €",
-   "wert": 14000.0,
-   "ende": "2026-12-27",
-   "link": "https://www.bike24.de/kampagnen/newsletter-gewinnspiel",
-   "quelle": "myStipendium",
-   "anbieter": "Bike24 Zeitfahrrad 2026 - Gewinnspiel",
-   "teilnahme": "Abonniere Newsletter für gratis Gewinnspiel-Teilnahme.",
-   "flags": {
-    "newsletter": true,
-    "registrierung": false,
-    "app": false,
-    "kauf": false,
-    "frage": false,
-    "social": false,
-    "taeglich": false,
-    "umfrage": false,
-    "kalender": false,
-    "werbung": false
-   },
-   "id": "4cad91c0eedf",
-   "neu_seit": "2026-12-20"
-  },
-  {
    "titel": "Gewinne eine Traumreise nach Kanada",
    "gewinn": "1x eine Heliskiwoche für eine Person bei White Wilderness Heliskiing in British Columbia; 1x ein Economy-Flugticket von KLM von Deutschland nach Kanada; 1x 500 € Reisegutschein vom Heliskiing-Spezialisten Travelzone bei Reisebuchung ab 10.000 €",
    "wert": 13500.0,
@@ -991,30 +871,6 @@
     "werbung": false
    },
    "id": "655e7c7f9989",
-   "neu_seit": "2026-12-18"
-  },
-  {
-   "titel": "Gewinne einen BMW M3 für 6 Monate",
-   "gewinn": "1x BMW M3 Competition M xDrive Touring für Nutzungszeitraum sechs Monate inkl. 12.000 Freikilometer",
-   "wert": 12000.0,
-   "ende": "2026-12-27",
-   "link": "https://www.bmw.de/de/mehr-bmw/landingpage/bmw-M-Special-2026.html",
-   "quelle": "myStipendium",
-   "anbieter": "BMW M Modell 2026 - Gewinnspiel",
-   "teilnahme": "Fülle das Gewinnspielformular aus.",
-   "flags": {
-    "newsletter": false,
-    "registrierung": false,
-    "app": false,
-    "kauf": false,
-    "frage": false,
-    "social": false,
-    "taeglich": false,
-    "umfrage": false,
-    "kalender": false,
-    "werbung": false
-   },
-   "id": "9e8664424b20",
    "neu_seit": "2026-12-18"
   },
   {
@@ -1642,30 +1498,6 @@
    "neu_seit": "2026-12-18"
   },
   {
-   "titel": "Gewinne Tefal OptiGrill, Peugeot-Schmortöpfe, Pizzaöfen und 100 Weihnachtspullover",
-   "gewinn": "1x Tefal OptiGrill Elite XL GC760D (1. Advent); 10x weihnachtliches Tee-Set + 50 € Gutschein von TeeGschwendner (2. Advent); 3x Schmortopf „La Cocotte“ + Gewürzmühlen-Set von Peugeot (3. Advent); 3x Omnia Stovetop Pizza Oven + Géramont Genusspaket (4. Advent); 100x exklusiver Ich liebe Käse-Weihnach",
-   "wert": 5200.0,
-   "ende": "2026-12-27",
-   "link": "https://ich-liebe-kaese.de/aktionen/gewinnspiele/adventsgewinnspiel-2026/",
-   "quelle": "myStipendium",
-   "anbieter": "Ich liebe Käse Adventsgewinnspiel 2026 - Gewinnspiel",
-   "teilnahme": "Öffne den Gewinn der jeweiligen Adventswoche und fülle das Teilnahmeformular aus. Jede Verlosung läuft bis zum nächsten Advent; unter allen Teilnehmern werden zusätzlich 100 Weihnachtspullover verlost.",
-   "flags": {
-    "newsletter": false,
-    "registrierung": false,
-    "app": false,
-    "kauf": false,
-    "frage": false,
-    "social": false,
-    "taeglich": false,
-    "umfrage": false,
-    "kalender": false,
-    "werbung": false
-   },
-   "id": "c49895f77e7e",
-   "neu_seit": "2026-12-18"
-  },
-  {
    "titel": "Gewinne einen VIP-Fußball-Trip nach Frankfurt",
    "gewinn": "1x 2 VIP-Tickets für das UEFA-Europa-League-Finale 2027 inkl. Hin- und Rückflug nach Frankfurt sowie 2 Übernachtungen in einer Premium-Unterkunft; 3× Hankook Reifensätze",
    "wert": 5200.0,
@@ -1975,30 +1807,6 @@
     "werbung": false
    },
    "id": "705e0054b9d4",
-   "neu_seit": "2026-12-18"
-  },
-  {
-   "titel": "Gewinne vier Advents-Gewinnpakete mit Wohnaccessoires, Schmuck und Erlebnissen von Leonardo und Partnern",
-   "gewinn": "1x Gewinnpaket zum 1. Advent (ab 29.11.): Leonardo-Gewinn plus Partner-Highlight; 1x Gewinnpaket zum 2. Advent (ab 06.12.): Leonardo-Gewinn plus Partner-Highlight; 1x Gewinnpaket zum 3. Advent (ab 13.12.): Leonardo-Gewinn plus Partner-Highlight; 1x Gewinnpaket zum 4. Advent (ab 20.12.): Leonardo-Gew",
-   "wert": 4000.0,
-   "ende": "2026-12-27",
-   "link": "https://www.leonardo.de/pages/adventskalender",
-   "quelle": "myStipendium",
-   "anbieter": "Leonardo Adventskalender 2026 - Gewinnspiel",
-   "teilnahme": "Melde Dich über das Teilnahmeformular zum Leonardo-Newsletter an.",
-   "flags": {
-    "newsletter": true,
-    "registrierung": false,
-    "app": false,
-    "kauf": false,
-    "frage": false,
-    "social": false,
-    "taeglich": true,
-    "umfrage": false,
-    "kalender": true,
-    "werbung": false
-   },
-   "id": "295553630144",
    "neu_seit": "2026-12-18"
   },
   {
@@ -4474,7 +4282,7 @@
    "neu_seit": "2026-12-18"
   },
   {
-   "titel": "*NEU* Gewinne einen Kraushaar Ferienwohnungen Gutschein im Wert von 500 €",
+   "titel": "Gewinne einen Kraushaar Ferienwohnungen Gutschein im Wert von 500 €",
    "gewinn": "1x Gutschein von Kraushaar Ferienwohnungen über 500 €",
    "wert": 500.0,
    "ende": "2027-02-28",
@@ -5096,30 +4904,6 @@
    },
    "id": "48ece3b75d75",
    "neu_seit": "2026-12-18"
-  },
-  {
-   "titel": "Dein Sofortgewinn: Ein Treffen mit Helene Fischer",
-   "gewinn": "2x VIP Tickets für das Glücksgefühle Festival am Hockenheimring am 03.September 2027 inkl. Meet & Greet mit Helene Fischer + 2 Übernachtung vom 02. bis zum 04. September 2027",
-   "wert": null,
-   "ende": "2026-12-27",
-   "link": "https://pvn.mediamarkt.de/trck/eclick/558d070253b07071da7c50fb2dcb4090",
-   "quelle": "Sparwelt",
-   "anbieter": "MMS E-Commerce GmbH",
-   "teilnahme": "",
-   "flags": {
-    "newsletter": false,
-    "registrierung": true,
-    "app": false,
-    "kauf": false,
-    "frage": false,
-    "social": false,
-    "taeglich": false,
-    "umfrage": false,
-    "kalender": false,
-    "werbung": false
-   },
-   "id": "82b2563f6b67",
-   "neu_seit": "2026-12-10"
   },
   {
    "titel": "Kostenlose Gewinnspiele bei GewinnArena entdecken",
