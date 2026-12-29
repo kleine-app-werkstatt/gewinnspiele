@@ -1,13 +1,13 @@
 {
- "stand": "2026-12-28T15:32+01:00",
+ "stand": "2026-12-29T02:10+01:00",
  "quellen": {
   "https://www.sparwelt.de/gewinnspiele": 15,
-  "https://www.mystipendium.de/geld/kostenlose-gewinnspiele": 192,
+  "https://www.mystipendium.de/geld/kostenlose-gewinnspiele": 197,
   "https://www.mystipendium.de/geld/adventskalender-gewinnspiele": 19,
-  "https://www.mystipendium.de/geld/gewinnspiele-heute": 92,
-  "https://www.mystipendium.de/geld/reise-gewinnen": 134
+  "https://www.mystipendium.de/geld/gewinnspiele-heute": 95,
+  "https://www.mystipendium.de/geld/reise-gewinnen": 138
  },
- "anzahl": 206,
+ "anzahl": 210,
  "gewinnspiele": [
   {
    "titel": "Gewinne einen BMW i4 Gran Coupe, Genussreise oder Ferrero Pralinen",
@@ -1303,30 +1303,6 @@
     "werbung": false
    },
    "id": "3507ea7f8bc8",
-   "neu_seit": "2026-12-18"
-  },
-  {
-   "titel": "Gewinne Outdoor-Preise: Ausrüstung, Gutscheine und Reisen in die Berge",
-   "gewinn": "1x Reise in die Berge; 1x Outdoor-Ausrüstung für Winter und Sommer (vom Bergschuh bis zum Rucksack); 1x Gutscheine aus dem Bergsport-, Wander- und Outdoor-Bereich",
-   "wert": 7000.0,
-   "ende": "2026-12-28",
-   "link": "https://gipfelfieber.com/outdoor-adventskalender/",
-   "quelle": "myStipendium",
-   "anbieter": "Gipfelfieber Outdoor-Adventskalender 2026 - Gewinnspiel",
-   "teilnahme": "Öffne täglich vom 1. bis 24. Dezember das Kalendertürchen, hinterlasse einen Kommentar mit Vorname und E-Mail-Adresse und bestätige deine E-Mail-Adresse (während der Laufzeit nur einmal nötig).",
-   "flags": {
-    "newsletter": false,
-    "registrierung": false,
-    "app": false,
-    "kauf": false,
-    "frage": false,
-    "social": false,
-    "taeglich": true,
-    "umfrage": false,
-    "kalender": true,
-    "werbung": false
-   },
-   "id": "9a7fe4bfeab3",
    "neu_seit": "2026-12-18"
   },
   {
@@ -3346,6 +3322,30 @@
    "neu_seit": "2026-12-18"
   },
   {
+   "titel": "*NEU* Gewinne einen von zehn Eurowings Fluggutscheinen im Wert von je 100 €",
+   "gewinn": "10x Eurowings Fluggutschein im Wert von 100 €",
+   "wert": 1000.0,
+   "ende": "2027-01-31",
+   "link": "https://www.eurowings.com/de/gewinnspiel.html",
+   "quelle": "myStipendium",
+   "anbieter": "Eurowings 100 Euro Fluggutscheine 2026 - Gewinnspiel",
+   "teilnahme": "Beschreibe im Formular mit 250 bis 400 Zeichen, welches Reiseziel auf Deiner Bucketlist steht und warum Du gerne mit Eurowings fliegst, und gib Deine Kontaktdaten an.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": false,
+    "social": false,
+    "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
+    "werbung": false
+   },
+   "id": "1e1ff744a722",
+   "neu_seit": "2026-12-29"
+  },
+  {
    "titel": "Gewinne einen Familienurlaub im Fränkischen Seenland",
    "gewinn": "1x 5 Nächte für 2 Erwachsene und 2 Kinder bis 14 Jahre auf dem Ferienhof Waldblick in Haundorf; 7x ein Exemplar der Bücher von Laura Wagner, Nina Ruge, Allen Levi, Yoram Ottolenghi, Ingo Siegner oder von den Naturrätseln im Herbst",
    "wert": 1000.0,
@@ -3608,6 +3608,30 @@
    },
    "id": "ac71c165e321",
    "neu_seit": "2026-12-10"
+  },
+  {
+   "titel": "*NEU* Gewinne einen Urlaub in Goldrain in Südtirol",
+   "gewinn": "1x 3 Übernachtungen inkl. Frühstück für 2 Personen in einer Suite im Amolaris Garden Lodges & Guesthouse",
+   "wert": 900.0,
+   "ende": "2027-02-04",
+   "link": "https://courage-lounge.de/gewinnspiel-amolaris-goldrain-suedtirol/",
+   "quelle": "myStipendium",
+   "anbieter": "Courage Lounge Südtirol-Urlaub im Amolaris 2026 - Gewinnspiel",
+   "teilnahme": "Registriere Dich kostenfrei als Courage Lounge Mitglied bzw. logge Dich ein, um das Gewinnspiel aufzurufen.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": true,
+    "app": false,
+    "kauf": false,
+    "frage": false,
+    "social": false,
+    "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
+    "werbung": false
+   },
+   "id": "bd436bb01af1",
+   "neu_seit": "2026-12-29"
   },
   {
    "titel": "Gewinne 7 Übernachtungen im Cocoon München Hotel Theresienwiese",
@@ -4402,6 +4426,30 @@
    "neu_seit": "2026-12-18"
   },
   {
+   "titel": "*NEU* Gewinne 2 Übernachtungen in einem von 100 ausgewählten Hotels",
+   "gewinn": "1x 2 Übernachtungen für 2 Personen in einem von 100 ausgewählten Hotels, inkl. Frühstück und 1x Abendessen für 2",
+   "wert": 425.0,
+   "ende": "2027-12-21",
+   "link": "https://www.idingshof-hotel-bramsche.de/newsletter-hotel-idingshof-bramsche",
+   "quelle": "myStipendium",
+   "anbieter": "Idingshof Hotel 2 Übernachtungen für 2 Personen 2026 - Gewinnspiel",
+   "teilnahme": "Melde dich auf der Anmeldeseite für den Newsletter an.",
+   "flags": {
+    "newsletter": true,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": false,
+    "social": false,
+    "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
+    "werbung": false
+   },
+   "id": "750ae6965408",
+   "neu_seit": "2026-12-29"
+  },
+  {
    "titel": "Gewinne einen Wanderurlaub für 2 Personen",
    "gewinn": "1x 2 Nächte für 2 Personen inkl. Halbpension in einem ausgewählten Wanderhotel",
    "wert": 400.0,
@@ -4642,6 +4690,30 @@
    "neu_seit": "2026-12-18"
   },
   {
+   "titel": "*NEU* Gewinne Jochen Schweizer Geschenkbox „Wellness & Urlaub“",
+   "gewinn": "1x Jochen Schweizer Geschenkbox „Wellness & Urlaub“ (zwei Übernachtungen für zwei Personen)",
+   "wert": 300.0,
+   "ende": "2027-01-17",
+   "link": "https://www.mystipendium.de/goto/gewinnarena.de/joyn-geschenkbox-wellnessurlaub-jochen-schweizer-12-26?sub1=kostenlose-gewinnspiele",
+   "quelle": "myStipendium",
+   "anbieter": "Gewinnarena Jochen Schweizer Wellnessurlaub 2027 - Gewinnspiel",
+   "teilnahme": "Registriere Dich kostenlos online mit wenigen Klicks.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": true,
+    "app": false,
+    "kauf": false,
+    "frage": false,
+    "social": false,
+    "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
+    "werbung": true
+   },
+   "id": "faa376486730",
+   "neu_seit": "2026-12-29"
+  },
+  {
    "titel": "Gewinne eine Norwegen-Kreuzfahrt mit Mein Schiff",
    "gewinn": "Eine Kreuzfahrt „7 Nächte - Vielfalt Norwegens - ab/bis Hamburg“ auf der Mein Schiff Relax, eine Balkonkabine für 2 Personen",
    "wert": 250.0,
@@ -4760,6 +4832,30 @@
    },
    "id": "4c0f4683811f",
    "neu_seit": "2026-12-18"
+  },
+  {
+   "titel": "*NEU* Gewinne 2 Kinogutscheine für \"Manhunter\"",
+   "gewinn": "5x 2 Kinogutscheine für \"Manhunter\" (Kinovorstellung am 02.02.2027)",
+   "wert": 100.0,
+   "ende": "2027-01-20",
+   "link": "https://www.mystipendium.de/goto/gewinnarena.de/best-of-cinema-5x2-kinogutscheine-fr-manhunter-12-26?sub1=kostenlose-gewinnspiele",
+   "quelle": "myStipendium",
+   "anbieter": "Gewinnarena Best of Cinema Kinogutscheine für ",
+   "teilnahme": "Beantworte die Gewinnspielfrage (Lösungsvorschlag: The Tooth Fairy). Du hast die Möglichkeit täglich kostenlos teilzunehmen.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": true,
+    "social": false,
+    "taeglich": true,
+    "umfrage": false,
+    "kalender": false,
+    "werbung": true
+   },
+   "id": "3d8158320dbb",
+   "neu_seit": "2026-12-29"
   },
   {
    "titel": "Gewinne mtl. 1 von 5 Kölln Müsli-Paketen",
