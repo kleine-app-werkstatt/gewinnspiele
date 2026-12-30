@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-30T13:57+01:00",
+ "stand": "2026-12-30T21:19+01:00",
  "quellen": {
   "https://www.sparwelt.de/gewinnspiele": 17,
   "https://www.mystipendium.de/geld/kostenlose-gewinnspiele": 195,
@@ -329,7 +329,7 @@
    "link": "https://www.playboy.de/pdj-wahl",
    "quelle": "Sparwelt",
    "anbieter": "Kouneli Media GmbH",
-   "teilnahme": "Wähle deine Favoritin, fülle das Teilnahmeformular aus und sende es ab. Kleiner Tipp: Stimme täglich ab, um deine Gewinnchance zu erhöhen.",
+   "teilnahme": "Wähle deine Playmate-Favoritin, fülle das Teilnahmeformular aus und sende es ab. Kleiner Tipp: Stimme täglich ab, um deine Gewinnchance zu erhöhen.",
    "flags": {
     "newsletter": false,
     "registrierung": false,
@@ -344,6 +344,30 @@
    },
    "id": "edaaf7f00bb5",
    "neu_seit": "2026-12-30"
+  },
+  {
+   "titel": "Gewinne einen VW T-Roc oder 40.000€ Bargeld",
+   "gewinn": "Ein VW T-Roc oder 40.000€ in bar",
+   "wert": 40000.0,
+   "ende": "2027-12-31",
+   "link": "https://www.awin1.com/cread.php?awinmid=14349&awinaffid=320207&campaign=VW+T-Roc+Gewinnspiel&ued=https%3A%2F%2Fsuv.gewinnspiel-gratis.com%2Fcampaign_606.html%3FcoyoteAffiliTokenId%3D46728970%26subIdentifier%3D%21%21%21awc%21%21%21",
+   "quelle": "Sparwelt",
+   "anbieter": "Burda Direct GmbH",
+   "teilnahme": ".",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": false,
+    "social": false,
+    "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
+    "werbung": true
+   },
+   "id": "ed91b2629676",
+   "neu_seit": "2026-12-10"
   },
   {
    "titel": "Gewinne den neuen VW T-Roc oder 40.000 € Bargeld",
@@ -3613,7 +3637,7 @@
    "titel": "Dein Sofortgewinn: Ein Samsung Galaxy S25",
    "gewinn": "Ein Samsung Galaxy Smartphone S25 im Wert von 959€",
    "wert": 959.0,
-   "ende": null,
+   "ende": "2027-12-31",
    "link": "https://www.awin1.com/awclick.php?gid=376816&mid=14349&awinaffid=320207&linkid=3255639&clickref=",
    "quelle": "Sparwelt",
    "anbieter": "Burda Direct GmbH",
@@ -4712,30 +4736,6 @@
    },
    "id": "faa376486730",
    "neu_seit": "2026-12-29"
-  },
-  {
-   "titel": "Gewinne eine Norwegen-Kreuzfahrt mit Mein Schiff",
-   "gewinn": "Eine Kreuzfahrt „7 Nächte - Vielfalt Norwegens - ab/bis Hamburg“ auf der Mein Schiff Relax, eine Balkonkabine für 2 Personen",
-   "wert": 250.0,
-   "ende": "2027-01-31",
-   "link": "https://www.awin1.com/cread.php?awinmid=9127&awinaffid=320207&ued=https%3A%2F%2Fwww.meinschiff.com%2Fde%2Fgewinnspiel-galeria",
-   "quelle": "Sparwelt",
-   "anbieter": "TUI Cruises GmbH",
-   "teilnahme": ".",
-   "flags": {
-    "newsletter": true,
-    "registrierung": false,
-    "app": false,
-    "kauf": false,
-    "frage": false,
-    "social": false,
-    "taeglich": false,
-    "umfrage": false,
-    "kalender": false,
-    "werbung": false
-   },
-   "id": "ed91b2629676",
-   "neu_seit": "2026-12-10"
   },
   {
    "titel": "Gewinne mtl. einen 50 € Gutschein von Breuninger",
