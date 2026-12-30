@@ -1,11 +1,11 @@
 {
- "stand": "2026-12-29T23:45+01:00",
+ "stand": "2026-12-30T13:57+01:00",
  "quellen": {
-  "https://www.sparwelt.de/gewinnspiele": 15,
-  "https://www.mystipendium.de/geld/kostenlose-gewinnspiele": 196,
+  "https://www.sparwelt.de/gewinnspiele": 17,
+  "https://www.mystipendium.de/geld/kostenlose-gewinnspiele": 195,
   "https://www.mystipendium.de/geld/adventskalender-gewinnspiele": 18,
-  "https://www.mystipendium.de/geld/gewinnspiele-heute": 94,
-  "https://www.mystipendium.de/geld/reise-gewinnen": 137
+  "https://www.mystipendium.de/geld/gewinnspiele-heute": 96,
+  "https://www.mystipendium.de/geld/reise-gewinnen": 136
  },
  "anzahl": 210,
  "gewinnspiele": [
@@ -320,6 +320,30 @@
    },
    "id": "cbda576f242a",
    "neu_seit": "2026-12-18"
+  },
+  {
+   "titel": "Playboy Gewinnspiel - wähle das Playmate 2027 und gewinne tolle Preise",
+   "gewinn": "Exklusive [Preise im Gesamtwert von über 40.000€](https://www.playboy.de/pdj-wahl#gewinnen), darunter das „SHADOW CARVE“ von BRABUS x AWAKE sowie Uhren, Goldschmuck, Heimkino, Lederjacken und vieles mehr.",
+   "wert": 40000.0,
+   "ende": "2027-03-10",
+   "link": "https://www.playboy.de/pdj-wahl",
+   "quelle": "Sparwelt",
+   "anbieter": "Kouneli Media GmbH",
+   "teilnahme": "Wähle deine Favoritin, fülle das Teilnahmeformular aus und sende es ab. Kleiner Tipp: Stimme täglich ab, um deine Gewinnchance zu erhöhen.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": false,
+    "social": false,
+    "taeglich": true,
+    "umfrage": true,
+    "kalender": false,
+    "werbung": false
+   },
+   "id": "edaaf7f00bb5",
+   "neu_seit": "2026-12-30"
   },
   {
    "titel": "Gewinne den neuen VW T-Roc oder 40.000 € Bargeld",
@@ -4135,30 +4159,6 @@
     "werbung": false
    },
    "id": "e2aa7a414946",
-   "neu_seit": "2026-12-18"
-  },
-  {
-   "titel": "Gewinne 3 Übernachtungen im Hotel Dein Franz",
-   "gewinn": "1x 3 Übernachtungen für 2 Personen im Doppelzimmer im Hotel Dein Franz in Bad Füssing mit Frühstück und 2x Wahlmenü und ThermenEintritt",
-   "wert": 500.0,
-   "ende": "2026-12-29",
-   "link": "https://www.dein-franz.de/gewinnspiel",
-   "quelle": "myStipendium",
-   "anbieter": "Dein Franz Hotel 2026 - Gewinnspiel",
-   "teilnahme": "Fülle das Formular aus.",
-   "flags": {
-    "newsletter": false,
-    "registrierung": false,
-    "app": false,
-    "kauf": false,
-    "frage": false,
-    "social": false,
-    "taeglich": false,
-    "umfrage": false,
-    "kalender": false,
-    "werbung": false
-   },
-   "id": "8b191ea986c3",
    "neu_seit": "2026-12-18"
   },
   {
