@@ -1,13 +1,13 @@
 {
- "stand": "2027-01-01T23:48+01:00",
+ "stand": "2027-01-02T13:24+01:00",
  "quellen": {
   "https://www.sparwelt.de/gewinnspiele": 16,
-  "https://www.mystipendium.de/geld/kostenlose-gewinnspiele": 132,
-  "https://www.mystipendium.de/geld/adventskalender-gewinnspiele": 7,
-  "https://www.mystipendium.de/geld/gewinnspiele-heute": 21,
-  "https://www.mystipendium.de/geld/reise-gewinnen": 90
+  "https://www.mystipendium.de/geld/kostenlose-gewinnspiele": 134,
+  "https://www.mystipendium.de/geld/adventskalender-gewinnspiele": 1,
+  "https://www.mystipendium.de/geld/gewinnspiele-heute": 22,
+  "https://www.mystipendium.de/geld/reise-gewinnen": 91
  },
- "anzahl": 140,
+ "anzahl": 143,
  "gewinnspiele": [
   {
    "titel": "Gewinne einen BMW i3 50 xDrive, einen Mazda CX-6e oder einen Xpeng X9",
@@ -370,7 +370,7 @@
    "neu_seit": "2026-12-18"
   },
   {
-   "titel": "*NEU* Gewinne einen Wohnwagen im Wert von über 20.000 €",
+   "titel": "Gewinne einen Wohnwagen im Wert von über 20.000 €",
    "gewinn": "1x Dethleffs c’joy Active 480 QLK im Wert von 24.877 €",
    "wert": 24877.0,
    "ende": "2027-02-28",
@@ -538,6 +538,30 @@
    "neu_seit": "2026-12-18"
   },
   {
+   "titel": "*NEU* Gewinne eine Reise für vier Personen nach Hamburg, Paris und Madrid – inkl. Tickets für alle drei König-der-Löwen-Produktionen",
+   "gewinn": "1x Musical-Europareise für vier Personen nach Hamburg, Paris und Madrid; 25x Monatsverlosung (Musicaltickets, Fanartikel und Backstage-Erlebnisse)",
+   "wert": 15000.0,
+   "ende": "2027-12-30",
+   "link": "https://www.stage-entertainment.de/magazin/disneys-der-koenig-der-loewen-hamburg/25-jahre-jubilaeum#gewinnspiel",
+   "quelle": "myStipendium",
+   "anbieter": "Disney Der König der Löwen 2027 - Gewinnspiel",
+   "teilnahme": "Abonniere Newsletter für gratis Gewinnspiel-Teilnahme.",
+   "flags": {
+    "newsletter": true,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": false,
+    "social": false,
+    "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
+    "werbung": false
+   },
+   "id": "3df5d49c06dc",
+   "neu_seit": "2027-01-02"
+  },
+  {
    "titel": "Gewinne ein Propain Hugene CF 29 Trail-Bike im Wert von 6.000 € oder ein Giant Contend AR 1 Rennrad",
    "gewinn": "1x Propain Hugene CF 29 im Wert von 6.000 €; 1x Giant Contend AR 1 im Wert von 1.700 €; 100x Digitalabo im Wert von 69,90 €",
    "wert": 14690.0,
@@ -631,30 +655,6 @@
     "werbung": false
    },
    "id": "aba6260fe12b",
-   "neu_seit": "2026-12-18"
-  },
-  {
-   "titel": "Täglich neue Smart-Home-Technikpreise im Adventskalender von Computer Bild",
-   "gewinn": "1x Philips Hue Festavia Lichterkette; 1x Paar Abus Eyseo 360° Innenkameras; 1x 6er-Set tink Basics Heizkörperthermostate; 1x 2er-Set eufy SoloCam S340 + HomeBase 3; 1x tado° X Starter Kit; 1x Aura Frames Aspen; 1x TP-Link Kasa KE100 Kit; 1x Bosch Smart Home Starter-Set Heizung II; 1x Abus Smartvest ",
-   "wert": 10000.0,
-   "ende": "2027-01-01",
-   "link": "https://www.computerbild.de/adventskalender/",
-   "quelle": "myStipendium",
-   "anbieter": "Computer Bild Adventskalender Smart Home 2026 - Gewinnspiel",
-   "teilnahme": "Öffne täglich das Türchen im Adventskalender, beantworte die Tagesfrage richtig und gib eine gültige E-Mail-Adresse im Gewinnspielformular an. Verpasste Türchen können bis einschließlich 01.01.2027 nachgeholt werden.",
-   "flags": {
-    "newsletter": false,
-    "registrierung": false,
-    "app": false,
-    "kauf": false,
-    "frage": true,
-    "social": false,
-    "taeglich": true,
-    "umfrage": false,
-    "kalender": true,
-    "werbung": false
-   },
-   "id": "2b4c93ea555e",
    "neu_seit": "2026-12-18"
   },
   {
@@ -850,6 +850,30 @@
    "neu_seit": "2026-12-18"
   },
   {
+   "titel": "*NEU* Gewinne ein Dreambike von Skisprung-Olympiasieger Andreas Wellinger",
+   "gewinn": "1x Mondraker Dusty RR mit dem TQ-HPR60 Antrieb in Gold",
+   "wert": 8999.0,
+   "ende": "2027-01-31",
+   "link": "https://www.instagram.com/p/Dg4uLBxj5Ad/",
+   "quelle": "myStipendium",
+   "anbieter": "TQ Dreambike von Andreas Wellinger 2027 - Gewinnspiel",
+   "teilnahme": "Die Teilnahme am Gewinnspiel erfolgt über Instagram.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": false,
+    "social": true,
+    "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
+    "werbung": false
+   },
+   "id": "09739f8750dc",
+   "neu_seit": "2027-01-02"
+  },
+  {
    "titel": "Gewinne eine Traumreise für 2 Personen",
    "gewinn": "1x ab 10. Oktober: eine Reise für zwei Personen auf die Azoren-Insel São Miguel; 1x ab 10. November: eine Reise für zwei Personen ins malerische Südengland; 1x ab 10. Dezember: eine Reise für zwei Personen nach Andalusien",
    "wert": 8334.0,
@@ -1018,7 +1042,7 @@
    "neu_seit": "2026-12-18"
   },
   {
-   "titel": "*NEU* Gewinne ein Santa Cruz Vala AL im Wert von 5.000 €",
+   "titel": "Gewinne ein Santa Cruz Vala AL im Wert von 5.000 €",
    "gewinn": "1x Santa Cruz Vala AL Deore 6200",
    "wert": 5000.0,
    "ende": "2027-01-18",
@@ -1304,6 +1328,30 @@
    },
    "id": "fe7af392e4e4",
    "neu_seit": "2026-12-18"
+  },
+  {
+   "titel": "*NEU* Gewinne einen Bauernhofurlaub in Südtirol",
+   "gewinn": "3x eine Woche Urlaub für zwei Personen auf dem Bauernhof in Südtirol im Wert von 1.000 €",
+   "wert": 3000.0,
+   "ende": "2027-11-12",
+   "link": "https://www.roterhahn.it/de/gewinnspiel",
+   "quelle": "myStipendium",
+   "anbieter": "Roter Hahn Bauernhofurlaub 2027 - Gewinnspiel",
+   "teilnahme": "Beantworte vier Fragen und fülle das Formular aus.",
+   "flags": {
+    "newsletter": false,
+    "registrierung": false,
+    "app": false,
+    "kauf": false,
+    "frage": true,
+    "social": false,
+    "taeglich": false,
+    "umfrage": false,
+    "kalender": false,
+    "werbung": false
+   },
+   "id": "0522158deaec",
+   "neu_seit": "2027-01-02"
   },
   {
    "titel": "Gewinne Geld & Technik-Produkte u. a. Apple u. Samsung",
@@ -2578,7 +2626,7 @@
    "neu_seit": "2026-12-18"
   },
   {
-   "titel": "*NEU* Gewinne VIP-Fußballtickets inkl. Anreise",
+   "titel": "Gewinne VIP-Fußballtickets inkl. Anreise",
    "gewinn": "1x 2 Hospitality-Tickets für ausgewählte Spiele der UEFA Europa League oder der UEFA Conference League inkl. kostenlose FlixBus/FlixTrain Fahrten zum Spiel und zurück",
    "wert": 800.0,
    "ende": "2027-04-30",
@@ -3128,6 +3176,30 @@
    },
    "id": "f73a2e27e602",
    "neu_seit": "2026-12-18"
+  },
+  {
+   "titel": "Gewinne Magix Video Pro X 18 Ultimate im Wert von 239 €",
+   "gewinn": "1x Magix Video Pro X 18 Ultimate von Magix",
+   "wert": 239.0,
+   "ende": "2027-01-31",
+   "link": "https://www.mystipendium.de/goto/www.mycashbacks.com/lp-gewinnspiel?sub1=kostenlose-gewinnspiele",
+   "quelle": "myStipendium",
+   "anbieter": "Mycashbacks - Gewinnspiel",
+   "teilnahme": "1. Registriere Dich kostenlos mit wenigen Klicks, 2. Beantworte kurze Online-Umfrage und abonniere einfach den Newsletter. Mache täglich bei der Umfrage mit, Du kannst pro Tag 1x teilnehmen. Teilnehmen geht mit wenigen Klicks innerhalb von Minuten. MyCashback ist ein Online-Portal, mit dem Du automatisch Geld zurück bekommst bei jedem Einkauf, den Du ohnehin tätigst. Als Neukunde bekommst Du außerdem ein 10 € Cashback-Bonus geschenkt.",
+   "flags": {
+    "newsletter": true,
+    "registrierung": true,
+    "app": false,
+    "kauf": true,
+    "frage": true,
+    "social": false,
+    "taeglich": true,
+    "umfrage": true,
+    "kalender": false,
+    "werbung": false
+   },
+   "id": "ebd5162b61d5",
+   "neu_seit": "2027-01-02"
   },
   {
    "titel": "Gewinne einen Wochenendtrip für zwei Personen nach Jena",
